@@ -1,0 +1,12 @@
+{
+  "strikeouts": ["Justin Steele", "Gerrit Cole", "Spencer Strider"],
+  "pitching_outs": ["Justin Steele", "Zack Wheeler", "Dylan Cease"],
+  "total_bases": ["Shohei Ohtani", "Ronald Acuña Jr.", "Mookie Betts"],
+  "hits": ["Shohei Ohtani", "Freddie Freeman", "Paul Goldschmidt"],
+  "home_runs": ["Aaron Judge", "Shohei Ohtani", "Matt Olson"],
+  
+  "pass_yards": ["Patrick Mahomes", "Josh Allen", "Jalen Hurts", "Tua Tagovailoa"],
+  "receptions": ["Travis Kelce", "Amon-Ra St. Brown", "Cooper Kupp", "David Njoku"],
+  "rec_yards": ["Tyreek Hill", "Stefon Diggs", "CeeDee Lamb", "Amari Cooper"],
+  "rush_yards": ["Christian McCaffrey", "Kyren Williams", "Raheem Mostert", "Lamar Jackson"]
+}

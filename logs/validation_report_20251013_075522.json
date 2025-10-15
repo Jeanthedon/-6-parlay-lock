@@ -1,0 +1,273 @@
+{
+  "timestamp": "2025-10-13T10:55:22.365119-04:00",
+  "game_day": "2025-10-13",
+  "total_sources": 18,
+  "valid_sources": 3,
+  "invalid_sources": 15,
+  "critical_failures": 9,
+  "results": [
+    {
+      "name": "nfl_props",
+      "path": "data/nfl_props.csv",
+      "valid": true,
+      "reasons": [],
+      "details": {
+        "last_modified": "2025-10-13T09:56:26.228914-04:00",
+        "file_size": 56180,
+        "age_hours": 0.98,
+        "row_count": 927
+      }
+    },
+    {
+      "name": "daily_props",
+      "path": "data/daily_props.csv",
+      "valid": false,
+      "reasons": [
+        "File too old (71.77h > 12h max)",
+        "Not enough rows (25 < 100 min)",
+        "Missing columns: game_id"
+      ],
+      "details": {
+        "last_modified": "2025-10-10T11:09:26.368055-04:00",
+        "file_size": 2295,
+        "age_hours": 71.77,
+        "row_count": 25
+      }
+    },
+    {
+      "name": "weather_data",
+      "path": "data/override/weather_data.json",
+      "valid": false,
+      "reasons": [
+        "File too old (24.20h > 12h max)",
+        "Not enough rows (1 < 3 min)",
+        "Missing columns: game_id, temperature, wind_speed, precipitation, roof_status"
+      ],
+      "details": {
+        "last_modified": "2025-10-12T10:43:08.934654-04:00",
+        "file_size": 265,
+        "age_hours": 24.2,
+        "row_count": 1
+      }
+    },
+    {
+      "name": "matchup_data",
+      "path": "data/override/matchup_data.json",
+      "valid": false,
+      "reasons": [
+        "Not enough rows (1 < 3 min)",
+        "Missing columns: game_id, home_team, away_team, home_def_rank, away_def_rank"
+      ],
+      "details": {
+        "last_modified": "2025-10-12T10:43:09.229033-04:00",
+        "file_size": 305,
+        "age_hours": 24.2,
+        "row_count": 1
+      }
+    },
+    {
+      "name": "game_lines",
+      "path": "data/override/game_lines.json",
+      "valid": false,
+      "reasons": [
+        "Not enough rows (1 < 3 min)",
+        "Missing columns: game_id, spread, total"
+      ],
+      "details": {
+        "last_modified": "2025-10-13T10:07:44.461161-04:00",
+        "file_size": 146,
+        "age_hours": 0.79,
+        "row_count": 1
+      }
+    },
+    {
+      "name": "prop_variance",
+      "path": "data/override/prop_variance.json",
+      "valid": false,
+      "reasons": [
+        "Not enough rows (1 < 5 min)",
+        "Missing columns: market, variance_rating, historical_hit_rate"
+      ],
+      "details": {
+        "last_modified": "2025-10-12T22:45:24.119601-04:00",
+        "file_size": 373,
+        "age_hours": 12.17,
+        "row_count": 1
+      }
+    },
+    {
+      "name": "trust_list",
+      "path": "data/override/trust_list.json",
+      "valid": false,
+      "reasons": [
+        "Not enough rows (3 < 10 min)",
+        "Missing columns: player, trust_tier, override_flag"
+      ],
+      "details": {
+        "last_modified": "2025-10-12T22:45:23.643637-04:00",
+        "file_size": 690,
+        "age_hours": 12.17,
+        "row_count": 3
+      }
+    },
+    {
+      "name": "player_history",
+      "path": "data/override/player_history.json",
+      "valid": false,
+      "reasons": [
+        "Not enough rows (1 < 20 min)",
+        "Missing columns: player, market, games, avg_value, trend"
+      ],
+      "details": {
+        "last_modified": "2025-10-12T10:43:09.096431-04:00",
+        "file_size": 586,
+        "age_hours": 24.2,
+        "row_count": 1
+      }
+    },
+    {
+      "name": "sportsbook_lines",
+      "path": "data/override/sportsbook_lines.json",
+      "valid": false,
+      "reasons": [
+        "File too old (24.20h > 24h max)",
+        "Not enough rows (1 < 50 min)",
+        "Missing columns: player, market, line, sportsbook"
+      ],
+      "details": {
+        "last_modified": "2025-10-12T10:43:09.476167-04:00",
+        "file_size": 481,
+        "age_hours": 24.2,
+        "row_count": 1
+      }
+    },
+    {
+      "name": "nfl_props",
+      "path": "data/nfl_props.csv",
+      "valid": true,
+      "reasons": [],
+      "details": {
+        "last_modified": "2025-10-13T09:56:26.228914-04:00",
+        "file_size": 56180,
+        "age_hours": 0.98,
+        "row_count": 927
+      }
+    },
+    {
+      "name": "daily_props",
+      "path": "data/daily_props.csv",
+      "valid": false,
+      "reasons": [
+        "Not enough rows (0 < 100 min)"
+      ],
+      "details": {
+        "last_modified": "2025-10-13T10:55:22.439848-04:00",
+        "file_size": 43,
+        "age_hours": -0.0,
+        "row_count": 0
+      }
+    },
+    {
+      "name": "weather_data",
+      "path": "data/override/weather_data.json",
+      "valid": true,
+      "reasons": [],
+      "details": {
+        "last_modified": "2025-10-13T10:55:22.455498-04:00",
+        "file_size": 478,
+        "age_hours": -0.0,
+        "row_count": 3
+      }
+    },
+    {
+      "name": "matchup_data",
+      "path": "data/override/matchup_data.json",
+      "valid": false,
+      "reasons": [
+        "Not enough rows (1 < 3 min)",
+        "Missing columns: game_id, home_team, away_team, home_def_rank, away_def_rank"
+      ],
+      "details": {
+        "last_modified": "2025-10-12T10:43:09.229033-04:00",
+        "file_size": 305,
+        "age_hours": 24.2,
+        "row_count": 1
+      }
+    },
+    {
+      "name": "game_lines",
+      "path": "data/override/game_lines.json",
+      "valid": false,
+      "reasons": [
+        "Not enough rows (1 < 3 min)",
+        "Missing columns: game_id, spread, total"
+      ],
+      "details": {
+        "last_modified": "2025-10-13T10:07:44.461161-04:00",
+        "file_size": 146,
+        "age_hours": 0.79,
+        "row_count": 1
+      }
+    },
+    {
+      "name": "prop_variance",
+      "path": "data/override/prop_variance.json",
+      "valid": false,
+      "reasons": [
+        "Not enough rows (1 < 5 min)",
+        "Missing columns: market, variance_rating, historical_hit_rate"
+      ],
+      "details": {
+        "last_modified": "2025-10-12T22:45:24.119601-04:00",
+        "file_size": 373,
+        "age_hours": 12.17,
+        "row_count": 1
+      }
+    },
+    {
+      "name": "trust_list",
+      "path": "data/override/trust_list.json",
+      "valid": false,
+      "reasons": [
+        "Not enough rows (3 < 10 min)",
+        "Missing columns: player, trust_tier, override_flag"
+      ],
+      "details": {
+        "last_modified": "2025-10-12T22:45:23.643637-04:00",
+        "file_size": 690,
+        "age_hours": 12.17,
+        "row_count": 3
+      }
+    },
+    {
+      "name": "player_history",
+      "path": "data/override/player_history.json",
+      "valid": false,
+      "reasons": [
+        "Not enough rows (1 < 20 min)",
+        "Missing columns: player, market, games, avg_value, trend"
+      ],
+      "details": {
+        "last_modified": "2025-10-12T10:43:09.096431-04:00",
+        "file_size": 586,
+        "age_hours": 24.2,
+        "row_count": 1
+      }
+    },
+    {
+      "name": "sportsbook_lines",
+      "path": "data/override/sportsbook_lines.json",
+      "valid": false,
+      "reasons": [
+        "Not enough rows (0 < 50 min)",
+        "Missing columns: player, market, line, sportsbook"
+      ],
+      "details": {
+        "last_modified": "2025-10-13T10:55:22.458288-04:00",
+        "file_size": 2,
+        "age_hours": -0.0,
+        "row_count": 0
+      }
+    }
+  ]
+}

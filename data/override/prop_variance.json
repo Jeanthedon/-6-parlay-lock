@@ -1,0 +1,19 @@
+{
+  "strikeouts": "low",
+  "pitching_outs": "low",
+  "hits": "low",
+  "total_bases": "medium",
+  "home_runs": "high",
+  "walks": "medium",
+  "rbi": "medium",
+  "runs": "medium",
+  
+  "pass_yards": "medium",
+  "receptions": "low",
+  "rec_yards": "medium",
+  "rush_yards": "medium",
+  "pass_tds": "high",
+  "rec_tds": "high",
+  "rush_tds": "high",
+  "rush_attempts": "low"
+}

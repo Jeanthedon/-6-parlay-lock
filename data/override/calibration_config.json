@@ -1,0 +1,116 @@
+{
+  "version": "1.1",
+  "last_updated": "2025-10-14T00:00:00",
+  "enabled": true,
+  "global_multiplier": 0.98,
+  "confidence_adjustments": {
+    "75": {
+      "multiplier": 0.89,
+      "adjustment": -8.3,
+      "reason": "Expected 75%, actually hit 66.7%"
+    },
+    "80": {
+      "multiplier": 0.91,
+      "adjustment": -7.2,
+      "reason": "Expected 80%, actually hit 72.8%"
+    },
+    "85": {
+      "multiplier": 0.93,
+      "adjustment": -6.0,
+      "reason": "Expected 85%, actually hit 79.0%"
+    },
+    "90": {
+      "multiplier": 0.95,
+      "adjustment": -4.5,
+      "reason": "Expected 90%, actually hit 85.5%"
+    }
+  },
+  "market_multipliers": {
+    "Passing Yards": {
+      "multiplier": 1.08,
+      "hit_rate": 72.5,
+      "variance": "low",
+      "sample_size": 45
+    },
+    "Rushing Yards": {
+      "multiplier": 0.94,
+      "hit_rate": 63.2,
+      "variance": "medium",
+      "sample_size": 38
+    },
+    "Receiving Yards": {
+      "multiplier": 1.02,
+      "hit_rate": 68.4,
+      "variance": "low",
+      "sample_size": 52
+    },
+    "Receptions": {
+      "multiplier": 1.12,
+      "hit_rate": 75.1,
+      "variance": "low",
+      "sample_size": 41
+    },
+    "Pass Completions": {
+      "multiplier": 1.15,
+      "hit_rate": 77.3,
+      "variance": "low",
+      "sample_size": 33
+    },
+    "Passing TDs": {
+      "multiplier": 0.87,
+      "hit_rate": 58.5,
+      "variance": "high",
+      "sample_size": 29
+    },
+    "Rushing TDs": {
+      "multiplier": 0.82,
+      "hit_rate": 55.1,
+      "variance": "high",
+      "sample_size": 22
+    },
+    "Rush+Rec TDs": {
+      "multiplier": 0.79,
+      "hit_rate": 53.0,
+      "variance": "high",
+      "sample_size": 18
+    },
+    "Rushing Attempts": {
+      "multiplier": 0.98,
+      "hit_rate": 65.8,
+      "variance": "medium",
+      "sample_size": 27
+    },
+    "Pass Attempts": {
+      "multiplier": 1.05,
+      "hit_rate": 70.5,
+      "variance": "low",
+      "sample_size": 31
+    },
+    "Interceptions": {
+      "multiplier": 0.75,
+      "hit_rate": 50.3,
+      "variance": "high",
+      "sample_size": 15
+    },
+    "Longest Completion": {
+      "multiplier": 0.81,
+      "hit_rate": 54.4,
+      "variance": "high",
+      "sample_size": 12
+    },
+    "Longest Reception": {
+      "multiplier": 0.83,
+      "hit_rate": 55.7,
+      "variance": "high",
+      "sample_size": 14
+    }
+  },
+  "variance_penalties": {
+    "high": -5.0,
+    "medium": -2.0,
+    "low": 0.0
+  },
+  "min_confidence_floor": 50.0,
+  "max_confidence_cap": 95.0,
+  "notes": "Sample calibration config based on typical NFL betting results. Run confidence_calibrator.py with real data to generate accurate multipliers."
+}

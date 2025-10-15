@@ -1,0 +1,18 @@
+{
+  "Justin Steele": {
+    "strikeouts": ["OVER", "OVER", "OVER", "OVER", "UNDER"],
+    "pitching_outs": ["OVER", "OVER", "UNDER", "OVER", "OVER"]
+  },
+  "Shohei Ohtani": {
+    "total_bases": ["OVER", "OVER", "OVER", "UNDER", "OVER"],
+    "hits": ["OVER", "OVER", "OVER", "OVER", "OVER"]
+  },
+  "Austin Riley": {
+    "hits": ["UNDER", "UNDER", "UNDER", "OVER", "UNDER"],
+    "total_bases": ["UNDER", "UNDER", "OVER", "UNDER", "UNDER"]
+  },
+  "Paul Goldschmidt": {
+    "hits": ["OVER", "OVER", "UNDER", "OVER", "OVER"],
+    "total_bases": ["OVER", "OVER", "OVER", "UNDER", "OVER"]
+  }
+}

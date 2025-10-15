@@ -1,0 +1,18 @@
+{
+  "Justin Steele": {
+    "strikeouts": "good",
+    "pitching_outs": "neutral"
+  },
+  "Shohei Ohtani": {
+    "total_bases": "good",
+    "hits": "good"
+  },
+  "Austin Riley": {
+    "hits": "bad",
+    "total_bases": "bad"
+  },
+  "Paul Goldschmidt": {
+    "hits": "neutral",
+    "total_bases": "good"
+  }
+}

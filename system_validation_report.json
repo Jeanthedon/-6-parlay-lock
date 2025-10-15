@@ -1,0 +1,69 @@
+{
+  "validation_summary": {
+    "total_tests": 6,
+    "passed_tests": 1,
+    "success_rate": 16.666666666666664,
+    "validation_time": 0.20389795303344727,
+    "recommendation": "FIX_ERRORS"
+  },
+  "test_results": {
+    "Python Version": {
+      "success": true,
+      "message": "Python 3.13.5",
+      "details": null,
+      "timestamp": 4.482269287109375e-05
+    },
+    "Package pandas": {
+      "success": true,
+      "message": "Available",
+      "details": null,
+      "timestamp": 5.1021575927734375e-05
+    },
+    "Package numpy": {
+      "success": true,
+      "message": "Available",
+      "details": null,
+      "timestamp": 5.5789947509765625e-05
+    },
+    "Package requests": {
+      "success": true,
+      "message": "Available",
+      "details": null,
+      "timestamp": 0.2020418643951416
+    },
+    "Package argparse": {
+      "success": true,
+      "message": "Available",
+      "details": null,
+      "timestamp": 0.20357894897460938
+    },
+    "Package json": {
+      "success": true,
+      "message": "Available",
+      "details": null,
+      "timestamp": 0.20359086990356445
+    },
+    "Package csv": {
+      "success": true,
+      "message": "Available",
+      "details": null,
+      "timestamp": 0.20359587669372559
+    },
+    "Dependencies": {
+      "success": true,
+      "message": "All required packages available",
+      "details": null,
+      "timestamp": 0.2035977840423584
+    },
+    "Outlier CSV Files": {
+      "success": false,
+      "message": "No all_props_organized_*.csv files found",
+      "details": null,
+      "timestamp": 0.20392298698425293
+    }
+  },
+  "errors": [
+    "Outlier CSV Files: No all_props_organized_*.csv files found"
+  ],
+  "warnings": []
+}

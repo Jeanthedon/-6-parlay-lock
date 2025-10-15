@@ -1,0 +1,209 @@
+{
+  "Drake Maye": {
+    "passing": "22/30 273 9.1 0 0 4-6 64.1 101.1",
+    "rushing": "3 12 4.0 0 9"
+  },
+  "TreVeyon Henderson": {
+    "rushing": "6 24 4.0 0 13",
+    "receiving": "2 3 1.5 0 4 3",
+    "fumbles": "0 0 1",
+    "kickReturns": "1 23 23.0 23 0"
+  },
+  "Antonio Gibson": {
+    "rushing": "6 21 3.5 0 8",
+    "receiving": "1 5 5.0 0 5 1",
+    "fumbles": "1 0 0",
+    "kickReturns": "2 49 24.5 25 0"
+  },
+  "Rhamondre Stevenson": {
+    "rushing": "7 14 2.0 2 7",
+    "receiving": "2 13 6.5 0 7 2",
+    "fumbles": "1 1 0",
+    "kickReturns": "2 40 20.0 23 0"
+  },
+  "Stefon Diggs": {
+    "receiving": "10 146 14.6 0 32 12"
+  },
+  "Hunter Henry": {
+    "receiving": "2 46 23.0 0 24 4"
+  },
+  "Kayshon Boutte": {
+    "receiving": "3 43 14.3 0 19 3"
+  },
+  "DeMario Douglas": {
+    "receiving": "2 17 8.5 0 10 3"
+  },
+  "Jaylinn Hawkins": {
+    "fumbles": "0 0 1",
+    "defensive": "3 2 0.5 0 0 1 0"
+  },
+  "Joshua Farmer": {
+    "fumbles": "0 0 1",
+    "defensive": "2 0 0 0 0 0 0"
+  },
+  "Robert Spillane": {
+    "defensive": "8 5 0 0 0 0 0"
+  },
+  "Christian Elliss": {
+    "defensive": "8 4 0 0 0 0 0"
+  },
+  "Marcus Jones": {
+    "defensive": "7 5 0 1 2 0 0",
+    "interceptions": "1 0 0",
+    "puntReturns": "1 0 0.0 0 0"
+  },
+  "Jack Gibbens": {
+    "defensive": "6 3 0 0 0 0 0"
+  },
+  "Christian Gonzalez": {
+    "defensive": "6 2 0 0 1 0 0"
+  },
+  "Harold Landry III": {
+    "defensive": "5 4 0 0 0 1 0"
+  },
+  "Carlton Davis III": {
+    "defensive": "4 3 0 0 0 1 0"
+  },
+  "Craig Woodson": {
+    "defensive": "4 3 0 0 0 0 0"
+  },
+  "Milton Williams": {
+    "defensive": "4 2 0.5 0 0 1 0"
+  },
+  "Khyiris Tonga": {
+    "defensive": "3 1 0 0 0 0 0"
+  },
+  "Christian Barmore": {
+    "defensive": "2 2 0 0 0 1 0"
+  },
+  "Jahlani Tavai": {
+    "defensive": "2 1 0 0 0 0 0"
+  },
+  "Elijah Ponder": {
+    "defensive": "2 1 0 0 0 0 0"
+  },
+  "Kyle Dugger": {
+    "defensive": "1 1 0 0 0 0 0"
+  },
+  "Anfernee Jennings": {
+    "defensive": "1 0 0 0 0 0 0"
+  },
+  "Keion White": {
+    "defensive": "1 0 0 0 0 0 0"
+  },
+  "Dell Pettus": {
+    "defensive": "1 0 0 0 0 0 0"
+  },
+  "Andy Borregales": {
+    "kicking": "3/3 100.0 52 2/2 11"
+  },
+  "Bryce Baringer": {
+    "punting": "4 191 47.8 1 3 73"
+  },
+  "Josh Allen": {
+    "passing": "22/31 253 8.2 2 1 1-8 50.3 103.3",
+    "rushing": "9 53 5.9 0 19",
+    "fumbles": "1 1 0"
+  },
+  "James Cook": {
+    "rushing": "15 49 3.3 0 9",
+    "receiving": "0 0 0.0 0 0 1"
+  },
+  "Ty Johnson": {
+    "rushing": "2 10 5.0 0 7",
+    "kickReturns": "2 43 21.5 24 0"
+  },
+  "Khalil Shakir": {
+    "rushing": "1 5 5.0 0 5",
+    "receiving": "6 45 7.5 0 18 9",
+    "defensive": "1 1 0 0 0 0 0"
+  },
+  "Ray Davis": {
+    "rushing": "2 1 0.5 0 1"
+  },
+  "Dalton Kincaid": {
+    "receiving": "6 108 18.0 0 23 6"
+  },
+  "Joshua Palmer": {
+    "receiving": "2 36 18.0 0 23 2"
+  },
+  "Curtis Samuel": {
+    "receiving": "2 26 13.0 1 20 2",
+    "kickReturns": "3 84 28.0 31 0"
+  },
+  "Keon Coleman": {
+    "receiving": "4 23 5.8 1 13 7",
+    "fumbles": "1 1 0"
+  },
+  "Dawson Knox": {
+    "receiving": "2 15 7.5 0 8 2"
+  },
+  "Tyrell Shavers": {
+    "receiving": "0 0 0.0 0 0 1",
+    "defensive": "1 0 0 0 0 0 0"
+  },
+  "Terrel Bernard": {
+    "fumbles": "0 0 1",
+    "defensive": "6 6 0 1 0 0 0"
+  },
+  "Greg Rousseau": {
+    "defensive": "6 5 1 2 0 3 0"
+  },
+  "Matt Milano": {
+    "defensive": "6 3 0 0 0 0 0"
+  },
+  "Shaq Thompson": {
+    "defensive": "5 4 1 1 0 1 0"
+  },
+  "Tre'Davious White": {
+    "defensive": "4 4 0 1 0 0 0"
+  },
+  "Christian Benford": {
+    "defensive": "4 4 0 0 0 0 0"
+  },
+  "Taylor Rapp": {
+    "defensive": "3 2 0 0 0 0 0"
+  },
+  "Deone Walker": {
+    "defensive": "3 2 0.5 1 0 1 0"
+  },
+  "Cole Bishop": {
+    "defensive": "2 2 1 0 0 1 0"
+  },
+  "Taron Johnson": {
+    "defensive": "2 2 0 0 0 0 0"
+  },
+  "Reggie Gilliam": {
+    "defensive": "2 2 0 0 0 0 0"
+  },
+  "Sam Franklin Jr.": {
+    "defensive": "2 2 0 0 0 0 0"
+  },
+  "Phidarian Mathis": {
+    "defensive": "2 2 0 0 0 0 0"
+  },
+  "Joe Andreessen": {
+    "defensive": "2 1 0 0 0 0 0"
+  },
+  "DaQuan Jones": {
+    "defensive": "2 0 0 0 0 1 0"
+  },
+  "AJ Epenesa": {
+    "defensive": "2 0 0.5 0 1 1 0"
+  },
+  "Joey Bosa": {
+    "defensive": "1 1 0 0 0 0 0"
+  },
+  "Cam Lewis": {
+    "defensive": "1 1 0 0 0 0 0"
+  },
+  "Zion Logue": {
+    "defensive": "1 1 0 0 0 0 0"
+  },
+  "Matt Prater": {
+    "kicking": "2/2 100.0 45 2/2 8"
+  },
+  "Mitch Wishnowsky": {
+    "punting": "2 70 35.0 0 1 43"
+  }
+}

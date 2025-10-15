@@ -1,0 +1,42 @@
+{
+  "test_name": "confidence_80_15",
+  "timestamp": "20251005_145710",
+  "tuning_config": {
+    "sensor_impact_threshold": 0.3,
+    "sensor_projection_threshold": 0.2,
+    "sensor_weights": {
+      "hit_force": 0.35,
+      "acceleration": 0.25,
+      "reaction_time": 0.2,
+      "positioning": 0.15,
+      "fatigue_index": 0.05
+    },
+    "prime_video_boost": 0.032,
+    "prime_video_fade": -0.048,
+    "base_confidence": 80,
+    "intelligence_boost": 15,
+    "sensor_confidence_weight": 0.4,
+    "narrative_confidence_weight": 0.3,
+    "rule_confidence_weight": 0.2,
+    "incentive_confidence_weight": 0.1,
+    "edge_amplification": 1.2,
+    "confidence_edge_multiplier": 0.3,
+    "intelligence_edge_bonus": 5.0,
+    "parlay_min_confidence": 85,
+    "parlay_min_edge": 0.0,
+    "parlay_correlation_penalty": 0.1,
+    "parlay_same_game_boost": 0.05,
+    "parlay_max_legs": 6
+  },
+  "metrics": {
+    "props_processed": 1254,
+    "actionable_plays": 598,
+    "hit_rate": 0.4768740031897927,
+    "avg_confidence": 85.42889657897625,
+    "avg_edge": -0.9111625884828358,
+    "high_confidence_plays": 394,
+    "parlay_candidates": 394,
+    "intelligence_coverage": 1.0
+  },
+  "score": 104.94567675813441
+}

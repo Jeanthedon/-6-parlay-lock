@@ -1,0 +1,13 @@
+player,prop,line,model_pick,confidence,final_pick,override,result
+Tyreek Hill,receiving_yds,89.5,over,85.99,under,flip,miss
+Josh Allen,passing_yds,,over,80.77,over,keep,hit
+Pat Mahome,passing_yds,278.5,over,65.56,over,keep,hit
+Justin Jefferson,receiving_yds,87.5,under,61.25,under,keep,miss
+Christian McCaffrey,rush_tds,0.0,over,70.69,over,keep,miss
+Davante Adams,receptions,6.5,under,88.87,under,keep,miss
+Tyreek Hill,receiving_yds,89.5,over,85.99,under,flip,miss
+Josh Allen,passing_yds,,over,80.77,over,keep,hit
+Pat Mahome,passing_yds,278.5,over,65.56,over,keep,hit
+Justin Jefferson,receiving_yds,87.5,under,61.25,under,keep,miss
+Christian McCaffrey,rush_tds,0.0,over,70.69,over,keep,miss
+Davante Adams,receptions,6.5,under,88.87,under,keep,miss

@@ -1,0 +1,369 @@
+{
+  "week": 5,
+  "intelligence_active": true,
+  "total_props": 1222,
+  "actionable_plays": [
+    {
+      "player": "JuJu Smith-Schuster",
+      "team": "KC",
+      "opponent": "",
+      "matchup": "KC vs ",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 1.56,
+      "recommendation": "OVER",
+      "confidence": 56,
+      "edge": 212.0,
+      "tier": "\u2705 EDGE",
+      "intelligence_flags": "FEATURED",
+      "reasons": [
+        "\ud83c\udf2b Medium Volatility",
+        "\u2194\ufe0f Mixed Form (50%)",
+        "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)",
+        "\ud83d\udcd0 Model > Line by +1.06 \u2192 Over lean",
+        "\ud83e\udded Market drift against our lean (+0.00)"
+      ],
+      "tags": {
+        "matchup": [],
+        "volatility": [
+          "\ud83c\udf2b Medium Volatility"
+        ],
+        "trend": [
+          "\u2194\ufe0f Mixed Form (50%)"
+        ],
+        "presentation": [
+          "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)"
+        ],
+        "storyline": [],
+        "market": [
+          "\ud83d\udcd0 Model > Line by +1.06 \u2192 Over lean",
+          "\ud83e\udded Market drift against our lean (+0.00)"
+        ]
+      },
+      "std_dev": 0.55
+    },
+    {
+      "player": "Tyquan Thornton",
+      "team": "KC",
+      "opponent": "",
+      "matchup": "KC vs ",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 1.81,
+      "recommendation": "OVER",
+      "confidence": 57,
+      "edge": 262.0,
+      "tier": "\u2705 EDGE",
+      "intelligence_flags": "FEATURED",
+      "reasons": [
+        "\ud83c\udf2b Medium Volatility",
+        "\u2194\ufe0f Mixed Form (50%)",
+        "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)",
+        "\ud83d\udcd0 Model > Line by +1.31 \u2192 Over lean",
+        "\ud83e\udded Market drift against our lean (+0.00)"
+      ],
+      "tags": {
+        "matchup": [],
+        "volatility": [
+          "\ud83c\udf2b Medium Volatility"
+        ],
+        "trend": [
+          "\u2194\ufe0f Mixed Form (50%)"
+        ],
+        "presentation": [
+          "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)"
+        ],
+        "storyline": [],
+        "market": [
+          "\ud83d\udcd0 Model > Line by +1.31 \u2192 Over lean",
+          "\ud83e\udded Market drift against our lean (+0.00)"
+        ]
+      },
+      "std_dev": 0.55
+    },
+    {
+      "player": "Amari Odom",
+      "team": "KENN",
+      "opponent": "",
+      "matchup": "KENN vs ",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 1.59,
+      "recommendation": "OVER",
+      "confidence": 56,
+      "edge": 218.00000000000003,
+      "tier": "\u2705 EDGE",
+      "intelligence_flags": "FEATURED",
+      "reasons": [
+        "\ud83c\udf2b Medium Volatility",
+        "\u2194\ufe0f Mixed Form (50%)",
+        "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)",
+        "\ud83d\udcd0 Model > Line by +1.09 \u2192 Over lean",
+        "\ud83e\udded Market drift against our lean (+0.00)"
+      ],
+      "tags": {
+        "matchup": [],
+        "volatility": [
+          "\ud83c\udf2b Medium Volatility"
+        ],
+        "trend": [
+          "\u2194\ufe0f Mixed Form (50%)"
+        ],
+        "presentation": [
+          "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)"
+        ],
+        "storyline": [],
+        "market": [
+          "\ud83d\udcd0 Model > Line by +1.09 \u2192 Over lean",
+          "\ud83e\udded Market drift against our lean (+0.00)"
+        ]
+      },
+      "std_dev": 0.55
+    },
+    {
+      "player": "Bo Jackson",
+      "team": "OSU",
+      "opponent": "",
+      "matchup": "OSU vs ",
+      "prop_type": "Rush Yards",
+      "line": 60.5,
+      "projection": 59.02,
+      "recommendation": "UNDER",
+      "confidence": 58,
+      "edge": -2.4462809917355317,
+      "tier": "\u2705 EDGE",
+      "intelligence_flags": "FEATURED",
+      "reasons": [
+        "\ud83c\udf2b Medium Volatility",
+        "\u2194\ufe0f Mixed Form (50%)",
+        "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)",
+        "\ud83d\udcd0 Model < Line by -1.48 \u2192 Under lean",
+        "\ud83e\udded Market drift against our lean (+0.00)"
+      ],
+      "tags": {
+        "matchup": [],
+        "volatility": [
+          "\ud83c\udf2b Medium Volatility"
+        ],
+        "trend": [
+          "\u2194\ufe0f Mixed Form (50%)"
+        ],
+        "presentation": [
+          "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)"
+        ],
+        "storyline": [],
+        "market": [
+          "\ud83d\udcd0 Model < Line by -1.48 \u2192 Under lean",
+          "\ud83e\udded Market drift against our lean (+0.00)"
+        ]
+      },
+      "std_dev": 0.55
+    },
+    {
+      "player": "Hudson Clement",
+      "team": "ILL",
+      "opponent": "",
+      "matchup": "ILL vs ",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 1.51,
+      "recommendation": "OVER",
+      "confidence": 56,
+      "edge": 202.0,
+      "tier": "\u2705 EDGE",
+      "intelligence_flags": "FEATURED",
+      "reasons": [
+        "\ud83c\udf2b Medium Volatility",
+        "\u2194\ufe0f Mixed Form (50%)",
+        "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)",
+        "\ud83d\udcd0 Model > Line by +1.01 \u2192 Over lean",
+        "\ud83e\udded Market drift against our lean (+0.00)"
+      ],
+      "tags": {
+        "matchup": [],
+        "volatility": [
+          "\ud83c\udf2b Medium Volatility"
+        ],
+        "trend": [
+          "\u2194\ufe0f Mixed Form (50%)"
+        ],
+        "presentation": [
+          "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)"
+        ],
+        "storyline": [],
+        "market": [
+          "\ud83d\udcd0 Model > Line by +1.01 \u2192 Over lean",
+          "\ud83e\udded Market drift against our lean (+0.00)"
+        ]
+      },
+      "std_dev": 0.55
+    },
+    {
+      "player": "Justin Bowick",
+      "team": "ILL",
+      "opponent": "",
+      "matchup": "ILL vs ",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 1.61,
+      "recommendation": "OVER",
+      "confidence": 56,
+      "edge": 222.00000000000003,
+      "tier": "\u2705 EDGE",
+      "intelligence_flags": "FEATURED",
+      "reasons": [
+        "\ud83c\udf2b Medium Volatility",
+        "\u2194\ufe0f Mixed Form (50%)",
+        "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)",
+        "\ud83d\udcd0 Model > Line by +1.11 \u2192 Over lean",
+        "\ud83e\udded Market drift against our lean (+0.00)"
+      ],
+      "tags": {
+        "matchup": [],
+        "volatility": [
+          "\ud83c\udf2b Medium Volatility"
+        ],
+        "trend": [
+          "\u2194\ufe0f Mixed Form (50%)"
+        ],
+        "presentation": [
+          "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)"
+        ],
+        "storyline": [],
+        "market": [
+          "\ud83d\udcd0 Model > Line by +1.11 \u2192 Over lean",
+          "\ud83e\udded Market drift against our lean (+0.00)"
+        ]
+      },
+      "std_dev": 0.55
+    },
+    {
+      "player": "E.J. Williams",
+      "team": "IND",
+      "opponent": "",
+      "matchup": "IND vs ",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 1.61,
+      "recommendation": "OVER",
+      "confidence": 56,
+      "edge": 222.00000000000003,
+      "tier": "\u2705 EDGE",
+      "intelligence_flags": "FEATURED",
+      "reasons": [
+        "\ud83c\udf2b Medium Volatility",
+        "\u2194\ufe0f Mixed Form (50%)",
+        "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)",
+        "\ud83d\udcd0 Model > Line by +1.11 \u2192 Over lean",
+        "\ud83e\udded Market drift against our lean (+0.00)"
+      ],
+      "tags": {
+        "matchup": [],
+        "volatility": [
+          "\ud83c\udf2b Medium Volatility"
+        ],
+        "trend": [
+          "\u2194\ufe0f Mixed Form (50%)"
+        ],
+        "presentation": [
+          "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)"
+        ],
+        "storyline": [],
+        "market": [
+          "\ud83d\udcd0 Model > Line by +1.11 \u2192 Over lean",
+          "\ud83e\udded Market drift against our lean (+0.00)"
+        ]
+      },
+      "std_dev": 0.55
+    },
+    {
+      "player": "Roman Hemby",
+      "team": "IND",
+      "opponent": "",
+      "matchup": "IND vs ",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 1.51,
+      "recommendation": "OVER",
+      "confidence": 56,
+      "edge": 202.0,
+      "tier": "\u2705 EDGE",
+      "intelligence_flags": "FEATURED",
+      "reasons": [
+        "\ud83c\udf2b Medium Volatility",
+        "\u2194\ufe0f Mixed Form (50%)",
+        "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)",
+        "\ud83d\udcd0 Model > Line by +1.01 \u2192 Over lean",
+        "\ud83e\udded Market drift against our lean (+0.00)"
+      ],
+      "tags": {
+        "matchup": [],
+        "volatility": [
+          "\ud83c\udf2b Medium Volatility"
+        ],
+        "trend": [
+          "\u2194\ufe0f Mixed Form (50%)"
+        ],
+        "presentation": [
+          "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)"
+        ],
+        "storyline": [],
+        "market": [
+          "\ud83d\udcd0 Model > Line by +1.01 \u2192 Over lean",
+          "\ud83e\udded Market drift against our lean (+0.00)"
+        ]
+      },
+      "std_dev": 0.55
+    },
+    {
+      "player": "Dierre Hill",
+      "team": "ORE",
+      "opponent": "",
+      "matchup": "ORE vs ",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 1.52,
+      "recommendation": "OVER",
+      "confidence": 56,
+      "edge": 204.0,
+      "tier": "\u2705 EDGE",
+      "intelligence_flags": "FEATURED",
+      "reasons": [
+        "\ud83c\udf2b Medium Volatility",
+        "\u2194\ufe0f Mixed Form (50%)",
+        "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)",
+        "\ud83d\udcd0 Model > Line by +1.02 \u2192 Over lean",
+        "\ud83e\udded Market drift against our lean (+0.00)"
+      ],
+      "tags": {
+        "matchup": [],
+        "volatility": [
+          "\ud83c\udf2b Medium Volatility"
+        ],
+        "trend": [
+          "\u2194\ufe0f Mixed Form (50%)"
+        ],
+        "presentation": [
+          "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)"
+        ],
+        "storyline": [],
+        "market": [
+          "\ud83d\udcd0 Model > Line by +1.02 \u2192 Over lean",
+          "\ud83e\udded Market drift against our lean (+0.00)"
+        ]
+      },
+      "std_dev": 0.55
+    }
+  ],
+  "intelligence_summary": {
+    "mode": "enhanced",
+    "total_plays": 9,
+    "sensor_enhanced": 0,
+    "rule_adjusted": 0,
+    "narrative_supported": 0,
+    "incentive_boosted": 0,
+    "avg_confidence": 56.333333333333336,
+    "avg_edge": 0.0
+  },
+  "timestamp": "2025-10-06T12:59:31.449337"
+}

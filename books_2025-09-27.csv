@@ -1,0 +1,21 @@
+player,team,market,books_line,sportsbook
+José Ramírez,CLE,Hits,1.5,DraftKings
+Steven Kwan,CLE,Hits,1.5,FanDuel
+Elly De La Cruz,CIN,Hits,1.5,PointsBet
+José Ramírez,CLE,Home Runs,0.5,DraftKings  
+Elly De La Cruz,CIN,Home Runs,0.5,FanDuel
+Steven Kwan,CLE,Stolen Bases,0.5,PointsBet
+José Ramírez,CLE,RBIs,1.5,DraftKings
+Elly De La Cruz,CIN,RBIs,1.5,FanDuel
+Steven Kwan,CLE,Runs,1.5,PointsBet
+José Ramírez,CLE,Total Bases,2.5,DraftKings
+Elly De La Cruz,CIN,Total Bases,2.5,FanDuel
+Steven Kwan,CLE,Total Bases,1.5,PointsBet
+Team,CLE,Team Runs,4.5,DraftKings
+Team,CIN,Team Runs,4.5,FanDuel
+José Ramírez,CLE,Longest Hit,310.5,PointsBet
+Elly De La Cruz,CIN,Longest Hit,320.5,DraftKings
+Steven Kwan,CLE,Longest Hit,280.5,FanDuel
+José Ramírez,CLE,Strikeouts,1.5,DraftKings
+Elly De La Cruz,CIN,Strikeouts,2.5,FanDuel
+Steven Kwan,CLE,Strikeouts,0.5,PointsBet

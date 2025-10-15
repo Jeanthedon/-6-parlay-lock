@@ -1,0 +1,70 @@
+{
+  "league": "nfl",
+  "date": "2025-10-12",
+  "props": [
+    {
+      "player": "Christian McCaffrey",
+      "team": "SF",
+      "prop_type": "rushing_yards",
+      "line": 79.5,
+      "model_proj": 92.3,
+      "variance": "medium"
+    },
+    {
+      "player": "Amon-Ra St. Brown",
+      "team": "DET",
+      "prop_type": "receiving_yards",
+      "line": 74.5,
+      "model_proj": 88.2,
+      "variance": "medium"
+    },
+    {
+      "player": "CeeDee Lamb",
+      "team": "DAL",
+      "prop_type": "receptions",
+      "line": 6.5,
+      "model_proj": 7.6,
+      "variance": "medium"
+    },
+    {
+      "player": "Breece Hall",
+      "team": "NYJ",
+      "prop_type": "rushing_attempts",
+      "line": 16.5,
+      "model_proj": 19.2,
+      "variance": "low"
+    },
+    {
+      "player": "Travis Kelce",
+      "team": "KC",
+      "prop_type": "receiving_yards",
+      "line": 69.5,
+      "model_proj": 77.8,
+      "variance": "medium"
+    },
+    {
+      "player": "Lamar Jackson",
+      "team": "BAL",
+      "prop_type": "rushing_yards",
+      "line": 48.5,
+      "model_proj": 56.1,
+      "variance": "high"
+    },
+    {
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "prop_type": "rushing+receiving_yards",
+      "line": 92.5,
+      "model_proj": 103.4,
+      "variance": "medium"
+    },
+    {
+      "player": "Tyreek Hill",
+      "team": "MIA",
+      "prop_type": "longest_reception",
+      "line": 27.5,
+      "model_proj": 31.4,
+      "variance": "high"
+    }
+  ]
+}

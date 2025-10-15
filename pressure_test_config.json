@@ -1,0 +1,67 @@
+{
+  "target_system": {
+    "mode": "local",
+    "script_path": "optimized_6_parlay_system.py",
+    "description": "6 Parlay Lock System - Local execution mode"
+  },
+  "test_parameters": {
+    "max_concurrent_connections": 100,
+    "connection_timeout": 30,
+    "request_timeout": 10,
+    "stop_on_failure": false,
+    "collect_detailed_metrics": true,
+    "warm_cache": true
+  },
+  "load_profiles": {
+    "normal_day": {
+      "rps": 10,
+      "duration_seconds": 60,
+      "description": "Typical Tuesday/Wednesday light betting"
+    },
+    "game_day": {
+      "rps": 50,
+      "duration_seconds": 180,
+      "description": "Regular Sunday game day load"
+    },
+    "super_bowl": {
+      "peak_rps": 200,
+      "duration_seconds": 300,
+      "description": "Championship game peak load"
+    },
+    "playoff_intensity": {
+      "peak_rps": 150,
+      "duration_seconds": 240,
+      "description": "Playoff weekend high intensity"
+    }
+  },
+  "chaos_settings": {
+    "enable_chaos": false,
+    "failure_injection_rate": 0.001,
+    "corrupt_data_rate": 0.01,
+    "network_delay_ms": 100,
+    "random_timeouts": false
+  },
+  "monitoring": {
+    "enable_live_stats": true,
+    "snapshot_interval_seconds": 1,
+    "alert_thresholds": {
+      "error_rate_percent": 5,
+      "p99_latency_ms": 5000,
+      "cpu_usage_percent": 90,
+      "memory_usage_percent": 90
+    }
+  },
+  "success_criteria": {
+    "max_error_rate": 0.05,
+    "max_p99_latency_ms": 5000,
+    "min_throughput_rps": 5,
+    "max_cpu_percent": 95,
+    "max_memory_percent": 95
+  },
+  "output": {
+    "save_detailed_report": true,
+    "report_format": "json",
+    "save_metrics_csv": true,
+    "print_live_stats": true
+  }
+}

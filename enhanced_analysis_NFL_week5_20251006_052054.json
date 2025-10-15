@@ -1,0 +1,6507 @@
+{
+  "week": 5,
+  "intelligence_active": true,
+  "total_props": 636,
+  "actionable_plays": [
+    {
+      "player": "Xavier Worthy + Brian Thomas",
+      "prop_type": "Rush+Rec TDs (Combo)",
+      "line": 0.5,
+      "projection": -0.68,
+      "edge": -1.1800000000000002,
+      "edge_percent": -236.00000000000003,
+      "recommendation": "UNDER",
+      "confidence": 87.61289212870449,
+      "timestamp": "2025-10-06T05:20:54.784661",
+      "intelligence_data": {
+        "sensor_impact": 6.537630709568163,
+        "sensor_multiplier": 1.3075261419136326,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy + Brian Thomas",
+      "prop_type": "Rush+Rec TDs (Combo)",
+      "line": 1.5,
+      "projection": 0.97,
+      "edge": -0.53,
+      "edge_percent": -35.333333333333336,
+      "recommendation": "OVER",
+      "confidence": 87.61289212870449,
+      "timestamp": "2025-10-06T05:20:54.784726",
+      "intelligence_data": {
+        "sensor_impact": 6.537630709568163,
+        "sensor_multiplier": 1.3075261419136326,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Completions in First 10 Pass Attempts",
+      "line": 6.5,
+      "projection": 5.6,
+      "edge": -0.9000000000000004,
+      "edge_percent": -13.846153846153852,
+      "recommendation": "PASS",
+      "confidence": 90.85309285586914,
+      "timestamp": "2025-10-06T05:20:54.784770",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Receiving Yards in First 2 Receptions",
+      "line": 19.5,
+      "projection": 18.29,
+      "edge": -1.2100000000000009,
+      "edge_percent": -6.20512820512821,
+      "recommendation": "PASS",
+      "confidence": 75.48255957012309,
+      "timestamp": "2025-10-06T05:20:54.784797",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Completions in First 10 Pass Attempts",
+      "line": 6.5,
+      "projection": 5.390000000000001,
+      "edge": -1.1099999999999994,
+      "edge_percent": -17.076923076923066,
+      "recommendation": "PASS",
+      "confidence": 91.80333146545826,
+      "timestamp": "2025-10-06T05:20:54.784819",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Receiving Yards in First 2 Receptions",
+      "line": 11.5,
+      "projection": 10.0,
+      "edge": -1.5,
+      "edge_percent": -13.043478260869565,
+      "recommendation": "PASS",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.784828",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brian Thomas",
+      "prop_type": "Receiving Yards in First 2 Receptions",
+      "line": 21.5,
+      "projection": 19.990000000000002,
+      "edge": -1.509999999999998,
+      "edge_percent": -7.023255813953479,
+      "recommendation": "PASS",
+      "confidence": 75.54575571050499,
+      "timestamp": "2025-10-06T05:20:54.784857",
+      "intelligence_data": {
+        "sensor_impact": 6.166414694199348,
+        "sensor_multiplier": 1.2332829388398696,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Hunter",
+      "prop_type": "Receiving Yards in First 2 Receptions",
+      "line": 18.5,
+      "projection": 17.06,
+      "edge": -1.4400000000000013,
+      "edge_percent": -7.78378378378379,
+      "recommendation": "PASS",
+      "confidence": 79.03468114050668,
+      "timestamp": "2025-10-06T05:20:54.784902",
+      "intelligence_data": {
+        "sensor_impact": 6.822371190979699,
+        "sensor_multiplier": 1.3644742381959398,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Josh AlIen",
+      "prop_type": "Sacks",
+      "line": 0.5,
+      "projection": 0.45999999999999996,
+      "edge": -0.040000000000000036,
+      "edge_percent": -8.000000000000007,
+      "recommendation": "OVER",
+      "confidence": 77.06377739548549,
+      "timestamp": "2025-10-06T05:20:54.784920",
+      "intelligence_data": {
+        "sensor_impact": 6.021259131828492,
+        "sensor_multiplier": 1.2042518263656983,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Josh AlIen",
+      "prop_type": "Sacks",
+      "line": 1.5,
+      "projection": 0.73,
+      "edge": -0.77,
+      "edge_percent": -51.33333333333333,
+      "recommendation": "PASS",
+      "confidence": 86.06377739548547,
+      "timestamp": "2025-10-06T05:20:54.784930",
+      "intelligence_data": {
+        "sensor_impact": 6.021259131828492,
+        "sensor_multiplier": 1.2042518263656983,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Josh AlIen",
+      "prop_type": "Sacks",
+      "line": 0.25,
+      "projection": -0.08999999999999997,
+      "edge": -0.33999999999999997,
+      "edge_percent": -136.0,
+      "recommendation": "OVER",
+      "confidence": 86.06377739548547,
+      "timestamp": "2025-10-06T05:20:54.784937",
+      "intelligence_data": {
+        "sensor_impact": 6.021259131828492,
+        "sensor_multiplier": 1.2042518263656983,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Pass TDs",
+      "line": 1.5,
+      "projection": 0.5700000000000001,
+      "edge": -0.9299999999999999,
+      "edge_percent": -62.0,
+      "recommendation": "UNDER",
+      "confidence": 90.85309285586914,
+      "timestamp": "2025-10-06T05:20:54.784945",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Pass TDs",
+      "line": 2.5,
+      "projection": 1.85,
+      "edge": -0.6499999999999999,
+      "edge_percent": -25.999999999999996,
+      "recommendation": "PASS",
+      "confidence": 90.85309285586914,
+      "timestamp": "2025-10-06T05:20:54.784953",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.51,
+      "edge": -1.01,
+      "edge_percent": -202.0,
+      "recommendation": "UNDER",
+      "confidence": 90.85309285586914,
+      "timestamp": "2025-10-06T05:20:54.784960",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Rush Attempts",
+      "line": 4.5,
+      "projection": 4.07,
+      "edge": -0.4299999999999997,
+      "edge_percent": -9.555555555555548,
+      "recommendation": "PASS",
+      "confidence": 84.96420396698025,
+      "timestamp": "2025-10-06T05:20:54.785024",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Longest Rush",
+      "line": 19.5,
+      "projection": 18.32,
+      "edge": -1.1799999999999997,
+      "edge_percent": -6.051282051282049,
+      "recommendation": "PASS",
+      "confidence": 77.95565695843325,
+      "timestamp": "2025-10-06T05:20:54.785064",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Rush Yards",
+      "line": 19.5,
+      "projection": 18.05,
+      "edge": -1.4499999999999993,
+      "edge_percent": -7.435897435897432,
+      "recommendation": "PASS",
+      "confidence": 80.724887727664,
+      "timestamp": "2025-10-06T05:20:54.785150",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Rush Attempts",
+      "line": 2.5,
+      "projection": 1.27,
+      "edge": -1.23,
+      "edge_percent": -49.2,
+      "recommendation": "UNDER",
+      "confidence": 90.85309285586914,
+      "timestamp": "2025-10-06T05:20:54.785170",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Sacks Taken",
+      "line": 1.5,
+      "projection": 0.9099999999999999,
+      "edge": -0.5900000000000001,
+      "edge_percent": -39.333333333333336,
+      "recommendation": "OVER",
+      "confidence": 90.85309285586914,
+      "timestamp": "2025-10-06T05:20:54.785176",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.16000000000000003,
+      "edge": -0.33999999999999997,
+      "edge_percent": -68.0,
+      "recommendation": "OVER",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785183",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Longest Reception",
+      "line": 5.5,
+      "projection": 3.7600000000000002,
+      "edge": -1.7399999999999998,
+      "edge_percent": -31.636363636363633,
+      "recommendation": "UNDER",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785191",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Receiving Yards",
+      "line": 6.5,
+      "projection": 5.5,
+      "edge": -1.0,
+      "edge_percent": -15.384615384615385,
+      "recommendation": "PASS",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785205",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Longest Rush",
+      "line": 14.5,
+      "projection": 13.370000000000001,
+      "edge": -1.129999999999999,
+      "edge_percent": -7.793103448275855,
+      "recommendation": "PASS",
+      "confidence": 78.97762870108588,
+      "timestamp": "2025-10-06T05:20:54.785258",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Rush Attempts",
+      "line": 8.5,
+      "projection": 7.23,
+      "edge": -1.2699999999999996,
+      "edge_percent": -14.94117647058823,
+      "recommendation": "PASS",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785285",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Receptions",
+      "line": 1.5,
+      "projection": 0.48,
+      "edge": -1.02,
+      "edge_percent": -68.0,
+      "recommendation": "UNDER",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785291",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.93,
+      "edge": -0.5699999999999998,
+      "edge_percent": -12.666666666666663,
+      "recommendation": "PASS",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785311",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Receptions",
+      "line": 2.5,
+      "projection": 1.94,
+      "edge": -0.56,
+      "edge_percent": -22.400000000000002,
+      "recommendation": "OVER",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785318",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Receptions",
+      "line": 3.5,
+      "projection": 3.11,
+      "edge": -0.3900000000000001,
+      "edge_percent": -11.142857142857146,
+      "recommendation": "OVER",
+      "confidence": 85.67713609024845,
+      "timestamp": "2025-10-06T05:20:54.785324",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Receptions",
+      "line": 0.5,
+      "projection": -0.6900000000000001,
+      "edge": -1.19,
+      "edge_percent": -238.0,
+      "recommendation": "UNDER",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785331",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Rush Attempts",
+      "line": 5.5,
+      "projection": 4.720000000000001,
+      "edge": -0.7799999999999994,
+      "edge_percent": -14.181818181818171,
+      "recommendation": "PASS",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785344",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Rush Attempts",
+      "line": 9.5,
+      "projection": 8.280000000000001,
+      "edge": -1.2199999999999989,
+      "edge_percent": -12.842105263157883,
+      "recommendation": "PASS",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785351",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Rush Attempts",
+      "line": 8.0,
+      "projection": 7.390000000000001,
+      "edge": -0.6099999999999994,
+      "edge_percent": -7.624999999999993,
+      "recommendation": "PASS",
+      "confidence": 78.64142180453415,
+      "timestamp": "2025-10-06T05:20:54.785357",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Rush Attempts",
+      "line": 6.5,
+      "projection": 5.66,
+      "edge": -0.8399999999999999,
+      "edge_percent": -12.92307692307692,
+      "recommendation": "PASS",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785364",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Quarters with 5+ Rush Yards",
+      "line": 3.5,
+      "projection": 2.82,
+      "edge": -0.6800000000000002,
+      "edge_percent": -19.428571428571434,
+      "recommendation": "PASS",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785370",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Halves with 25+ Rush Yards",
+      "line": 1.5,
+      "projection": 1.04,
+      "edge": -0.45999999999999996,
+      "edge_percent": -30.666666666666664,
+      "recommendation": "OVER",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785378",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Harrison Butker",
+      "prop_type": "FG Made",
+      "line": 2.5,
+      "projection": 0.8699999999999999,
+      "edge": -1.6300000000000001,
+      "edge_percent": -65.2,
+      "recommendation": "UNDER",
+      "confidence": 84.19872368288993,
+      "timestamp": "2025-10-06T05:20:54.785395",
+      "intelligence_data": {
+        "sensor_impact": 5.399574560963311,
+        "sensor_multiplier": 1.0799149121926621,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Harrison Butker",
+      "prop_type": "FG Made",
+      "line": 3.5,
+      "projection": 2.9,
+      "edge": -0.6000000000000001,
+      "edge_percent": -17.142857142857146,
+      "recommendation": "PASS",
+      "confidence": 84.19872368288993,
+      "timestamp": "2025-10-06T05:20:54.785402",
+      "intelligence_data": {
+        "sensor_impact": 5.399574560963311,
+        "sensor_multiplier": 1.0799149121926621,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Harrison Butker",
+      "prop_type": "PAT Made",
+      "line": 3.5,
+      "projection": 2.5,
+      "edge": -1.0,
+      "edge_percent": -28.57142857142857,
+      "recommendation": "PASS",
+      "confidence": 84.19872368288993,
+      "timestamp": "2025-10-06T05:20:54.785409",
+      "intelligence_data": {
+        "sensor_impact": 5.399574560963311,
+        "sensor_multiplier": 1.0799149121926621,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Harrison Butker",
+      "prop_type": "PAT Made",
+      "line": 1.5,
+      "projection": 0.55,
+      "edge": -0.95,
+      "edge_percent": -63.33333333333333,
+      "recommendation": "UNDER",
+      "confidence": 84.19872368288993,
+      "timestamp": "2025-10-06T05:20:54.785416",
+      "intelligence_data": {
+        "sensor_impact": 5.399574560963311,
+        "sensor_multiplier": 1.0799149121926621,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Harrison Butker",
+      "prop_type": "FG Made",
+      "line": 1.5,
+      "projection": 1.81,
+      "edge": 0.31000000000000005,
+      "edge_percent": 20.666666666666668,
+      "recommendation": "OVER",
+      "confidence": 84.19872368288993,
+      "timestamp": "2025-10-06T05:20:54.785422",
+      "intelligence_data": {
+        "sensor_impact": 5.399574560963311,
+        "sensor_multiplier": 1.0799149121926621,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Harrison Butker",
+      "prop_type": "Kicking Points",
+      "line": 8.0,
+      "projection": 7.290000000000001,
+      "edge": -0.7099999999999991,
+      "edge_percent": -8.87499999999999,
+      "recommendation": "PASS",
+      "confidence": 76.9487236828899,
+      "timestamp": "2025-10-06T05:20:54.785430",
+      "intelligence_data": {
+        "sensor_impact": 5.399574560963311,
+        "sensor_multiplier": 1.0799149121926621,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.13,
+      "edge": -0.37,
+      "edge_percent": -74.0,
+      "recommendation": "OVER",
+      "confidence": 90.85309285586914,
+      "timestamp": "2025-10-06T05:20:54.785465",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Rush Yards",
+      "line": 10.5,
+      "projection": 9.4,
+      "edge": -1.0999999999999996,
+      "edge_percent": -10.476190476190473,
+      "recommendation": "PASS",
+      "confidence": 86.8054738082501,
+      "timestamp": "2025-10-06T05:20:54.785479",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Rush Yards",
+      "line": 14.5,
+      "projection": 13.4,
+      "edge": -1.0999999999999996,
+      "edge_percent": -7.5862068965517215,
+      "recommendation": "PASS",
+      "confidence": 81.0255066489726,
+      "timestamp": "2025-10-06T05:20:54.785485",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Rush Yards",
+      "line": 4.5,
+      "projection": 3.2499999999999996,
+      "edge": -1.2500000000000004,
+      "edge_percent": -27.77777777777779,
+      "recommendation": "UNDER",
+      "confidence": 90.85309285586914,
+      "timestamp": "2025-10-06T05:20:54.785498",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.25,
+      "edge": -0.75,
+      "edge_percent": -150.0,
+      "recommendation": "PASS",
+      "confidence": 88.07230315986666,
+      "timestamp": "2025-10-06T05:20:54.785505",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Receptions",
+      "line": 4.5,
+      "projection": 3.5399999999999996,
+      "edge": -0.9600000000000004,
+      "edge_percent": -21.333333333333343,
+      "recommendation": "PASS",
+      "confidence": 88.07230315986666,
+      "timestamp": "2025-10-06T05:20:54.785584",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Receptions",
+      "line": 6.5,
+      "projection": 5.8100000000000005,
+      "edge": -0.6899999999999995,
+      "edge_percent": -10.615384615384608,
+      "recommendation": "PASS",
+      "confidence": 84.30307239063588,
+      "timestamp": "2025-10-06T05:20:54.785590",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Receptions",
+      "line": 7.5,
+      "projection": 6.300000000000001,
+      "edge": -1.1999999999999993,
+      "edge_percent": -15.99999999999999,
+      "recommendation": "PASS",
+      "confidence": 88.07230315986666,
+      "timestamp": "2025-10-06T05:20:54.785603",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Receptions",
+      "line": 3.5,
+      "projection": 2.55,
+      "edge": -0.9500000000000002,
+      "edge_percent": -27.142857142857146,
+      "recommendation": "PASS",
+      "confidence": 88.07230315986666,
+      "timestamp": "2025-10-06T05:20:54.785610",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Rush Attempts",
+      "line": 0.5,
+      "projection": -0.25,
+      "edge": -0.75,
+      "edge_percent": -150.0,
+      "recommendation": "PASS",
+      "confidence": 88.07230315986666,
+      "timestamp": "2025-10-06T05:20:54.785623",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Longest Reception",
+      "line": 14.5,
+      "projection": 13.51,
+      "edge": -0.9900000000000002,
+      "edge_percent": -6.827586206896553,
+      "recommendation": "PASS",
+      "confidence": 76.72747557365977,
+      "timestamp": "2025-10-06T05:20:54.785630",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Quarters with 5+ Receiving Yards",
+      "line": 3.5,
+      "projection": 2.79,
+      "edge": -0.71,
+      "edge_percent": -20.285714285714285,
+      "recommendation": "PASS",
+      "confidence": 88.07230315986666,
+      "timestamp": "2025-10-06T05:20:54.785636",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Halves with 25+ Receiving Yards",
+      "line": 1.5,
+      "projection": 0.8999999999999999,
+      "edge": -0.6000000000000001,
+      "edge_percent": -40.00000000000001,
+      "recommendation": "OVER",
+      "confidence": 88.07230315986666,
+      "timestamp": "2025-10-06T05:20:54.785644",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.5800000000000001,
+      "edge": -1.08,
+      "edge_percent": -216.0,
+      "recommendation": "UNDER",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785658",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Rush Yards",
+      "line": 4.5,
+      "projection": 4.039999999999999,
+      "edge": -0.46000000000000085,
+      "edge_percent": -10.222222222222241,
+      "recommendation": "PASS",
+      "confidence": 83.83586624897865,
+      "timestamp": "2025-10-06T05:20:54.785691",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.4899999999999998,
+      "edge": -1.0100000000000002,
+      "edge_percent": -22.44444444444445,
+      "recommendation": "PASS",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785697",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Receiving Yards",
+      "line": 9.5,
+      "projection": 7.970000000000001,
+      "edge": -1.5299999999999994,
+      "edge_percent": -16.10526315789473,
+      "recommendation": "UNDER",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785703",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Receiving Yards",
+      "line": 1.5,
+      "projection": 1.15,
+      "edge": -0.3500000000000001,
+      "edge_percent": -23.33333333333334,
+      "recommendation": "OVER",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.785710",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.21999999999999997,
+      "edge": -0.72,
+      "edge_percent": -144.0,
+      "recommendation": "OVER",
+      "confidence": 88.07230315986666,
+      "timestamp": "2025-10-06T05:20:54.785723",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Receiving Yards",
+      "line": 19.5,
+      "projection": 18.26,
+      "edge": -1.2399999999999984,
+      "edge_percent": -6.358974358974351,
+      "recommendation": "PASS",
+      "confidence": 75.79025187781536,
+      "timestamp": "2025-10-06T05:20:54.785742",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Kelce",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.050000000000000044,
+      "edge": -0.55,
+      "edge_percent": -110.00000000000001,
+      "recommendation": "OVER",
+      "confidence": 87.1824821805738,
+      "timestamp": "2025-10-06T05:20:54.785755",
+      "intelligence_data": {
+        "sensor_impact": 6.394160726857932,
+        "sensor_multiplier": 1.2788321453715865,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Kelce",
+      "prop_type": "Receiving Yards",
+      "line": 9.5,
+      "projection": 7.73,
+      "edge": -1.7699999999999996,
+      "edge_percent": -18.631578947368414,
+      "recommendation": "UNDER",
+      "confidence": 87.1824821805738,
+      "timestamp": "2025-10-06T05:20:54.785775",
+      "intelligence_data": {
+        "sensor_impact": 6.394160726857932,
+        "sensor_multiplier": 1.2788321453715865,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Kelce",
+      "prop_type": "Receiving Yards",
+      "line": 14.5,
+      "projection": 12.92,
+      "edge": -1.58,
+      "edge_percent": -10.896551724137932,
+      "recommendation": "PASS",
+      "confidence": 83.97558562884967,
+      "timestamp": "2025-10-06T05:20:54.785782",
+      "intelligence_data": {
+        "sensor_impact": 6.394160726857932,
+        "sensor_multiplier": 1.2788321453715865,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Chris Jones",
+      "prop_type": "Sacks",
+      "line": 0.25,
+      "projection": -0.77,
+      "edge": -1.02,
+      "edge_percent": -408.0,
+      "recommendation": "UNDER",
+      "confidence": 86.25817872745884,
+      "timestamp": "2025-10-06T05:20:54.785789",
+      "intelligence_data": {
+        "sensor_impact": 6.086059575819613,
+        "sensor_multiplier": 1.2172119151639227,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Chris Jones",
+      "prop_type": "Sacks",
+      "line": 0.5,
+      "projection": 0.15000000000000002,
+      "edge": -0.35,
+      "edge_percent": -70.0,
+      "recommendation": "OVER",
+      "confidence": 86.25817872745884,
+      "timestamp": "2025-10-06T05:20:54.785800",
+      "intelligence_data": {
+        "sensor_impact": 6.086059575819613,
+        "sensor_multiplier": 1.2172119151639227,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "George Karlaftis",
+      "prop_type": "Sacks",
+      "line": 0.5,
+      "projection": 0.32000000000000006,
+      "edge": -0.17999999999999994,
+      "edge_percent": -35.999999999999986,
+      "recommendation": "OVER",
+      "confidence": 86.64003409098416,
+      "timestamp": "2025-10-06T05:20:54.785808",
+      "intelligence_data": {
+        "sensor_impact": 6.213344696994721,
+        "sensor_multiplier": 1.242668939398944,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "George Karlaftis",
+      "prop_type": "Sacks",
+      "line": 1.5,
+      "projection": 0.24,
+      "edge": -1.26,
+      "edge_percent": -84.0,
+      "recommendation": "UNDER",
+      "confidence": 86.64003409098416,
+      "timestamp": "2025-10-06T05:20:54.785816",
+      "intelligence_data": {
+        "sensor_impact": 6.213344696994721,
+        "sensor_multiplier": 1.242668939398944,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Noah Gray",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.12,
+      "edge": -0.62,
+      "edge_percent": -124.0,
+      "recommendation": "OVER",
+      "confidence": 89.03518871774934,
+      "timestamp": "2025-10-06T05:20:54.785823",
+      "intelligence_data": {
+        "sensor_impact": 7.011729572583111,
+        "sensor_multiplier": 1.4023459145166222,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Noah Gray",
+      "prop_type": "Longest Reception",
+      "line": 9.5,
+      "projection": 8.52,
+      "edge": -0.9800000000000004,
+      "edge_percent": -10.315789473684216,
+      "recommendation": "PASS",
+      "confidence": 84.66676766511777,
+      "timestamp": "2025-10-06T05:20:54.785831",
+      "intelligence_data": {
+        "sensor_impact": 7.011729572583111,
+        "sensor_multiplier": 1.4023459145166222,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Noah Gray",
+      "prop_type": "Receiving Yards",
+      "line": 12.5,
+      "projection": 11.72,
+      "edge": -0.7799999999999994,
+      "edge_percent": -6.239999999999995,
+      "recommendation": "PASS",
+      "confidence": 76.51518871774933,
+      "timestamp": "2025-10-06T05:20:54.785843",
+      "intelligence_data": {
+        "sensor_impact": 7.011729572583111,
+        "sensor_multiplier": 1.4023459145166222,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Noah Gray",
+      "prop_type": "Longest Reception",
+      "line": 19.5,
+      "projection": 17.96,
+      "edge": -1.5399999999999991,
+      "edge_percent": -7.897435897435893,
+      "recommendation": "PASS",
+      "confidence": 79.83006051262112,
+      "timestamp": "2025-10-06T05:20:54.785876",
+      "intelligence_data": {
+        "sensor_impact": 7.011729572583111,
+        "sensor_multiplier": 1.4023459145166222,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Noah Gray",
+      "prop_type": "Receptions",
+      "line": 1.5,
+      "projection": 0.18999999999999995,
+      "edge": -1.31,
+      "edge_percent": -87.33333333333334,
+      "recommendation": "UNDER",
+      "confidence": 89.03518871774934,
+      "timestamp": "2025-10-06T05:20:54.785883",
+      "intelligence_data": {
+        "sensor_impact": 7.011729572583111,
+        "sensor_multiplier": 1.4023459145166222,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Noah Gray",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.17,
+      "edge": -1.33,
+      "edge_percent": -29.555555555555557,
+      "recommendation": "UNDER",
+      "confidence": 89.03518871774934,
+      "timestamp": "2025-10-06T05:20:54.785896",
+      "intelligence_data": {
+        "sensor_impact": 7.011729572583111,
+        "sensor_multiplier": 1.4023459145166222,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Noah Gray",
+      "prop_type": "Receiving Yards",
+      "line": 9.5,
+      "projection": 8.72,
+      "edge": -0.7799999999999994,
+      "edge_percent": -8.210526315789467,
+      "recommendation": "PASS",
+      "confidence": 80.45624134932827,
+      "timestamp": "2025-10-06T05:20:54.785902",
+      "intelligence_data": {
+        "sensor_impact": 7.011729572583111,
+        "sensor_multiplier": 1.4023459145166222,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Noah Gray",
+      "prop_type": "Receptions",
+      "line": 2.5,
+      "projection": 2.1,
+      "edge": -0.3999999999999999,
+      "edge_percent": -15.999999999999998,
+      "recommendation": "OVER",
+      "confidence": 89.03518871774934,
+      "timestamp": "2025-10-06T05:20:54.785909",
+      "intelligence_data": {
+        "sensor_impact": 7.011729572583111,
+        "sensor_multiplier": 1.4023459145166222,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Noah Gray",
+      "prop_type": "Receptions",
+      "line": 3.5,
+      "projection": 2.18,
+      "edge": -1.3199999999999998,
+      "edge_percent": -37.71428571428571,
+      "recommendation": "UNDER",
+      "confidence": 89.03518871774934,
+      "timestamp": "2025-10-06T05:20:54.785916",
+      "intelligence_data": {
+        "sensor_impact": 7.011729572583111,
+        "sensor_multiplier": 1.4023459145166222,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Rush Yards",
+      "line": 10.5,
+      "projection": 9.22,
+      "edge": -1.2799999999999994,
+      "edge_percent": -12.190476190476184,
+      "recommendation": "PASS",
+      "confidence": 91.18428384641061,
+      "timestamp": "2025-10-06T05:20:54.785923",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Pass TDs",
+      "line": 2.5,
+      "projection": 1.6600000000000001,
+      "edge": -0.8399999999999999,
+      "edge_percent": -33.599999999999994,
+      "recommendation": "PASS",
+      "confidence": 91.80333146545826,
+      "timestamp": "2025-10-06T05:20:54.785929",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Pass TDs",
+      "line": 1.5,
+      "projection": 0.6399999999999999,
+      "edge": -0.8600000000000001,
+      "edge_percent": -57.333333333333336,
+      "recommendation": "PASS",
+      "confidence": 91.80333146545826,
+      "timestamp": "2025-10-06T05:20:54.785936",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.31,
+      "edge": -0.81,
+      "edge_percent": -162.0,
+      "recommendation": "UNDER",
+      "confidence": 91.80333146545826,
+      "timestamp": "2025-10-06T05:20:54.785970",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Pass TDs",
+      "line": 0.5,
+      "projection": 0.05999999999999994,
+      "edge": -0.44000000000000006,
+      "edge_percent": -88.00000000000001,
+      "recommendation": "OVER",
+      "confidence": 91.80333146545826,
+      "timestamp": "2025-10-06T05:20:54.785983",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Rush Yards",
+      "line": 4.5,
+      "projection": 3.4999999999999996,
+      "edge": -1.0000000000000004,
+      "edge_percent": -22.222222222222232,
+      "recommendation": "PASS",
+      "confidence": 91.80333146545826,
+      "timestamp": "2025-10-06T05:20:54.786054",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Longest Rush",
+      "line": 6.5,
+      "projection": 5.32,
+      "edge": -1.1799999999999997,
+      "edge_percent": -18.15384615384615,
+      "recommendation": "PASS",
+      "confidence": 91.80333146545826,
+      "timestamp": "2025-10-06T05:20:54.786100",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Rush Attempts",
+      "line": 5.5,
+      "projection": 4.83,
+      "edge": -0.6699999999999999,
+      "edge_percent": -12.181818181818182,
+      "recommendation": "PASS",
+      "confidence": 91.1669678290946,
+      "timestamp": "2025-10-06T05:20:54.786107",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Longest Rush",
+      "line": 9.5,
+      "projection": 8.07,
+      "edge": -1.4299999999999997,
+      "edge_percent": -15.052631578947365,
+      "recommendation": "PASS",
+      "confidence": 91.80333146545826,
+      "timestamp": "2025-10-06T05:20:54.786113",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Rush Attempts",
+      "line": 2.5,
+      "projection": 0.8799999999999999,
+      "edge": -1.62,
+      "edge_percent": -64.8,
+      "recommendation": "UNDER",
+      "confidence": 91.80333146545826,
+      "timestamp": "2025-10-06T05:20:54.786126",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Sacks Taken",
+      "line": 1.5,
+      "projection": 1.63,
+      "edge": 0.1299999999999999,
+      "edge_percent": 8.66666666666666,
+      "recommendation": "OVER",
+      "confidence": 84.13666479879157,
+      "timestamp": "2025-10-06T05:20:54.786133",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Quarters with 25+ Pass Yards",
+      "line": 3.5,
+      "projection": 2.5,
+      "edge": -1.0,
+      "edge_percent": -28.57142857142857,
+      "recommendation": "PASS",
+      "confidence": 91.80333146545826,
+      "timestamp": "2025-10-06T05:20:54.786140",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.31,
+      "edge": -0.81,
+      "edge_percent": -162.0,
+      "recommendation": "UNDER",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.786147",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Rush+Rec TDs",
+      "line": 1.5,
+      "projection": 1.29,
+      "edge": -0.20999999999999996,
+      "edge_percent": -13.999999999999998,
+      "recommendation": "OVER",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.786154",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Receiving Yards",
+      "line": 11.5,
+      "projection": 10.280000000000001,
+      "edge": -1.2199999999999989,
+      "edge_percent": -10.608695652173903,
+      "recommendation": "PASS",
+      "confidence": 82.6137753421533,
+      "timestamp": "2025-10-06T05:20:54.786167",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Longest Reception",
+      "line": 7.5,
+      "projection": 6.42,
+      "edge": -1.08,
+      "edge_percent": -14.400000000000002,
+      "recommendation": "PASS",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.786173",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Longest Rush",
+      "line": 9.5,
+      "projection": 8.48,
+      "edge": -1.0199999999999996,
+      "edge_percent": -10.736842105263152,
+      "recommendation": "PASS",
+      "confidence": 82.87006824833179,
+      "timestamp": "2025-10-06T05:20:54.786238",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Receptions",
+      "line": 1.5,
+      "projection": 0.6699999999999999,
+      "edge": -0.8300000000000001,
+      "edge_percent": -55.333333333333336,
+      "recommendation": "PASS",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.786263",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Receiving Yards",
+      "line": 19.5,
+      "projection": 17.61,
+      "edge": -1.8900000000000006,
+      "edge_percent": -9.692307692307695,
+      "recommendation": "PASS",
+      "confidence": 80.78099942242088,
+      "timestamp": "2025-10-06T05:20:54.786276",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.86,
+      "edge": -0.6400000000000001,
+      "edge_percent": -14.222222222222225,
+      "recommendation": "PASS",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.786282",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Receptions",
+      "line": 2.5,
+      "projection": 0.3500000000000001,
+      "edge": -2.15,
+      "edge_percent": -86.0,
+      "recommendation": "UNDER",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.786288",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Receptions",
+      "line": 3.5,
+      "projection": 2.66,
+      "edge": -0.8399999999999999,
+      "edge_percent": -23.999999999999996,
+      "recommendation": "PASS",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.786295",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Receptions",
+      "line": 4.5,
+      "projection": 3.64,
+      "edge": -0.8599999999999999,
+      "edge_percent": -19.11111111111111,
+      "recommendation": "PASS",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.786302",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Rush Attempts",
+      "line": 13.5,
+      "projection": 12.26,
+      "edge": -1.2400000000000002,
+      "edge_percent": -9.185185185185187,
+      "recommendation": "PASS",
+      "confidence": 79.76675440817587,
+      "timestamp": "2025-10-06T05:20:54.786321",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Quarters with 5+ Rush Yards",
+      "line": 3.5,
+      "projection": 2.55,
+      "edge": -0.9500000000000002,
+      "edge_percent": -27.142857142857146,
+      "recommendation": "PASS",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.786327",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Halves with 25+ Rush Yards",
+      "line": 1.5,
+      "projection": 0.78,
+      "edge": -0.72,
+      "edge_percent": -48.0,
+      "recommendation": "PASS",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.786334",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Receptions",
+      "line": 2.0,
+      "projection": 1.0,
+      "edge": -1.0,
+      "edge_percent": -50.0,
+      "recommendation": "UNDER",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.786342",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Rush Yards",
+      "line": 9.5,
+      "projection": 8.71,
+      "edge": -0.7899999999999991,
+      "edge_percent": -8.315789473684202,
+      "recommendation": "PASS",
+      "confidence": 82.48467180323755,
+      "timestamp": "2025-10-06T05:20:54.786384",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Rush Yards",
+      "line": 4.5,
+      "projection": 3.64,
+      "edge": -0.8599999999999999,
+      "edge_percent": -19.11111111111111,
+      "recommendation": "PASS",
+      "confidence": 90.85309285586914,
+      "timestamp": "2025-10-06T05:20:54.786390",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Rush Yards",
+      "line": 14.5,
+      "projection": 13.56,
+      "edge": -0.9399999999999995,
+      "edge_percent": -6.482758620689652,
+      "recommendation": "PASS",
+      "confidence": 78.81861009724844,
+      "timestamp": "2025-10-06T05:20:54.786397",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Patrick Mahomes",
+      "prop_type": "Rush Yards",
+      "line": 2.5,
+      "projection": 1.63,
+      "edge": -0.8700000000000001,
+      "edge_percent": -34.800000000000004,
+      "recommendation": "PASS",
+      "confidence": 90.85309285586914,
+      "timestamp": "2025-10-06T05:20:54.786410",
+      "intelligence_data": {
+        "sensor_impact": 7.617697618623048,
+        "sensor_multiplier": 1.5235395237246094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Kelce",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.77,
+      "edge": -1.27,
+      "edge_percent": -254.0,
+      "recommendation": "UNDER",
+      "confidence": 87.1824821805738,
+      "timestamp": "2025-10-06T05:20:54.786416",
+      "intelligence_data": {
+        "sensor_impact": 6.394160726857932,
+        "sensor_multiplier": 1.2788321453715865,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Kelce",
+      "prop_type": "Receptions",
+      "line": 3.5,
+      "projection": 2.39,
+      "edge": -1.1099999999999999,
+      "edge_percent": -31.71428571428571,
+      "recommendation": "UNDER",
+      "confidence": 87.1824821805738,
+      "timestamp": "2025-10-06T05:20:54.786495",
+      "intelligence_data": {
+        "sensor_impact": 6.394160726857932,
+        "sensor_multiplier": 1.2788321453715865,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Kelce",
+      "prop_type": "Receptions",
+      "line": 5.5,
+      "projection": 4.65,
+      "edge": -0.8499999999999996,
+      "edge_percent": -15.454545454545448,
+      "recommendation": "PASS",
+      "confidence": 87.1824821805738,
+      "timestamp": "2025-10-06T05:20:54.786502",
+      "intelligence_data": {
+        "sensor_impact": 6.394160726857932,
+        "sensor_multiplier": 1.2788321453715865,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Kelce",
+      "prop_type": "Receptions",
+      "line": 4.5,
+      "projection": 3.97,
+      "edge": -0.5299999999999998,
+      "edge_percent": -11.777777777777773,
+      "recommendation": "PASS",
+      "confidence": 85.73803773612934,
+      "timestamp": "2025-10-06T05:20:54.786508",
+      "intelligence_data": {
+        "sensor_impact": 6.394160726857932,
+        "sensor_multiplier": 1.2788321453715865,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Kelce",
+      "prop_type": "Receptions",
+      "line": 6.5,
+      "projection": 5.800000000000001,
+      "edge": -0.6999999999999993,
+      "edge_percent": -10.76923076923076,
+      "recommendation": "PASS",
+      "confidence": 83.72094371903532,
+      "timestamp": "2025-10-06T05:20:54.786515",
+      "intelligence_data": {
+        "sensor_impact": 6.394160726857932,
+        "sensor_multiplier": 1.2788321453715865,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Kelce",
+      "prop_type": "Receptions",
+      "line": 2.5,
+      "projection": 1.96,
+      "edge": -0.54,
+      "edge_percent": -21.6,
+      "recommendation": "OVER",
+      "confidence": 87.1824821805738,
+      "timestamp": "2025-10-06T05:20:54.786522",
+      "intelligence_data": {
+        "sensor_impact": 6.394160726857932,
+        "sensor_multiplier": 1.2788321453715865,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Kelce",
+      "prop_type": "Halves with 25+ Receiving Yards",
+      "line": 1.5,
+      "projection": 1.15,
+      "edge": -0.3500000000000001,
+      "edge_percent": -23.33333333333334,
+      "recommendation": "OVER",
+      "confidence": 87.1824821805738,
+      "timestamp": "2025-10-06T05:20:54.786535",
+      "intelligence_data": {
+        "sensor_impact": 6.394160726857932,
+        "sensor_multiplier": 1.2788321453715865,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.7399999999999998,
+      "edge": -0.7600000000000002,
+      "edge_percent": -16.888888888888896,
+      "recommendation": "PASS",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.786542",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Rush Yards",
+      "line": 5.5,
+      "projection": 4.609999999999999,
+      "edge": -0.8900000000000006,
+      "edge_percent": -16.18181818181819,
+      "recommendation": "PASS",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.786575",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Isiah Pacheco",
+      "prop_type": "Receiving Yards",
+      "line": 0.5,
+      "projection": -0.61,
+      "edge": -1.1099999999999999,
+      "edge_percent": -221.99999999999997,
+      "recommendation": "UNDER",
+      "confidence": 88.39142180453416,
+      "timestamp": "2025-10-06T05:20:54.786582",
+      "intelligence_data": {
+        "sensor_impact": 6.797140601511387,
+        "sensor_multiplier": 1.3594281203022773,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Cam Little",
+      "prop_type": "PAT Made",
+      "line": 2.5,
+      "projection": 2.0,
+      "edge": -0.5,
+      "edge_percent": -20.0,
+      "recommendation": "OVER",
+      "confidence": 83.3910493810919,
+      "timestamp": "2025-10-06T05:20:54.786588",
+      "intelligence_data": {
+        "sensor_impact": 5.1303497936973015,
+        "sensor_multiplier": 1.0260699587394604,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Cam Little",
+      "prop_type": "PAT Made",
+      "line": 1.5,
+      "projection": 0.41999999999999993,
+      "edge": -1.08,
+      "edge_percent": -72.00000000000001,
+      "recommendation": "UNDER",
+      "confidence": 83.3910493810919,
+      "timestamp": "2025-10-06T05:20:54.786598",
+      "intelligence_data": {
+        "sensor_impact": 5.1303497936973015,
+        "sensor_multiplier": 1.0260699587394604,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Cam Little",
+      "prop_type": "Kicking Points",
+      "line": 7.0,
+      "projection": 6.17,
+      "edge": -0.8300000000000001,
+      "edge_percent": -11.857142857142858,
+      "recommendation": "PASS",
+      "confidence": 82.10533509537763,
+      "timestamp": "2025-10-06T05:20:54.786604",
+      "intelligence_data": {
+        "sensor_impact": 5.1303497936973015,
+        "sensor_multiplier": 1.0260699587394604,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Cam Little",
+      "prop_type": "FG Made",
+      "line": 2.5,
+      "projection": 1.8599999999999999,
+      "edge": -0.6400000000000001,
+      "edge_percent": -25.600000000000005,
+      "recommendation": "PASS",
+      "confidence": 83.3910493810919,
+      "timestamp": "2025-10-06T05:20:54.786611",
+      "intelligence_data": {
+        "sensor_impact": 5.1303497936973015,
+        "sensor_multiplier": 1.0260699587394604,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Cam Little",
+      "prop_type": "FG Made",
+      "line": 3.5,
+      "projection": 3.2600000000000002,
+      "edge": -0.23999999999999977,
+      "edge_percent": -6.8571428571428505,
+      "recommendation": "OVER",
+      "confidence": 72.10533509537761,
+      "timestamp": "2025-10-06T05:20:54.786618",
+      "intelligence_data": {
+        "sensor_impact": 5.1303497936973015,
+        "sensor_multiplier": 1.0260699587394604,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Cam Little",
+      "prop_type": "FG Made",
+      "line": 1.5,
+      "projection": -0.050000000000000044,
+      "edge": -1.55,
+      "edge_percent": -103.33333333333334,
+      "recommendation": "UNDER",
+      "confidence": 83.3910493810919,
+      "timestamp": "2025-10-06T05:20:54.786625",
+      "intelligence_data": {
+        "sensor_impact": 5.1303497936973015,
+        "sensor_multiplier": 1.0260699587394604,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Rush Yards",
+      "line": 0.5,
+      "projection": -0.25,
+      "edge": -0.75,
+      "edge_percent": -150.0,
+      "recommendation": "PASS",
+      "confidence": 91.80333146545826,
+      "timestamp": "2025-10-06T05:20:54.786687",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Rush Yards",
+      "line": 9.5,
+      "projection": 8.42,
+      "edge": -1.08,
+      "edge_percent": -11.368421052631579,
+      "recommendation": "PASS",
+      "confidence": 89.54017357072141,
+      "timestamp": "2025-10-06T05:20:54.786701",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 4.1899999999999995,
+      "edge": -0.3100000000000005,
+      "edge_percent": -6.8888888888889,
+      "recommendation": "OVER",
+      "confidence": 75.17416181558329,
+      "timestamp": "2025-10-06T05:20:54.786707",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Receiving Yards",
+      "line": 9.5,
+      "projection": 8.66,
+      "edge": -0.8399999999999999,
+      "edge_percent": -8.842105263157892,
+      "recommendation": "PASS",
+      "confidence": 79.08059456412127,
+      "timestamp": "2025-10-06T05:20:54.786714",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Rush Yards",
+      "line": 9.5,
+      "projection": 8.92,
+      "edge": -0.5800000000000001,
+      "edge_percent": -6.105263157894738,
+      "recommendation": "PASS",
+      "confidence": 73.60691035359497,
+      "timestamp": "2025-10-06T05:20:54.786721",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Rush Yards",
+      "line": 19.5,
+      "projection": 18.23,
+      "edge": -1.2699999999999996,
+      "edge_percent": -6.512820512820511,
+      "recommendation": "PASS",
+      "confidence": 74.42202506344651,
+      "timestamp": "2025-10-06T05:20:54.786728",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Rush Yards",
+      "line": 24.5,
+      "projection": 22.95,
+      "edge": -1.5500000000000007,
+      "edge_percent": -6.3265306122449,
+      "recommendation": "PASS",
+      "confidence": 74.0494452622953,
+      "timestamp": "2025-10-06T05:20:54.786734",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.49,
+      "edge": -0.99,
+      "edge_percent": -198.0,
+      "recommendation": "UNDER",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.786747",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Receiving Yards",
+      "line": 0.5,
+      "projection": -0.51,
+      "edge": -1.01,
+      "edge_percent": -202.0,
+      "recommendation": "UNDER",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.786754",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Rush Yards",
+      "line": 9.5,
+      "projection": 8.870000000000001,
+      "edge": -0.629999999999999,
+      "edge_percent": -6.631578947368411,
+      "recommendation": "PASS",
+      "confidence": 80.06648936019508,
+      "timestamp": "2025-10-06T05:20:54.786806",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Trevor Lawrence",
+      "prop_type": "Rush Yards",
+      "line": 14.5,
+      "projection": 13.09,
+      "edge": -1.4100000000000001,
+      "edge_percent": -9.724137931034484,
+      "recommendation": "PASS",
+      "confidence": 86.25160732752721,
+      "timestamp": "2025-10-06T05:20:54.786813",
+      "intelligence_data": {
+        "sensor_impact": 7.934443821819417,
+        "sensor_multiplier": 1.5868887643638834,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.3599999999999999,
+      "edge": -0.14000000000000012,
+      "edge_percent": -28.000000000000025,
+      "recommendation": "OVER",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.786819",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Etienne",
+      "prop_type": "Receiving Yards",
+      "line": 5.5,
+      "projection": 4.02,
+      "edge": -1.4800000000000004,
+      "edge_percent": -26.909090909090917,
+      "recommendation": "UNDER",
+      "confidence": 86.39638403780549,
+      "timestamp": "2025-10-06T05:20:54.786857",
+      "intelligence_data": {
+        "sensor_impact": 6.13212801260183,
+        "sensor_multiplier": 1.226425602520366,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Kelce",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.56,
+      "edge": -0.94,
+      "edge_percent": -20.888888888888886,
+      "recommendation": "PASS",
+      "confidence": 87.1824821805738,
+      "timestamp": "2025-10-06T05:20:54.786876",
+      "intelligence_data": {
+        "sensor_impact": 6.394160726857932,
+        "sensor_multiplier": 1.2788321453715865,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Kelce",
+      "prop_type": "Receiving Yards",
+      "line": 6.5,
+      "projection": 5.359999999999999,
+      "edge": -1.1400000000000006,
+      "edge_percent": -17.538461538461547,
+      "recommendation": "PASS",
+      "confidence": 87.1824821805738,
+      "timestamp": "2025-10-06T05:20:54.786909",
+      "intelligence_data": {
+        "sensor_impact": 6.394160726857932,
+        "sensor_multiplier": 1.2788321453715865,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brian Thomas",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.77,
+      "edge": -1.27,
+      "edge_percent": -254.0,
+      "recommendation": "UNDER",
+      "confidence": 86.49924408259804,
+      "timestamp": "2025-10-06T05:20:54.786915",
+      "intelligence_data": {
+        "sensor_impact": 6.166414694199348,
+        "sensor_multiplier": 1.2332829388398696,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brian Thomas",
+      "prop_type": "Longest Reception",
+      "line": 14.5,
+      "projection": 13.55,
+      "edge": -0.9499999999999993,
+      "edge_percent": -6.551724137931029,
+      "recommendation": "PASS",
+      "confidence": 74.6026923584601,
+      "timestamp": "2025-10-06T05:20:54.786979",
+      "intelligence_data": {
+        "sensor_impact": 6.166414694199348,
+        "sensor_multiplier": 1.2332829388398696,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brian Thomas",
+      "prop_type": "Receptions",
+      "line": 4.5,
+      "projection": 3.5100000000000002,
+      "edge": -0.9899999999999998,
+      "edge_percent": -21.999999999999993,
+      "recommendation": "PASS",
+      "confidence": 86.49924408259804,
+      "timestamp": "2025-10-06T05:20:54.786999",
+      "intelligence_data": {
+        "sensor_impact": 6.166414694199348,
+        "sensor_multiplier": 1.2332829388398696,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brian Thomas",
+      "prop_type": "Receptions",
+      "line": 5.5,
+      "projection": 4.68,
+      "edge": -0.8200000000000003,
+      "edge_percent": -14.909090909090914,
+      "recommendation": "PASS",
+      "confidence": 86.49924408259804,
+      "timestamp": "2025-10-06T05:20:54.787005",
+      "intelligence_data": {
+        "sensor_impact": 6.166414694199348,
+        "sensor_multiplier": 1.2332829388398696,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brian Thomas",
+      "prop_type": "Receptions",
+      "line": 6.5,
+      "projection": 5.460000000000001,
+      "edge": -1.0399999999999991,
+      "edge_percent": -15.999999999999986,
+      "recommendation": "PASS",
+      "confidence": 86.49924408259804,
+      "timestamp": "2025-10-06T05:20:54.787012",
+      "intelligence_data": {
+        "sensor_impact": 6.166414694199348,
+        "sensor_multiplier": 1.2332829388398696,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brian Thomas",
+      "prop_type": "Receptions",
+      "line": 3.5,
+      "projection": 2.91,
+      "edge": -0.5899999999999999,
+      "edge_percent": -16.857142857142854,
+      "recommendation": "PASS",
+      "confidence": 86.49924408259804,
+      "timestamp": "2025-10-06T05:20:54.787025",
+      "intelligence_data": {
+        "sensor_impact": 6.166414694199348,
+        "sensor_multiplier": 1.2332829388398696,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brian Thomas",
+      "prop_type": "Quarters with 5+ Receiving Yards",
+      "line": 3.5,
+      "projection": 2.84,
+      "edge": -0.6600000000000001,
+      "edge_percent": -18.85714285714286,
+      "recommendation": "PASS",
+      "confidence": 86.49924408259804,
+      "timestamp": "2025-10-06T05:20:54.787031",
+      "intelligence_data": {
+        "sensor_impact": 6.166414694199348,
+        "sensor_multiplier": 1.2332829388398696,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brian Thomas",
+      "prop_type": "Halves with 25+ Receiving Yards",
+      "line": 1.5,
+      "projection": 0.8200000000000001,
+      "edge": -0.6799999999999999,
+      "edge_percent": -45.33333333333333,
+      "recommendation": "PASS",
+      "confidence": 86.49924408259804,
+      "timestamp": "2025-10-06T05:20:54.787038",
+      "intelligence_data": {
+        "sensor_impact": 6.166414694199348,
+        "sensor_multiplier": 1.2332829388398696,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.9899999999999998,
+      "edge": -0.5100000000000002,
+      "edge_percent": -11.333333333333337,
+      "recommendation": "PASS",
+      "confidence": 85.73896982653334,
+      "timestamp": "2025-10-06T05:20:54.787044",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Receiving Yards",
+      "line": 14.5,
+      "projection": 13.51,
+      "edge": -0.9900000000000002,
+      "edge_percent": -6.827586206896553,
+      "recommendation": "PASS",
+      "confidence": 76.72747557365977,
+      "timestamp": "2025-10-06T05:20:54.787058",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Receiving Yards",
+      "line": 24.5,
+      "projection": 22.93,
+      "edge": -1.5700000000000003,
+      "edge_percent": -6.408163265306123,
+      "recommendation": "PASS",
+      "confidence": 75.88862969047891,
+      "timestamp": "2025-10-06T05:20:54.787064",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.71,
+      "edge": -1.21,
+      "edge_percent": -242.0,
+      "recommendation": "UNDER",
+      "confidence": 88.07230315986666,
+      "timestamp": "2025-10-06T05:20:54.787077",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy",
+      "prop_type": "Receiving Yards",
+      "line": 8.5,
+      "projection": 7.32,
+      "edge": -1.1799999999999997,
+      "edge_percent": -13.882352941176467,
+      "recommendation": "PASS",
+      "confidence": 88.07230315986666,
+      "timestamp": "2025-10-06T05:20:54.787083",
+      "intelligence_data": {
+        "sensor_impact": 6.690767719955553,
+        "sensor_multiplier": 1.3381535439911105,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brian Thomas",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.89,
+      "edge": -0.6099999999999999,
+      "edge_percent": -13.555555555555554,
+      "recommendation": "PASS",
+      "confidence": 86.49924408259804,
+      "timestamp": "2025-10-06T05:20:54.787089",
+      "intelligence_data": {
+        "sensor_impact": 6.166414694199348,
+        "sensor_multiplier": 1.2332829388398696,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brian Thomas",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.3899999999999999,
+      "edge": -0.1100000000000001,
+      "edge_percent": -22.00000000000002,
+      "recommendation": "OVER",
+      "confidence": 86.49924408259804,
+      "timestamp": "2025-10-06T05:20:54.787128",
+      "intelligence_data": {
+        "sensor_impact": 6.166414694199348,
+        "sensor_multiplier": 1.2332829388398696,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Arik Armstead",
+      "prop_type": "Sacks",
+      "line": 0.25,
+      "projection": -0.77,
+      "edge": -1.02,
+      "edge_percent": -408.0,
+      "recommendation": "UNDER",
+      "confidence": 86.69165438322288,
+      "timestamp": "2025-10-06T05:20:54.787134",
+      "intelligence_data": {
+        "sensor_impact": 6.230551461074293,
+        "sensor_multiplier": 1.2461102922148586,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Arik Armstead",
+      "prop_type": "Sacks",
+      "line": 0.5,
+      "projection": 0.3699999999999999,
+      "edge": -0.13000000000000012,
+      "edge_percent": -26.00000000000002,
+      "recommendation": "OVER",
+      "confidence": 86.69165438322288,
+      "timestamp": "2025-10-06T05:20:54.787143",
+      "intelligence_data": {
+        "sensor_impact": 6.230551461074293,
+        "sensor_multiplier": 1.2461102922148586,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "JuJu Smith-Schuster",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.44,
+      "edge": -0.94,
+      "edge_percent": -188.0,
+      "recommendation": "UNDER",
+      "confidence": 86.2158007303278,
+      "timestamp": "2025-10-06T05:20:54.787150",
+      "intelligence_data": {
+        "sensor_impact": 6.071933576775932,
+        "sensor_multiplier": 1.2143867153551864,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "JuJu Smith-Schuster",
+      "prop_type": "Longest Reception",
+      "line": 15.5,
+      "projection": 14.51,
+      "edge": -0.9900000000000002,
+      "edge_percent": -6.38709677419355,
+      "recommendation": "PASS",
+      "confidence": 73.9899942787149,
+      "timestamp": "2025-10-06T05:20:54.787156",
+      "intelligence_data": {
+        "sensor_impact": 6.071933576775932,
+        "sensor_multiplier": 1.2143867153551864,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "JuJu Smith-Schuster",
+      "prop_type": "Receptions",
+      "line": 2.5,
+      "projection": 1.62,
+      "edge": -0.8799999999999999,
+      "edge_percent": -35.199999999999996,
+      "recommendation": "PASS",
+      "confidence": 86.2158007303278,
+      "timestamp": "2025-10-06T05:20:54.787220",
+      "intelligence_data": {
+        "sensor_impact": 6.071933576775932,
+        "sensor_multiplier": 1.2143867153551864,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "JuJu Smith-Schuster",
+      "prop_type": "Longest Reception",
+      "line": 9.5,
+      "projection": 8.440000000000001,
+      "edge": -1.0599999999999987,
+      "edge_percent": -11.157894736842092,
+      "recommendation": "PASS",
+      "confidence": 83.53159020401199,
+      "timestamp": "2025-10-06T05:20:54.787240",
+      "intelligence_data": {
+        "sensor_impact": 6.071933576775932,
+        "sensor_multiplier": 1.2143867153551864,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "JuJu Smith-Schuster",
+      "prop_type": "Receptions",
+      "line": 5.5,
+      "projection": 4.8100000000000005,
+      "edge": -0.6899999999999995,
+      "edge_percent": -12.545454545454538,
+      "recommendation": "PASS",
+      "confidence": 86.2158007303278,
+      "timestamp": "2025-10-06T05:20:54.787246",
+      "intelligence_data": {
+        "sensor_impact": 6.071933576775932,
+        "sensor_multiplier": 1.2143867153551864,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "JuJu Smith-Schuster",
+      "prop_type": "Receptions",
+      "line": 1.5,
+      "projection": 0.5,
+      "edge": -1.0,
+      "edge_percent": -66.66666666666666,
+      "recommendation": "UNDER",
+      "confidence": 86.2158007303278,
+      "timestamp": "2025-10-06T05:20:54.787253",
+      "intelligence_data": {
+        "sensor_impact": 6.071933576775932,
+        "sensor_multiplier": 1.2143867153551864,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brian Thomas",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.77,
+      "edge": -1.27,
+      "edge_percent": -254.0,
+      "recommendation": "UNDER",
+      "confidence": 86.49924408259804,
+      "timestamp": "2025-10-06T05:20:54.787259",
+      "intelligence_data": {
+        "sensor_impact": 6.166414694199348,
+        "sensor_multiplier": 1.2332829388398696,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brian Thomas",
+      "prop_type": "Receiving Yards",
+      "line": 9.5,
+      "projection": 8.64,
+      "edge": -0.8599999999999994,
+      "edge_percent": -9.052631578947363,
+      "recommendation": "PASS",
+      "confidence": 79.60450724049277,
+      "timestamp": "2025-10-06T05:20:54.787286",
+      "intelligence_data": {
+        "sensor_impact": 6.166414694199348,
+        "sensor_multiplier": 1.2332829388398696,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brenton Strange",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.41000000000000003,
+      "edge": -0.91,
+      "edge_percent": -182.0,
+      "recommendation": "UNDER",
+      "confidence": 88.05820850927189,
+      "timestamp": "2025-10-06T05:20:54.787325",
+      "intelligence_data": {
+        "sensor_impact": 6.68606950309063,
+        "sensor_multiplier": 1.337213900618126,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brenton Strange",
+      "prop_type": "Longest Reception",
+      "line": 19.5,
+      "projection": 17.900000000000002,
+      "edge": -1.5999999999999979,
+      "edge_percent": -8.205128205128194,
+      "recommendation": "PASS",
+      "confidence": 79.46846491952827,
+      "timestamp": "2025-10-06T05:20:54.787345",
+      "intelligence_data": {
+        "sensor_impact": 6.68606950309063,
+        "sensor_multiplier": 1.337213900618126,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brenton Strange",
+      "prop_type": "Longest Reception",
+      "line": 14.5,
+      "projection": 13.4,
+      "edge": -1.0999999999999996,
+      "edge_percent": -7.5862068965517215,
+      "recommendation": "PASS",
+      "confidence": 78.23062230237534,
+      "timestamp": "2025-10-06T05:20:54.787357",
+      "intelligence_data": {
+        "sensor_impact": 6.68606950309063,
+        "sensor_multiplier": 1.337213900618126,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brenton Strange",
+      "prop_type": "Receiving Yards",
+      "line": 29.5,
+      "projection": 27.38,
+      "edge": -2.120000000000001,
+      "edge_percent": -7.186440677966105,
+      "recommendation": "PASS",
+      "confidence": 77.4310898652041,
+      "timestamp": "2025-10-06T05:20:54.787377",
+      "intelligence_data": {
+        "sensor_impact": 6.68606950309063,
+        "sensor_multiplier": 1.337213900618126,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brenton Strange",
+      "prop_type": "Receptions",
+      "line": 4.5,
+      "projection": 3.9999999999999996,
+      "edge": -0.5000000000000004,
+      "edge_percent": -11.111111111111121,
+      "recommendation": "PASS",
+      "confidence": 85.28043073149414,
+      "timestamp": "2025-10-06T05:20:54.787383",
+      "intelligence_data": {
+        "sensor_impact": 6.68606950309063,
+        "sensor_multiplier": 1.337213900618126,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brenton Strange",
+      "prop_type": "Receptions",
+      "line": 5.5,
+      "projection": 4.99,
+      "edge": -0.5099999999999998,
+      "edge_percent": -9.272727272727268,
+      "recommendation": "PASS",
+      "confidence": 81.60366305472643,
+      "timestamp": "2025-10-06T05:20:54.787389",
+      "intelligence_data": {
+        "sensor_impact": 6.68606950309063,
+        "sensor_multiplier": 1.337213900618126,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brenton Strange",
+      "prop_type": "Receptions",
+      "line": 6.5,
+      "projection": 7.039999999999999,
+      "edge": 0.5399999999999991,
+      "edge_percent": 8.307692307692296,
+      "recommendation": "OVER",
+      "confidence": 79.67359312465648,
+      "timestamp": "2025-10-06T05:20:54.787396",
+      "intelligence_data": {
+        "sensor_impact": 6.68606950309063,
+        "sensor_multiplier": 1.337213900618126,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brenton Strange",
+      "prop_type": "Receptions",
+      "line": 2.5,
+      "projection": 2.21,
+      "edge": -0.29000000000000004,
+      "edge_percent": -11.600000000000001,
+      "recommendation": "OVER",
+      "confidence": 86.2582085092719,
+      "timestamp": "2025-10-06T05:20:54.787402",
+      "intelligence_data": {
+        "sensor_impact": 6.68606950309063,
+        "sensor_multiplier": 1.337213900618126,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brenton Strange",
+      "prop_type": "Receptions",
+      "line": 3.5,
+      "projection": 3.0,
+      "edge": -0.5,
+      "edge_percent": -14.285714285714285,
+      "recommendation": "PASS",
+      "confidence": 88.05820850927189,
+      "timestamp": "2025-10-06T05:20:54.787409",
+      "intelligence_data": {
+        "sensor_impact": 6.68606950309063,
+        "sensor_multiplier": 1.337213900618126,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brenton Strange",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.77,
+      "edge": -1.27,
+      "edge_percent": -254.0,
+      "recommendation": "UNDER",
+      "confidence": 88.05820850927189,
+      "timestamp": "2025-10-06T05:20:54.787415",
+      "intelligence_data": {
+        "sensor_impact": 6.68606950309063,
+        "sensor_multiplier": 1.337213900618126,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brenton Strange",
+      "prop_type": "Receiving Yards",
+      "line": 9.5,
+      "projection": 8.5,
+      "edge": -1.0,
+      "edge_percent": -10.526315789473683,
+      "recommendation": "PASS",
+      "confidence": 84.11084008821926,
+      "timestamp": "2025-10-06T05:20:54.787442",
+      "intelligence_data": {
+        "sensor_impact": 6.68606950309063,
+        "sensor_multiplier": 1.337213900618126,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brenton Strange",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.48,
+      "edge": -1.02,
+      "edge_percent": -22.666666666666668,
+      "recommendation": "PASS",
+      "confidence": 88.05820850927189,
+      "timestamp": "2025-10-06T05:20:54.787448",
+      "intelligence_data": {
+        "sensor_impact": 6.68606950309063,
+        "sensor_multiplier": 1.337213900618126,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.56,
+      "edge": -1.06,
+      "edge_percent": -212.0,
+      "recommendation": "UNDER",
+      "confidence": 87.90923581860253,
+      "timestamp": "2025-10-06T05:20:54.787455",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Receiving Yards",
+      "line": 6.5,
+      "projection": 4.34,
+      "edge": -2.16,
+      "edge_percent": -33.23076923076923,
+      "recommendation": "UNDER",
+      "confidence": 87.90923581860253,
+      "timestamp": "2025-10-06T05:20:54.787497",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Longest Rush",
+      "line": 14.5,
+      "projection": 13.48,
+      "edge": -1.0199999999999996,
+      "edge_percent": -7.034482758620688,
+      "recommendation": "PASS",
+      "confidence": 76.9782013358439,
+      "timestamp": "2025-10-06T05:20:54.787515",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Rush Attempts",
+      "line": 8.5,
+      "projection": 7.710000000000001,
+      "edge": -0.7899999999999991,
+      "edge_percent": -9.294117647058814,
+      "recommendation": "PASS",
+      "confidence": 81.49747111272015,
+      "timestamp": "2025-10-06T05:20:54.787547",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Rush Attempts",
+      "line": 11.5,
+      "projection": 9.860000000000001,
+      "edge": -1.6399999999999988,
+      "edge_percent": -14.26086956521738,
+      "recommendation": "PASS",
+      "confidence": 87.90923581860253,
+      "timestamp": "2025-10-06T05:20:54.787573",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Halves with 25+ Rush Yards",
+      "line": 1.5,
+      "projection": 1.3599999999999999,
+      "edge": -0.14000000000000012,
+      "edge_percent": -9.333333333333343,
+      "recommendation": "OVER",
+      "confidence": 81.57590248526921,
+      "timestamp": "2025-10-06T05:20:54.787585",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 4.119999999999999,
+      "edge": -0.3800000000000008,
+      "edge_percent": -8.44444444444446,
+      "recommendation": "OVER",
+      "confidence": 79.79812470749144,
+      "timestamp": "2025-10-06T05:20:54.787598",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Receptions",
+      "line": 2.5,
+      "projection": 1.2999999999999998,
+      "edge": -1.2000000000000002,
+      "edge_percent": -48.00000000000001,
+      "recommendation": "UNDER",
+      "confidence": 87.90923581860253,
+      "timestamp": "2025-10-06T05:20:54.787605",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Receptions",
+      "line": 0.5,
+      "projection": -0.08999999999999997,
+      "edge": -0.59,
+      "edge_percent": -118.0,
+      "recommendation": "OVER",
+      "confidence": 87.90923581860253,
+      "timestamp": "2025-10-06T05:20:54.787611",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.08000000000000007,
+      "edge": -0.5800000000000001,
+      "edge_percent": -116.00000000000001,
+      "recommendation": "OVER",
+      "confidence": 87.90923581860253,
+      "timestamp": "2025-10-06T05:20:54.787618",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Rush Yards",
+      "line": 12.5,
+      "projection": 11.56,
+      "edge": -0.9399999999999995,
+      "edge_percent": -7.519999999999996,
+      "recommendation": "PASS",
+      "confidence": 77.94923581860252,
+      "timestamp": "2025-10-06T05:20:54.787624",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Rush Yards",
+      "line": 4.5,
+      "projection": 4.050000000000001,
+      "edge": -0.4499999999999993,
+      "edge_percent": -9.999999999999984,
+      "recommendation": "PASS",
+      "confidence": 82.9092358186025,
+      "timestamp": "2025-10-06T05:20:54.787644",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Rush Yards",
+      "line": 9.5,
+      "projection": 8.34,
+      "edge": -1.1600000000000001,
+      "edge_percent": -12.210526315789476,
+      "recommendation": "PASS",
+      "confidence": 87.33028845018148,
+      "timestamp": "2025-10-06T05:20:54.787650",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 4.039999999999999,
+      "edge": -0.46000000000000085,
+      "edge_percent": -10.222222222222241,
+      "recommendation": "PASS",
+      "confidence": 83.35368026304701,
+      "timestamp": "2025-10-06T05:20:54.787656",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Receiving Yards",
+      "line": 9.5,
+      "projection": 8.450000000000001,
+      "edge": -1.049999999999999,
+      "edge_percent": -11.052631578947357,
+      "recommendation": "PASS",
+      "confidence": 85.01449897649724,
+      "timestamp": "2025-10-06T05:20:54.787662",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Rush Yards",
+      "line": 9.5,
+      "projection": 8.71,
+      "edge": -0.7899999999999991,
+      "edge_percent": -8.315789473684202,
+      "recommendation": "PASS",
+      "confidence": 79.54081476597094,
+      "timestamp": "2025-10-06T05:20:54.787669",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Kareem Hunt",
+      "prop_type": "Rush Yards",
+      "line": 3.5,
+      "projection": 2.45,
+      "edge": -1.0499999999999998,
+      "edge_percent": -29.999999999999993,
+      "recommendation": "PASS",
+      "confidence": 87.90923581860253,
+      "timestamp": "2025-10-06T05:20:54.787688",
+      "intelligence_data": {
+        "sensor_impact": 6.636411939534173,
+        "sensor_multiplier": 1.3272823879068345,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "JuJu Smith-Schuster",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.44,
+      "edge": -0.94,
+      "edge_percent": -188.0,
+      "recommendation": "UNDER",
+      "confidence": 86.2158007303278,
+      "timestamp": "2025-10-06T05:20:54.787701",
+      "intelligence_data": {
+        "sensor_impact": 6.071933576775932,
+        "sensor_multiplier": 1.2143867153551864,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "JuJu Smith-Schuster",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.78,
+      "edge": -0.7200000000000002,
+      "edge_percent": -16.000000000000004,
+      "recommendation": "PASS",
+      "confidence": 86.2158007303278,
+      "timestamp": "2025-10-06T05:20:54.787720",
+      "intelligence_data": {
+        "sensor_impact": 6.071933576775932,
+        "sensor_multiplier": 1.2143867153551864,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Parker Washington",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.77,
+      "edge": -1.27,
+      "edge_percent": -254.0,
+      "recommendation": "UNDER",
+      "confidence": 87.39923439204023,
+      "timestamp": "2025-10-06T05:20:54.787732",
+      "intelligence_data": {
+        "sensor_impact": 6.466411464013409,
+        "sensor_multiplier": 1.2932822928026817,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Parker Washington",
+      "prop_type": "Receiving Yards",
+      "line": 15.5,
+      "projection": 13.74,
+      "edge": -1.7599999999999998,
+      "edge_percent": -11.354838709677418,
+      "recommendation": "PASS",
+      "confidence": 85.10891181139506,
+      "timestamp": "2025-10-06T05:20:54.787745",
+      "intelligence_data": {
+        "sensor_impact": 6.466411464013409,
+        "sensor_multiplier": 1.2932822928026817,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Parker Washington",
+      "prop_type": "Receptions",
+      "line": 3.5,
+      "projection": 2.42,
+      "edge": -1.08,
+      "edge_percent": -30.85714285714286,
+      "recommendation": "UNDER",
+      "confidence": 87.39923439204023,
+      "timestamp": "2025-10-06T05:20:54.787783",
+      "intelligence_data": {
+        "sensor_impact": 6.466411464013409,
+        "sensor_multiplier": 1.2932822928026817,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Parker Washington",
+      "prop_type": "Receptions",
+      "line": 4.5,
+      "projection": 4.1899999999999995,
+      "edge": -0.3100000000000005,
+      "edge_percent": -6.8888888888889,
+      "recommendation": "OVER",
+      "confidence": 76.17701216981803,
+      "timestamp": "2025-10-06T05:20:54.787790",
+      "intelligence_data": {
+        "sensor_impact": 6.466411464013409,
+        "sensor_multiplier": 1.2932822928026817,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Parker Washington",
+      "prop_type": "Longest Reception",
+      "line": 24.5,
+      "projection": 22.91,
+      "edge": -1.5899999999999999,
+      "edge_percent": -6.4897959183673475,
+      "recommendation": "PASS",
+      "confidence": 75.37882622877493,
+      "timestamp": "2025-10-06T05:20:54.787809",
+      "intelligence_data": {
+        "sensor_impact": 6.466411464013409,
+        "sensor_multiplier": 1.2932822928026817,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Parker Washington",
+      "prop_type": "Receptions",
+      "line": 2.5,
+      "projection": 1.77,
+      "edge": -0.73,
+      "edge_percent": -29.2,
+      "recommendation": "PASS",
+      "confidence": 87.39923439204023,
+      "timestamp": "2025-10-06T05:20:54.787815",
+      "intelligence_data": {
+        "sensor_impact": 6.466411464013409,
+        "sensor_multiplier": 1.2932822928026817,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Noah Gray",
+      "prop_type": "Receiving Yards",
+      "line": 9.5,
+      "projection": 8.280000000000001,
+      "edge": -1.2199999999999989,
+      "edge_percent": -12.842105263157883,
+      "recommendation": "PASS",
+      "confidence": 89.03518871774934,
+      "timestamp": "2025-10-06T05:20:54.787821",
+      "intelligence_data": {
+        "sensor_impact": 7.011729572583111,
+        "sensor_multiplier": 1.4023459145166222,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Noah Gray",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.97,
+      "edge": -0.5299999999999998,
+      "edge_percent": -11.777777777777773,
+      "recommendation": "PASS",
+      "confidence": 87.59074427330488,
+      "timestamp": "2025-10-06T05:20:54.787834",
+      "intelligence_data": {
+        "sensor_impact": 7.011729572583111,
+        "sensor_multiplier": 1.4023459145166222,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Parker Washington",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.27,
+      "edge": -0.77,
+      "edge_percent": -154.0,
+      "recommendation": "PASS",
+      "confidence": 87.39923439204023,
+      "timestamp": "2025-10-06T05:20:54.787840",
+      "intelligence_data": {
+        "sensor_impact": 6.466411464013409,
+        "sensor_multiplier": 1.2932822928026817,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Parker Washington",
+      "prop_type": "Receiving Yards",
+      "line": 14.5,
+      "projection": 13.17,
+      "edge": -1.33,
+      "edge_percent": -9.172413793103448,
+      "recommendation": "PASS",
+      "confidence": 80.74406197824712,
+      "timestamp": "2025-10-06T05:20:54.787853",
+      "intelligence_data": {
+        "sensor_impact": 6.466411464013409,
+        "sensor_multiplier": 1.2932822928026817,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Parker Washington",
+      "prop_type": "Receiving Yards",
+      "line": 9.5,
+      "projection": 7.83,
+      "edge": -1.67,
+      "edge_percent": -17.57894736842105,
+      "recommendation": "UNDER",
+      "confidence": 87.39923439204023,
+      "timestamp": "2025-10-06T05:20:54.787860",
+      "intelligence_data": {
+        "sensor_impact": 6.466411464013409,
+        "sensor_multiplier": 1.2932822928026817,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hollywood Brown",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.21999999999999997,
+      "edge": -0.72,
+      "edge_percent": -144.0,
+      "recommendation": "OVER",
+      "confidence": 88.01127786395831,
+      "timestamp": "2025-10-06T05:20:54.787866",
+      "intelligence_data": {
+        "sensor_impact": 6.670425954652771,
+        "sensor_multiplier": 1.3340851909305542,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hollywood Brown",
+      "prop_type": "Longest Reception",
+      "line": 19.5,
+      "projection": 17.72,
+      "edge": -1.7800000000000011,
+      "edge_percent": -9.128205128205135,
+      "recommendation": "PASS",
+      "confidence": 81.26768812036859,
+      "timestamp": "2025-10-06T05:20:54.787917",
+      "intelligence_data": {
+        "sensor_impact": 6.670425954652771,
+        "sensor_multiplier": 1.3340851909305542,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hollywood Brown",
+      "prop_type": "Receptions",
+      "line": 3.5,
+      "projection": 3.81,
+      "edge": 0.31000000000000005,
+      "edge_percent": 8.85714285714286,
+      "recommendation": "OVER",
+      "confidence": 80.72556357824404,
+      "timestamp": "2025-10-06T05:20:54.787949",
+      "intelligence_data": {
+        "sensor_impact": 6.670425954652771,
+        "sensor_multiplier": 1.3340851909305542,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hollywood Brown",
+      "prop_type": "Receptions",
+      "line": 5.5,
+      "projection": 4.949999999999999,
+      "edge": -0.5500000000000007,
+      "edge_percent": -10.000000000000012,
+      "recommendation": "PASS",
+      "confidence": 83.01127786395834,
+      "timestamp": "2025-10-06T05:20:54.787955",
+      "intelligence_data": {
+        "sensor_impact": 6.670425954652771,
+        "sensor_multiplier": 1.3340851909305542,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hollywood Brown",
+      "prop_type": "Receptions",
+      "line": 4.5,
+      "projection": 2.88,
+      "edge": -1.62,
+      "edge_percent": -36.00000000000001,
+      "recommendation": "UNDER",
+      "confidence": 88.01127786395831,
+      "timestamp": "2025-10-06T05:20:54.787961",
+      "intelligence_data": {
+        "sensor_impact": 6.670425954652771,
+        "sensor_multiplier": 1.3340851909305542,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hollywood Brown",
+      "prop_type": "Receptions",
+      "line": 6.5,
+      "projection": 5.57,
+      "edge": -0.9299999999999997,
+      "edge_percent": -14.307692307692305,
+      "recommendation": "PASS",
+      "confidence": 88.01127786395831,
+      "timestamp": "2025-10-06T05:20:54.787968",
+      "intelligence_data": {
+        "sensor_impact": 6.670425954652771,
+        "sensor_multiplier": 1.3340851909305542,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hollywood Brown",
+      "prop_type": "Receptions",
+      "line": 2.5,
+      "projection": 1.7200000000000002,
+      "edge": -0.7799999999999998,
+      "edge_percent": -31.199999999999996,
+      "recommendation": "PASS",
+      "confidence": 88.01127786395831,
+      "timestamp": "2025-10-06T05:20:54.787974",
+      "intelligence_data": {
+        "sensor_impact": 6.670425954652771,
+        "sensor_multiplier": 1.3340851909305542,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hollywood Brown",
+      "prop_type": "Receptions",
+      "line": 4.0,
+      "projection": 3.3000000000000003,
+      "edge": -0.6999999999999997,
+      "edge_percent": -17.499999999999993,
+      "recommendation": "PASS",
+      "confidence": 88.01127786395831,
+      "timestamp": "2025-10-06T05:20:54.787980",
+      "intelligence_data": {
+        "sensor_impact": 6.670425954652771,
+        "sensor_multiplier": 1.3340851909305542,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hollywood Brown",
+      "prop_type": "Halves with 25+ Receiving Yards",
+      "line": 1.5,
+      "projection": 0.47,
+      "edge": -1.03,
+      "edge_percent": -68.66666666666667,
+      "recommendation": "UNDER",
+      "confidence": 88.01127786395831,
+      "timestamp": "2025-10-06T05:20:54.787987",
+      "intelligence_data": {
+        "sensor_impact": 6.670425954652771,
+        "sensor_multiplier": 1.3340851909305542,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hollywood Brown",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.7,
+      "edge": 0.19999999999999996,
+      "edge_percent": 39.99999999999999,
+      "recommendation": "OVER",
+      "confidence": 88.01127786395831,
+      "timestamp": "2025-10-06T05:20:54.788000",
+      "intelligence_data": {
+        "sensor_impact": 6.670425954652771,
+        "sensor_multiplier": 1.3340851909305542,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hollywood Brown",
+      "prop_type": "Receiving Yards",
+      "line": 9.5,
+      "projection": 8.690000000000001,
+      "edge": -0.8099999999999987,
+      "edge_percent": -8.52631578947367,
+      "recommendation": "PASS",
+      "confidence": 80.06390944290565,
+      "timestamp": "2025-10-06T05:20:54.788019",
+      "intelligence_data": {
+        "sensor_impact": 6.670425954652771,
+        "sensor_multiplier": 1.3340851909305542,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hollywood Brown",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.15,
+      "edge": -1.35,
+      "edge_percent": -30.000000000000004,
+      "recommendation": "UNDER",
+      "confidence": 88.01127786395831,
+      "timestamp": "2025-10-06T05:20:54.788026",
+      "intelligence_data": {
+        "sensor_impact": 6.670425954652771,
+        "sensor_multiplier": 1.3340851909305542,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brashard Smith",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.33000000000000007,
+      "edge": -0.16999999999999993,
+      "edge_percent": -33.999999999999986,
+      "recommendation": "OVER",
+      "confidence": 89.59422601267298,
+      "timestamp": "2025-10-06T05:20:54.788032",
+      "intelligence_data": {
+        "sensor_impact": 7.198075337557659,
+        "sensor_multiplier": 1.4396150675115318,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Tyquan Thornton",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.77,
+      "edge": -1.27,
+      "edge_percent": -254.0,
+      "recommendation": "UNDER",
+      "confidence": 88.23354979459683,
+      "timestamp": "2025-10-06T05:20:54.788040",
+      "intelligence_data": {
+        "sensor_impact": 6.744516598198944,
+        "sensor_multiplier": 1.3489033196397888,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Tyquan Thornton",
+      "prop_type": "Receptions",
+      "line": 1.5,
+      "projection": -0.33,
+      "edge": -1.83,
+      "edge_percent": -122.0,
+      "recommendation": "UNDER",
+      "confidence": 88.23354979459683,
+      "timestamp": "2025-10-06T05:20:54.788074",
+      "intelligence_data": {
+        "sensor_impact": 6.744516598198944,
+        "sensor_multiplier": 1.3489033196397888,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Tyquan Thornton",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 4.220000000000001,
+      "edge": -0.27999999999999936,
+      "edge_percent": -6.222222222222208,
+      "recommendation": "OVER",
+      "confidence": 75.67799423904124,
+      "timestamp": "2025-10-06T05:20:54.788080",
+      "intelligence_data": {
+        "sensor_impact": 6.744516598198944,
+        "sensor_multiplier": 1.3489033196397888,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Tyquan Thornton",
+      "prop_type": "Receiving Yards",
+      "line": 9.5,
+      "projection": 6.73,
+      "edge": -2.7699999999999996,
+      "edge_percent": -29.1578947368421,
+      "recommendation": "UNDER",
+      "confidence": 88.23354979459683,
+      "timestamp": "2025-10-06T05:20:54.788087",
+      "intelligence_data": {
+        "sensor_impact": 6.744516598198944,
+        "sensor_multiplier": 1.3489033196397888,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Tyquan Thornton",
+      "prop_type": "Receptions",
+      "line": 2.5,
+      "projection": 1.58,
+      "edge": -0.9199999999999999,
+      "edge_percent": -36.8,
+      "recommendation": "PASS",
+      "confidence": 88.23354979459683,
+      "timestamp": "2025-10-06T05:20:54.788093",
+      "intelligence_data": {
+        "sensor_impact": 6.744516598198944,
+        "sensor_multiplier": 1.3489033196397888,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Tyquan Thornton",
+      "prop_type": "Receptions",
+      "line": 0.5,
+      "projection": 0.41999999999999993,
+      "edge": -0.08000000000000007,
+      "edge_percent": -16.000000000000014,
+      "recommendation": "OVER",
+      "confidence": 88.23354979459683,
+      "timestamp": "2025-10-06T05:20:54.788100",
+      "intelligence_data": {
+        "sensor_impact": 6.744516598198944,
+        "sensor_multiplier": 1.3489033196397888,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Bhayshul Tuten",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.05999999999999994,
+      "edge": -0.44000000000000006,
+      "edge_percent": -88.00000000000001,
+      "recommendation": "OVER",
+      "confidence": 87.55813288659752,
+      "timestamp": "2025-10-06T05:20:54.788106",
+      "intelligence_data": {
+        "sensor_impact": 6.519377628865838,
+        "sensor_multiplier": 1.3038755257731676,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Bhayshul Tuten",
+      "prop_type": "Longest Rush",
+      "line": 9.5,
+      "projection": 7.59,
+      "edge": -1.9100000000000001,
+      "edge_percent": -20.105263157894736,
+      "recommendation": "UNDER",
+      "confidence": 87.55813288659752,
+      "timestamp": "2025-10-06T05:20:54.788135",
+      "intelligence_data": {
+        "sensor_impact": 6.519377628865838,
+        "sensor_multiplier": 1.3038755257731676,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Bhayshul Tuten",
+      "prop_type": "Longest Rush",
+      "line": 14.5,
+      "projection": 12.98,
+      "edge": -1.5199999999999996,
+      "edge_percent": -10.482758620689653,
+      "recommendation": "PASS",
+      "confidence": 83.52365012797682,
+      "timestamp": "2025-10-06T05:20:54.788142",
+      "intelligence_data": {
+        "sensor_impact": 6.519377628865838,
+        "sensor_multiplier": 1.3038755257731676,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Bhayshul Tuten",
+      "prop_type": "Rush Yards",
+      "line": 9.5,
+      "projection": 8.1,
+      "edge": -1.4000000000000004,
+      "edge_percent": -14.736842105263163,
+      "recommendation": "PASS",
+      "confidence": 87.55813288659752,
+      "timestamp": "2025-10-06T05:20:54.788155",
+      "intelligence_data": {
+        "sensor_impact": 6.519377628865838,
+        "sensor_multiplier": 1.3038755257731676,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Bhayshul Tuten",
+      "prop_type": "Rush Yards",
+      "line": 14.5,
+      "projection": 13.610000000000001,
+      "edge": -0.8899999999999988,
+      "edge_percent": -6.137931034482751,
+      "recommendation": "PASS",
+      "confidence": 74.83399495556301,
+      "timestamp": "2025-10-06T05:20:54.788167",
+      "intelligence_data": {
+        "sensor_impact": 6.519377628865838,
+        "sensor_multiplier": 1.3038755257731676,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Bhayshul Tuten",
+      "prop_type": "Longest Rush",
+      "line": 7.5,
+      "projection": 6.630000000000001,
+      "edge": -0.8699999999999992,
+      "edge_percent": -11.599999999999989,
+      "recommendation": "PASS",
+      "confidence": 85.7581328865975,
+      "timestamp": "2025-10-06T05:20:54.788174",
+      "intelligence_data": {
+        "sensor_impact": 6.519377628865838,
+        "sensor_multiplier": 1.3038755257731676,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Dyami Brown",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 1.08,
+      "edge": 0.5800000000000001,
+      "edge_percent": 116.00000000000001,
+      "recommendation": "OVER",
+      "confidence": 87.99660048347164,
+      "timestamp": "2025-10-06T05:20:54.788180",
+      "intelligence_data": {
+        "sensor_impact": 6.665533494490544,
+        "sensor_multiplier": 1.3331066988981088,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Dyami Brown",
+      "prop_type": "Receptions",
+      "line": 3.5,
+      "projection": 2.3,
+      "edge": -1.2000000000000002,
+      "edge_percent": -34.28571428571429,
+      "recommendation": "UNDER",
+      "confidence": 87.99660048347164,
+      "timestamp": "2025-10-06T05:20:54.788246",
+      "intelligence_data": {
+        "sensor_impact": 6.665533494490544,
+        "sensor_multiplier": 1.3331066988981088,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Dyami Brown",
+      "prop_type": "Receptions",
+      "line": 4.5,
+      "projection": 4.220000000000001,
+      "edge": -0.27999999999999936,
+      "edge_percent": -6.222222222222208,
+      "recommendation": "OVER",
+      "confidence": 75.44104492791605,
+      "timestamp": "2025-10-06T05:20:54.788253",
+      "intelligence_data": {
+        "sensor_impact": 6.665533494490544,
+        "sensor_multiplier": 1.3331066988981088,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Dyami Brown",
+      "prop_type": "Receptions",
+      "line": 5.5,
+      "projection": 3.73,
+      "edge": -1.77,
+      "edge_percent": -32.18181818181819,
+      "recommendation": "UNDER",
+      "confidence": 87.99660048347164,
+      "timestamp": "2025-10-06T05:20:54.788259",
+      "intelligence_data": {
+        "sensor_impact": 6.665533494490544,
+        "sensor_multiplier": 1.3331066988981088,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Dyami Brown",
+      "prop_type": "Receptions",
+      "line": 1.5,
+      "projection": 0.8999999999999999,
+      "edge": -0.6000000000000001,
+      "edge_percent": -40.00000000000001,
+      "recommendation": "OVER",
+      "confidence": 87.99660048347164,
+      "timestamp": "2025-10-06T05:20:54.788266",
+      "intelligence_data": {
+        "sensor_impact": 6.665533494490544,
+        "sensor_multiplier": 1.3331066988981088,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Dyami Brown",
+      "prop_type": "Receptions",
+      "line": 2.5,
+      "projection": 1.7000000000000002,
+      "edge": -0.7999999999999998,
+      "edge_percent": -31.999999999999996,
+      "recommendation": "PASS",
+      "confidence": 87.99660048347164,
+      "timestamp": "2025-10-06T05:20:54.788273",
+      "intelligence_data": {
+        "sensor_impact": 6.665533494490544,
+        "sensor_multiplier": 1.3331066988981088,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Dyami Brown",
+      "prop_type": "Longest Reception",
+      "line": 19.5,
+      "projection": 17.6,
+      "edge": -1.8999999999999986,
+      "edge_percent": -9.743589743589737,
+      "recommendation": "PASS",
+      "confidence": 82.48377997065111,
+      "timestamp": "2025-10-06T05:20:54.788292",
+      "intelligence_data": {
+        "sensor_impact": 6.665533494490544,
+        "sensor_multiplier": 1.3331066988981088,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Hunter",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.62,
+      "edge": -1.12,
+      "edge_percent": -224.00000000000003,
+      "recommendation": "UNDER",
+      "confidence": 88.4671135729391,
+      "timestamp": "2025-10-06T05:20:54.788305",
+      "intelligence_data": {
+        "sensor_impact": 6.822371190979699,
+        "sensor_multiplier": 1.3644742381959398,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Hunter",
+      "prop_type": "Receptions",
+      "line": 2.5,
+      "projection": 0.98,
+      "edge": -1.52,
+      "edge_percent": -60.8,
+      "recommendation": "UNDER",
+      "confidence": 88.4671135729391,
+      "timestamp": "2025-10-06T05:20:54.788324",
+      "intelligence_data": {
+        "sensor_impact": 6.822371190979699,
+        "sensor_multiplier": 1.3644742381959398,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Hunter",
+      "prop_type": "Receptions",
+      "line": 3.5,
+      "projection": 2.51,
+      "edge": -0.9900000000000002,
+      "edge_percent": -28.285714285714292,
+      "recommendation": "PASS",
+      "confidence": 88.4671135729391,
+      "timestamp": "2025-10-06T05:20:54.788362",
+      "intelligence_data": {
+        "sensor_impact": 6.822371190979699,
+        "sensor_multiplier": 1.3644742381959398,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Hunter",
+      "prop_type": "Receptions",
+      "line": 4.5,
+      "projection": 4.119999999999999,
+      "edge": -0.3800000000000008,
+      "edge_percent": -8.44444444444446,
+      "recommendation": "OVER",
+      "confidence": 80.35600246182801,
+      "timestamp": "2025-10-06T05:20:54.788368",
+      "intelligence_data": {
+        "sensor_impact": 6.822371190979699,
+        "sensor_multiplier": 1.3644742381959398,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Hunter",
+      "prop_type": "Receptions",
+      "line": 1.5,
+      "projection": 0.71,
+      "edge": -0.79,
+      "edge_percent": -52.66666666666667,
+      "recommendation": "PASS",
+      "confidence": 88.4671135729391,
+      "timestamp": "2025-10-06T05:20:54.788381",
+      "intelligence_data": {
+        "sensor_impact": 6.822371190979699,
+        "sensor_multiplier": 1.3644742381959398,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Hunter",
+      "prop_type": "Longest Reception",
+      "line": 9.5,
+      "projection": 8.68,
+      "edge": -0.8200000000000003,
+      "edge_percent": -8.631578947368423,
+      "recommendation": "PASS",
+      "confidence": 80.73027146767595,
+      "timestamp": "2025-10-06T05:20:54.788394",
+      "intelligence_data": {
+        "sensor_impact": 6.822371190979699,
+        "sensor_multiplier": 1.3644742381959398,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Hunter",
+      "prop_type": "Receptions",
+      "line": 3.0,
+      "projection": 1.3199999999999998,
+      "edge": -1.6800000000000002,
+      "edge_percent": -56.00000000000001,
+      "recommendation": "UNDER",
+      "confidence": 88.4671135729391,
+      "timestamp": "2025-10-06T05:20:54.788413",
+      "intelligence_data": {
+        "sensor_impact": 6.822371190979699,
+        "sensor_multiplier": 1.3644742381959398,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hollywood Brown",
+      "prop_type": "Receiving Yards",
+      "line": 9.5,
+      "projection": 7.59,
+      "edge": -1.9100000000000001,
+      "edge_percent": -20.105263157894736,
+      "recommendation": "UNDER",
+      "confidence": 88.01127786395831,
+      "timestamp": "2025-10-06T05:20:54.788426",
+      "intelligence_data": {
+        "sensor_impact": 6.670425954652771,
+        "sensor_multiplier": 1.3340851909305542,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hollywood Brown",
+      "prop_type": "Receiving Yards",
+      "line": 5.5,
+      "projection": 2.65,
+      "edge": -2.85,
+      "edge_percent": -51.81818181818182,
+      "recommendation": "UNDER",
+      "confidence": 88.01127786395831,
+      "timestamp": "2025-10-06T05:20:54.788447",
+      "intelligence_data": {
+        "sensor_impact": 6.670425954652771,
+        "sensor_multiplier": 1.3340851909305542,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Hunter",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.14,
+      "edge": -0.36,
+      "edge_percent": -72.0,
+      "recommendation": "OVER",
+      "confidence": 88.4671135729391,
+      "timestamp": "2025-10-06T05:20:54.788453",
+      "intelligence_data": {
+        "sensor_impact": 6.822371190979699,
+        "sensor_multiplier": 1.3644742381959398,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Hunter",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 4.08,
+      "edge": -0.41999999999999993,
+      "edge_percent": -9.333333333333332,
+      "recommendation": "PASS",
+      "confidence": 82.13378023960576,
+      "timestamp": "2025-10-06T05:20:54.788473",
+      "intelligence_data": {
+        "sensor_impact": 6.822371190979699,
+        "sensor_multiplier": 1.3644742381959398,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Hunter",
+      "prop_type": "Receiving Yards",
+      "line": 12.5,
+      "projection": 11.06,
+      "edge": -1.4399999999999995,
+      "edge_percent": -11.519999999999996,
+      "recommendation": "PASS",
+      "confidence": 86.50711357293909,
+      "timestamp": "2025-10-06T05:20:54.788486",
+      "intelligence_data": {
+        "sensor_impact": 6.822371190979699,
+        "sensor_multiplier": 1.3644742381959398,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Drue Tranquill",
+      "prop_type": "Sacks",
+      "line": 0.25,
+      "projection": -0.74,
+      "edge": -0.99,
+      "edge_percent": -396.0,
+      "recommendation": "UNDER",
+      "confidence": 86.62263246412228,
+      "timestamp": "2025-10-06T05:20:54.788492",
+      "intelligence_data": {
+        "sensor_impact": 6.207544154707424,
+        "sensor_multiplier": 1.2415088309414848,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brenton Strange",
+      "prop_type": "Receiving Yards",
+      "line": 14.5,
+      "projection": 12.780000000000001,
+      "edge": -1.7199999999999989,
+      "edge_percent": -11.862068965517233,
+      "recommendation": "PASS",
+      "confidence": 86.78234644030636,
+      "timestamp": "2025-10-06T05:20:54.788508",
+      "intelligence_data": {
+        "sensor_impact": 6.68606950309063,
+        "sensor_multiplier": 1.337213900618126,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Brenton Strange",
+      "prop_type": "Receiving Yards",
+      "line": 5.5,
+      "projection": 4.91,
+      "edge": -0.5899999999999999,
+      "edge_percent": -10.727272727272725,
+      "recommendation": "PASS",
+      "confidence": 84.51275396381735,
+      "timestamp": "2025-10-06T05:20:54.788533",
+      "intelligence_data": {
+        "sensor_impact": 6.68606950309063,
+        "sensor_multiplier": 1.337213900618126,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Parker Washington",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.57,
+      "edge": -0.9300000000000002,
+      "edge_percent": -20.666666666666668,
+      "recommendation": "PASS",
+      "confidence": 87.39923439204023,
+      "timestamp": "2025-10-06T05:20:54.788540",
+      "intelligence_data": {
+        "sensor_impact": 6.466411464013409,
+        "sensor_multiplier": 1.2932822928026817,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Parker Washington",
+      "prop_type": "Receiving Yards",
+      "line": 0.5,
+      "projection": -0.14,
+      "edge": -0.64,
+      "edge_percent": -128.0,
+      "recommendation": "OVER",
+      "confidence": 87.39923439204023,
+      "timestamp": "2025-10-06T05:20:54.788547",
+      "intelligence_data": {
+        "sensor_impact": 6.466411464013409,
+        "sensor_multiplier": 1.2932822928026817,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Hunter",
+      "prop_type": "Receiving Yards",
+      "line": 0.5,
+      "projection": -0.62,
+      "edge": -1.12,
+      "edge_percent": -224.00000000000003,
+      "recommendation": "UNDER",
+      "confidence": 88.4671135729391,
+      "timestamp": "2025-10-06T05:20:54.788569",
+      "intelligence_data": {
+        "sensor_impact": 6.822371190979699,
+        "sensor_multiplier": 1.3644742381959398,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Hunter",
+      "prop_type": "Receiving Yards",
+      "line": 9.5,
+      "projection": 8.71,
+      "edge": -0.7899999999999991,
+      "edge_percent": -8.315789473684202,
+      "recommendation": "PASS",
+      "confidence": 80.09869252030751,
+      "timestamp": "2025-10-06T05:20:54.788577",
+      "intelligence_data": {
+        "sensor_impact": 6.822371190979699,
+        "sensor_multiplier": 1.3644742381959398,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Hunter",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.56,
+      "edge": -0.94,
+      "edge_percent": -20.888888888888886,
+      "recommendation": "PASS",
+      "confidence": 88.4671135729391,
+      "timestamp": "2025-10-06T05:20:54.788583",
+      "intelligence_data": {
+        "sensor_impact": 6.822371190979699,
+        "sensor_multiplier": 1.3644742381959398,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Hunter",
+      "prop_type": "Receiving Yards",
+      "line": 14.5,
+      "projection": 12.98,
+      "edge": -1.5199999999999996,
+      "edge_percent": -10.482758620689653,
+      "recommendation": "PASS",
+      "confidence": 84.4326308143184,
+      "timestamp": "2025-10-06T05:20:54.788591",
+      "intelligence_data": {
+        "sensor_impact": 6.822371190979699,
+        "sensor_multiplier": 1.3644742381959398,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Emmanuel Ogbah",
+      "prop_type": "Sacks",
+      "line": 0.25,
+      "projection": 0.06999999999999995,
+      "edge": -0.18000000000000005,
+      "edge_percent": -72.00000000000001,
+      "recommendation": "OVER",
+      "confidence": 86.86601652316757,
+      "timestamp": "2025-10-06T05:20:54.788605",
+      "intelligence_data": {
+        "sensor_impact": 6.288672174389189,
+        "sensor_multiplier": 1.2577344348778379,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Emmanuel Ogbah",
+      "prop_type": "Sacks",
+      "line": 0.5,
+      "projection": -0.77,
+      "edge": -1.27,
+      "edge_percent": -254.0,
+      "recommendation": "UNDER",
+      "confidence": 86.86601652316757,
+      "timestamp": "2025-10-06T05:20:54.788614",
+      "intelligence_data": {
+        "sensor_impact": 6.288672174389189,
+        "sensor_multiplier": 1.2577344348778379,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "JuJu Smith-Schuster",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 5.01,
+      "edge": 0.5099999999999998,
+      "edge_percent": 11.333333333333329,
+      "recommendation": "OVER",
+      "confidence": 83.88246739699446,
+      "timestamp": "2025-10-06T05:20:54.788630",
+      "intelligence_data": {
+        "sensor_impact": 6.071933576775932,
+        "sensor_multiplier": 1.2143867153551864,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "JuJu Smith-Schuster",
+      "prop_type": "Receiving Yards",
+      "line": 19.5,
+      "projection": 17.91,
+      "edge": -1.5899999999999999,
+      "edge_percent": -8.153846153846153,
+      "recommendation": "PASS",
+      "confidence": 77.5234930380201,
+      "timestamp": "2025-10-06T05:20:54.788644",
+      "intelligence_data": {
+        "sensor_impact": 6.071933576775932,
+        "sensor_multiplier": 1.2143867153551864,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "JuJu Smith-Schuster",
+      "prop_type": "Receiving Yards",
+      "line": 1.5,
+      "projection": 0.5700000000000001,
+      "edge": -0.9299999999999999,
+      "edge_percent": -62.0,
+      "recommendation": "UNDER",
+      "confidence": 86.2158007303278,
+      "timestamp": "2025-10-06T05:20:54.788651",
+      "intelligence_data": {
+        "sensor_impact": 6.071933576775932,
+        "sensor_multiplier": 1.2143867153551864,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Noah Gray",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.89,
+      "edge": -0.6099999999999999,
+      "edge_percent": -13.555555555555554,
+      "recommendation": "PASS",
+      "confidence": 89.03518871774934,
+      "timestamp": "2025-10-06T05:20:54.788658",
+      "intelligence_data": {
+        "sensor_impact": 7.011729572583111,
+        "sensor_multiplier": 1.4023459145166222,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Noah Gray",
+      "prop_type": "Receiving Yards",
+      "line": 9.5,
+      "projection": 8.74,
+      "edge": -0.7599999999999998,
+      "edge_percent": -7.999999999999997,
+      "recommendation": "PASS",
+      "confidence": 80.03518871774934,
+      "timestamp": "2025-10-06T05:20:54.788665",
+      "intelligence_data": {
+        "sensor_impact": 7.011729572583111,
+        "sensor_multiplier": 1.4023459145166222,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Noah Gray",
+      "prop_type": "Receiving Yards",
+      "line": 14.5,
+      "projection": 12.92,
+      "edge": -1.58,
+      "edge_percent": -10.896551724137932,
+      "recommendation": "PASS",
+      "confidence": 85.82829216602521,
+      "timestamp": "2025-10-06T05:20:54.788672",
+      "intelligence_data": {
+        "sensor_impact": 7.011729572583111,
+        "sensor_multiplier": 1.4023459145166222,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Noah Gray",
+      "prop_type": "Receiving Yards",
+      "line": 0.5,
+      "projection": -0.34,
+      "edge": -0.8400000000000001,
+      "edge_percent": -168.00000000000003,
+      "recommendation": "UNDER",
+      "confidence": 89.03518871774934,
+      "timestamp": "2025-10-06T05:20:54.788680",
+      "intelligence_data": {
+        "sensor_impact": 7.011729572583111,
+        "sensor_multiplier": 1.4023459145166222,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Dyami Brown",
+      "prop_type": "Receiving Yards",
+      "line": 14.5,
+      "projection": 13.34,
+      "edge": -1.1600000000000001,
+      "edge_percent": -8.000000000000002,
+      "recommendation": "PASS",
+      "confidence": 78.99660048347164,
+      "timestamp": "2025-10-06T05:20:54.788694",
+      "intelligence_data": {
+        "sensor_impact": 6.665533494490544,
+        "sensor_multiplier": 1.3331066988981088,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Dyami Brown",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.69,
+      "edge": -0.81,
+      "edge_percent": -18.000000000000004,
+      "recommendation": "PASS",
+      "confidence": 87.99660048347164,
+      "timestamp": "2025-10-06T05:20:54.788701",
+      "intelligence_data": {
+        "sensor_impact": 6.665533494490544,
+        "sensor_multiplier": 1.3331066988981088,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Foyesade Oluokun",
+      "prop_type": "Sacks",
+      "line": 0.5,
+      "projection": 0.6000000000000001,
+      "edge": 0.10000000000000009,
+      "edge_percent": 20.000000000000018,
+      "recommendation": "OVER",
+      "confidence": 85.56271417488037,
+      "timestamp": "2025-10-06T05:20:54.788715",
+      "intelligence_data": {
+        "sensor_impact": 5.854238058293457,
+        "sensor_multiplier": 1.1708476116586914,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Devin Lloyd",
+      "prop_type": "Sacks",
+      "line": 0.5,
+      "projection": -0.06000000000000005,
+      "edge": -0.56,
+      "edge_percent": -112.00000000000001,
+      "recommendation": "OVER",
+      "confidence": 88.86647031506268,
+      "timestamp": "2025-10-06T05:20:54.788725",
+      "intelligence_data": {
+        "sensor_impact": 6.955490105020897,
+        "sensor_multiplier": 1.3910980210041795,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Tim Patrick",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.76,
+      "edge": -1.26,
+      "edge_percent": -252.0,
+      "recommendation": "UNDER",
+      "confidence": 88.41188062429393,
+      "timestamp": "2025-10-06T05:20:54.788734",
+      "intelligence_data": {
+        "sensor_impact": 6.803960208097975,
+        "sensor_multiplier": 1.360792041619595,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Tyquan Thornton",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.64,
+      "edge": -0.8599999999999999,
+      "edge_percent": -19.11111111111111,
+      "recommendation": "PASS",
+      "confidence": 88.23354979459683,
+      "timestamp": "2025-10-06T05:20:54.788743",
+      "intelligence_data": {
+        "sensor_impact": 6.744516598198944,
+        "sensor_multiplier": 1.3489033196397888,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Tyquan Thornton",
+      "prop_type": "Receiving Yards",
+      "line": 9.5,
+      "projection": 8.56,
+      "edge": -0.9399999999999995,
+      "edge_percent": -9.894736842105258,
+      "recommendation": "PASS",
+      "confidence": 83.02302347880735,
+      "timestamp": "2025-10-06T05:20:54.788750",
+      "intelligence_data": {
+        "sensor_impact": 6.744516598198944,
+        "sensor_multiplier": 1.3489033196397888,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Tyquan Thornton",
+      "prop_type": "Receiving Yards",
+      "line": 14.5,
+      "projection": 13.290000000000001,
+      "edge": -1.209999999999999,
+      "edge_percent": -8.34482758620689,
+      "recommendation": "PASS",
+      "confidence": 79.9232049670106,
+      "timestamp": "2025-10-06T05:20:54.788757",
+      "intelligence_data": {
+        "sensor_impact": 6.744516598198944,
+        "sensor_multiplier": 1.3489033196397888,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Tyquan Thornton",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.8899999999999999,
+      "edge": 0.3899999999999999,
+      "edge_percent": 77.99999999999999,
+      "recommendation": "OVER",
+      "confidence": 88.23354979459683,
+      "timestamp": "2025-10-06T05:20:54.788771",
+      "intelligence_data": {
+        "sensor_impact": 6.744516598198944,
+        "sensor_multiplier": 1.3489033196397888,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Tyquan Thornton",
+      "prop_type": "Receiving Yards",
+      "line": 3.5,
+      "projection": 2.81,
+      "edge": -0.69,
+      "edge_percent": -19.71428571428571,
+      "recommendation": "PASS",
+      "confidence": 88.23354979459683,
+      "timestamp": "2025-10-06T05:20:54.788793",
+      "intelligence_data": {
+        "sensor_impact": 6.744516598198944,
+        "sensor_multiplier": 1.3489033196397888,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Dyami Brown",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.47000000000000003,
+      "edge": -0.97,
+      "edge_percent": -194.0,
+      "recommendation": "UNDER",
+      "confidence": 87.99660048347164,
+      "timestamp": "2025-10-06T05:20:54.788800",
+      "intelligence_data": {
+        "sensor_impact": 6.665533494490544,
+        "sensor_multiplier": 1.3331066988981088,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Dyami Brown",
+      "prop_type": "Receiving Yards",
+      "line": 4.5,
+      "projection": 3.5100000000000002,
+      "edge": -0.9899999999999998,
+      "edge_percent": -21.999999999999993,
+      "recommendation": "PASS",
+      "confidence": 87.99660048347164,
+      "timestamp": "2025-10-06T05:20:54.788807",
+      "intelligence_data": {
+        "sensor_impact": 6.665533494490544,
+        "sensor_multiplier": 1.3331066988981088,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Dyami Brown",
+      "prop_type": "Receiving Yards",
+      "line": 19.5,
+      "projection": 18.19,
+      "edge": -1.3099999999999987,
+      "edge_percent": -6.717948717948712,
+      "recommendation": "PASS",
+      "confidence": 76.43249791936906,
+      "timestamp": "2025-10-06T05:20:54.788828",
+      "intelligence_data": {
+        "sensor_impact": 6.665533494490544,
+        "sensor_multiplier": 1.3331066988981088,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Bhayshul Tuten",
+      "prop_type": "Rush Yards",
+      "line": 4.5,
+      "projection": 4.02,
+      "edge": -0.4800000000000004,
+      "edge_percent": -10.666666666666675,
+      "recommendation": "PASS",
+      "confidence": 83.89146621993086,
+      "timestamp": "2025-10-06T05:20:54.788849",
+      "intelligence_data": {
+        "sensor_impact": 6.519377628865838,
+        "sensor_multiplier": 1.3038755257731676,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Bhayshul Tuten",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.30000000000000004,
+      "edge": -0.8,
+      "edge_percent": -160.0,
+      "recommendation": "PASS",
+      "confidence": 87.55813288659752,
+      "timestamp": "2025-10-06T05:20:54.788864",
+      "intelligence_data": {
+        "sensor_impact": 6.519377628865838,
+        "sensor_multiplier": 1.3038755257731676,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Dawuane Smoot",
+      "prop_type": "Sacks",
+      "line": 0.5,
+      "projection": -0.37,
+      "edge": -0.87,
+      "edge_percent": -174.0,
+      "recommendation": "UNDER",
+      "confidence": 87.47488011089098,
+      "timestamp": "2025-10-06T05:20:54.788871",
+      "intelligence_data": {
+        "sensor_impact": 6.491626703630324,
+        "sensor_multiplier": 1.2983253407260649,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Charles Omenihu",
+      "prop_type": "Sacks",
+      "line": 0.25,
+      "projection": -0.77,
+      "edge": -1.02,
+      "edge_percent": -408.0,
+      "recommendation": "UNDER",
+      "confidence": 85.6258300027848,
+      "timestamp": "2025-10-06T05:20:54.788880",
+      "intelligence_data": {
+        "sensor_impact": 5.875276667594932,
+        "sensor_multiplier": 1.1750553335189864,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Charles Omenihu",
+      "prop_type": "Sacks",
+      "line": 0.5,
+      "projection": -0.040000000000000036,
+      "edge": -0.54,
+      "edge_percent": -108.0,
+      "recommendation": "OVER",
+      "confidence": 85.6258300027848,
+      "timestamp": "2025-10-06T05:20:54.788889",
+      "intelligence_data": {
+        "sensor_impact": 5.875276667594932,
+        "sensor_multiplier": 1.1750553335189864,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Harrison Butker + Cam Little",
+      "prop_type": "FG Made (Combo)",
+      "line": 3.5,
+      "projection": 3.01,
+      "edge": -0.4900000000000002,
+      "edge_percent": -14.000000000000007,
+      "recommendation": "OVER",
+      "confidence": 83.69186091321691,
+      "timestamp": "2025-10-06T05:20:54.788896",
+      "intelligence_data": {
+        "sensor_impact": 5.2306203044056385,
+        "sensor_multiplier": 1.0461240608811277,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Harrison Butker + Cam Little",
+      "prop_type": "FG Made (Combo)",
+      "line": 2.0,
+      "projection": 1.81,
+      "edge": -0.18999999999999995,
+      "edge_percent": -9.499999999999996,
+      "recommendation": "OVER",
+      "confidence": 77.69186091321691,
+      "timestamp": "2025-10-06T05:20:54.788924",
+      "intelligence_data": {
+        "sensor_impact": 5.2306203044056385,
+        "sensor_multiplier": 1.0461240608811277,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Harrison Butker + Cam Little",
+      "prop_type": "FG Made (Combo)",
+      "line": 0.5,
+      "projection": -0.06000000000000005,
+      "edge": -0.56,
+      "edge_percent": -112.00000000000001,
+      "recommendation": "OVER",
+      "confidence": 83.69186091321691,
+      "timestamp": "2025-10-06T05:20:54.788931",
+      "intelligence_data": {
+        "sensor_impact": 5.2306203044056385,
+        "sensor_multiplier": 1.0461240608811277,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Travis Kelce + Travis Hunter",
+      "prop_type": "Rush+Rec TDs (Combo)",
+      "line": 0.5,
+      "projection": 0.09999999999999998,
+      "edge": -0.4,
+      "edge_percent": -80.0,
+      "recommendation": "OVER",
+      "confidence": 88.33735097759737,
+      "timestamp": "2025-10-06T05:20:54.788947",
+      "intelligence_data": {
+        "sensor_impact": 6.779116992532458,
+        "sensor_multiplier": 1.3558233985064916,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hollywood Brown + Brian Thomas",
+      "prop_type": "Rush+Rec TDs (Combo)",
+      "line": 0.5,
+      "projection": 0.26,
+      "edge": -0.24,
+      "edge_percent": -48.0,
+      "recommendation": "OVER",
+      "confidence": 88.67035165323504,
+      "timestamp": "2025-10-06T05:20:54.788956",
+      "intelligence_data": {
+        "sensor_impact": 6.890117217745015,
+        "sensor_multiplier": 1.378023443549003,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Xavier Worthy + Travis Hunter",
+      "prop_type": "Rush+Rec TDs (Combo)",
+      "line": 0.5,
+      "projection": -0.17000000000000004,
+      "edge": -0.67,
+      "edge_percent": -134.0,
+      "recommendation": "OVER",
+      "confidence": 89.61214589802042,
+      "timestamp": "2025-10-06T05:20:54.788965",
+      "intelligence_data": {
+        "sensor_impact": 7.204048632673473,
+        "sensor_multiplier": 1.4408097265346946,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Cam'ron Lacy",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.26,
+      "edge": -0.24,
+      "edge_percent": -48.0,
+      "recommendation": "OVER",
+      "confidence": 90.7165034166814,
+      "timestamp": "2025-10-06T05:20:54.788973",
+      "intelligence_data": {
+        "sensor_impact": 7.57216780556047,
+        "sensor_multiplier": 1.514433561112094,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Jekail Middlebrook",
+      "prop_type": "Rush+Rec TDs",
+      "line": 1.5,
+      "projection": 0.6099999999999999,
+      "edge": -0.8900000000000001,
+      "edge_percent": -59.333333333333336,
+      "recommendation": "PASS",
+      "confidence": 87.69775523049246,
+      "timestamp": "2025-10-06T05:20:54.788981",
+      "intelligence_data": {
+        "sensor_impact": 6.565918410164154,
+        "sensor_multiplier": 1.3131836820328309,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Myles Butler",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.3999999999999999,
+      "edge": -0.10000000000000009,
+      "edge_percent": -20.000000000000018,
+      "recommendation": "OVER",
+      "confidence": 88.30153775177425,
+      "timestamp": "2025-10-06T05:20:54.788989",
+      "intelligence_data": {
+        "sensor_impact": 6.767179250591418,
+        "sensor_multiplier": 1.3534358501182837,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Nahzae Cox",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.8699999999999999,
+      "edge": 0.3699999999999999,
+      "edge_percent": 73.99999999999997,
+      "recommendation": "OVER",
+      "confidence": 88.79044916042433,
+      "timestamp": "2025-10-06T05:20:54.788997",
+      "intelligence_data": {
+        "sensor_impact": 6.930149720141442,
+        "sensor_multiplier": 1.3860299440282884,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Nahzae Cox",
+      "prop_type": "Rush+Rec TDs",
+      "line": 1.5,
+      "projection": 0.15000000000000002,
+      "edge": -1.35,
+      "edge_percent": -90.0,
+      "recommendation": "UNDER",
+      "confidence": 88.79044916042433,
+      "timestamp": "2025-10-06T05:20:54.789005",
+      "intelligence_data": {
+        "sensor_impact": 6.930149720141442,
+        "sensor_multiplier": 1.3860299440282884,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Nicholas Vattiato",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.77,
+      "edge": -1.27,
+      "edge_percent": -254.0,
+      "recommendation": "UNDER",
+      "confidence": 89.13013261009209,
+      "timestamp": "2025-10-06T05:20:54.789011",
+      "intelligence_data": {
+        "sensor_impact": 7.043377536697362,
+        "sensor_multiplier": 1.4086755073394723,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Rickey Hunt",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.68,
+      "edge": -1.1800000000000002,
+      "edge_percent": -236.00000000000003,
+      "recommendation": "UNDER",
+      "confidence": 88.01954033720325,
+      "timestamp": "2025-10-06T05:20:54.789020",
+      "intelligence_data": {
+        "sensor_impact": 6.673180112401086,
+        "sensor_multiplier": 1.3346360224802172,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Dash Luke",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.32,
+      "edge": -0.8200000000000001,
+      "edge_percent": -164.0,
+      "recommendation": "UNDER",
+      "confidence": 88.82783434909696,
+      "timestamp": "2025-10-06T05:20:54.789029",
+      "intelligence_data": {
+        "sensor_impact": 6.942611449698989,
+        "sensor_multiplier": 1.3885222899397978,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Dash Luke",
+      "prop_type": "Rush+Rec TDs",
+      "line": 1.5,
+      "projection": 0.73,
+      "edge": -0.77,
+      "edge_percent": -51.33333333333333,
+      "recommendation": "PASS",
+      "confidence": 88.82783434909696,
+      "timestamp": "2025-10-06T05:20:54.789037",
+      "intelligence_data": {
+        "sensor_impact": 6.942611449698989,
+        "sensor_multiplier": 1.3885222899397978,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Hunter Tipton",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.08999999999999997,
+      "edge": -0.41000000000000003,
+      "edge_percent": -82.0,
+      "recommendation": "OVER",
+      "confidence": 88.33759432776807,
+      "timestamp": "2025-10-06T05:20:54.789043",
+      "intelligence_data": {
+        "sensor_impact": 6.7791981092560265,
+        "sensor_multiplier": 1.3558396218512052,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Jacob Clark",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.77,
+      "edge": -1.27,
+      "edge_percent": -254.0,
+      "recommendation": "UNDER",
+      "confidence": 88.37462474865647,
+      "timestamp": "2025-10-06T05:20:54.789051",
+      "intelligence_data": {
+        "sensor_impact": 6.7915415828854915,
+        "sensor_multiplier": 1.3583083165770984,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Jeron Askren",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.8200000000000001,
+      "edge": 0.32000000000000006,
+      "edge_percent": 64.00000000000001,
+      "recommendation": "OVER",
+      "confidence": 87.46852446636645,
+      "timestamp": "2025-10-06T05:20:54.789059",
+      "intelligence_data": {
+        "sensor_impact": 6.489508155455482,
+        "sensor_multiplier": 1.2979016310910965,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Jmariyae Robinson",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.19999999999999996,
+      "edge": -0.30000000000000004,
+      "edge_percent": -60.00000000000001,
+      "recommendation": "OVER",
+      "confidence": 88.24788673243293,
+      "timestamp": "2025-10-06T05:20:54.789067",
+      "intelligence_data": {
+        "sensor_impact": 6.749295577477643,
+        "sensor_multiplier": 1.3498591154955286,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Jmariyae Robinson",
+      "prop_type": "Rush+Rec TDs",
+      "line": 1.5,
+      "projection": 0.48,
+      "edge": -1.02,
+      "edge_percent": -68.0,
+      "recommendation": "UNDER",
+      "confidence": 88.24788673243293,
+      "timestamp": "2025-10-06T05:20:54.789075",
+      "intelligence_data": {
+        "sensor_impact": 6.749295577477643,
+        "sensor_multiplier": 1.3498591154955286,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Ramone Green",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.6,
+      "edge": -1.1,
+      "edge_percent": -220.00000000000003,
+      "recommendation": "UNDER",
+      "confidence": 89.23705083143548,
+      "timestamp": "2025-10-06T05:20:54.789081",
+      "intelligence_data": {
+        "sensor_impact": 7.079016943811827,
+        "sensor_multiplier": 1.4158033887623653,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Ronnel Johnson",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": -0.77,
+      "edge": -1.27,
+      "edge_percent": -254.0,
+      "recommendation": "UNDER",
+      "confidence": 88.53254909055927,
+      "timestamp": "2025-10-06T05:20:54.789088",
+      "intelligence_data": {
+        "sensor_impact": 6.844183030186425,
+        "sensor_multiplier": 1.368836606037285,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    },
+    {
+      "player": "Shomari Lawrence",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 0.24,
+      "edge": -0.26,
+      "edge_percent": -52.0,
+      "recommendation": "OVER",
+      "confidence": 87.82595733166403,
+      "timestamp": "2025-10-06T05:20:54.789097",
+      "intelligence_data": {
+        "sensor_impact": 6.60865244388801,
+        "sensor_multiplier": 1.321730488777602,
+        "narrative_adjustment": -0.77
+      },
+      "intelligence_flags": [
+        "sensor_impact",
+        "sensor_multiplier",
+        "narrative_adjustment"
+      ]
+    }
+  ],
+  "intelligence_summary": {
+    "mode": "enhanced",
+    "total_plays": 309,
+    "sensor_enhanced": 309,
+    "rule_adjusted": 0,
+    "narrative_supported": 309,
+    "incentive_boosted": 0,
+    "avg_confidence": 85.58989313494558,
+    "avg_edge": 57.11743087629479
+  },
+  "timestamp": "2025-10-06T05:20:54.789212"
+}

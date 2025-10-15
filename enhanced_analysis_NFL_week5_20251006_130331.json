@@ -1,0 +1,96 @@
+{
+  "week": 5,
+  "intelligence_active": true,
+  "total_props": 933,
+  "actionable_plays": [
+    {
+      "player": "Arik Armstead",
+      "team": "JAC",
+      "opponent": "",
+      "matchup": "JAC vs ",
+      "prop_type": "Sacks",
+      "line": 0.5,
+      "projection": 1.55,
+      "recommendation": "OVER",
+      "confidence": 56,
+      "edge": 210.0,
+      "tier": "\u2705 EDGE",
+      "intelligence_flags": "FEATURED",
+      "reasons": [
+        "\ud83c\udf2b Medium Volatility",
+        "\u2194\ufe0f Mixed Form (50%)",
+        "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)",
+        "\ud83d\udcd0 Model > Line by +1.05 \u2192 Over lean",
+        "\ud83e\udded Market drift against our lean (+0.00)"
+      ],
+      "tags": {
+        "matchup": [],
+        "volatility": [
+          "\ud83c\udf2b Medium Volatility"
+        ],
+        "trend": [
+          "\u2194\ufe0f Mixed Form (50%)"
+        ],
+        "presentation": [
+          "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)"
+        ],
+        "storyline": [],
+        "market": [
+          "\ud83d\udcd0 Model > Line by +1.05 \u2192 Over lean",
+          "\ud83e\udded Market drift against our lean (+0.00)"
+        ]
+      },
+      "std_dev": 0.55
+    },
+    {
+      "player": "Brenton Strange",
+      "team": "JAC",
+      "opponent": "",
+      "matchup": "JAC vs ",
+      "prop_type": "Rush+Rec TDs",
+      "line": 0.5,
+      "projection": 1.7,
+      "recommendation": "OVER",
+      "confidence": 57,
+      "edge": 240.0,
+      "tier": "\u2705 EDGE",
+      "intelligence_flags": "FEATURED",
+      "reasons": [
+        "\ud83c\udf2b Medium Volatility",
+        "\u2194\ufe0f Mixed Form (50%)",
+        "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)",
+        "\ud83d\udcd0 Model > Line by +1.20 \u2192 Over lean",
+        "\ud83e\udded Market drift against our lean (+0.00)"
+      ],
+      "tags": {
+        "matchup": [],
+        "volatility": [
+          "\ud83c\udf2b Medium Volatility"
+        ],
+        "trend": [
+          "\u2194\ufe0f Mixed Form (50%)"
+        ],
+        "presentation": [
+          "\ud83d\udc9a Green Goblin (High-Visibility / 0.5 Line)"
+        ],
+        "storyline": [],
+        "market": [
+          "\ud83d\udcd0 Model > Line by +1.20 \u2192 Over lean",
+          "\ud83e\udded Market drift against our lean (+0.00)"
+        ]
+      },
+      "std_dev": 0.55
+    }
+  ],
+  "intelligence_summary": {
+    "mode": "enhanced",
+    "total_plays": 2,
+    "sensor_enhanced": 0,
+    "rule_adjusted": 0,
+    "narrative_supported": 0,
+    "incentive_boosted": 0,
+    "avg_confidence": 56.5,
+    "avg_edge": 0.0
+  },
+  "timestamp": "2025-10-06T13:03:31.858937"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "game_id": "ATL@BUF",
+    "temperature": 72,
+    "wind_speed": 5,
+    "wind_direction": "SW",
+    "precipitation": "0%",
+    "roof_status": "OPEN"
+  },
+  {
+    "game_id": "KC@DET",
+    "temperature": 68,
+    "wind_speed": 8,
+    "wind_direction": "W",
+    "precipitation": "0%",
+    "roof_status": "DOME"
+  },
+  {
+    "game_id": "SF@TB",
+    "temperature": 78,
+    "wind_speed": 3,
+    "wind_direction": "E",
+    "precipitation": "10%",
+    "roof_status": "OPEN"
+  }
+]

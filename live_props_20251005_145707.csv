@@ -1,0 +1,1255 @@
+player,team,prop_type,line,timestamp,league
+Quentin Johnston,LAC,Receiving Yards,28.5,2025-10-05T14:57:07.523109,NFL
+Jayden Daniels,WAS,Rush Yards,19.5,2025-10-05T14:57:07.523152,NFL
+Jayden Daniels,WAS,Pass Yards,109.5,2025-10-05T14:57:07.523158,NFL
+Ladd McConkey,LAC,Receiving Yards,26.5,2025-10-05T14:57:07.523173,NFL
+Justin Herbert,LAC,Pass Yards,127.5,2025-10-05T14:57:07.523188,NFL
+Justin Herbert,LAC,Rush Yards,7.5,2025-10-05T14:57:07.523193,NFL
+Zach Ertz,WAS,Receiving Yards,18.5,2025-10-05T14:57:07.523206,NFL
+Keenan Allen,LAC,Receiving Yards,25.5,2025-10-05T14:57:07.523213,NFL
+Deebo Samuel,WAS,Receiving Yards,26.5,2025-10-05T14:57:07.523228,NFL
+Omarion Hampton,LAC,Rush Yards,34.5,2025-10-05T14:57:07.523234,NFL
+Omarion Hampton,LAC,Receiving Yards,10.5,2025-10-05T14:57:07.523239,NFL
+Jacory Croskey-Merritt,WAS,Receiving Yards,0.5,2025-10-05T14:57:07.523253,NFL
+Oronde Gadsden,LAC,Receiving Yards,7.5,2025-10-05T14:57:07.523259,NFL
+Chris Moore,WAS,Receiving Yards,11.5,2025-10-05T14:57:07.523265,NFL
+Cameron Dicker,LAC,Kicking Points,3.5,2025-10-05T14:57:07.523280,NFL
+Matt Gay,WAS,Kicking Points,3.5,2025-10-05T14:57:07.523296,NFL
+Matt Gay + Cameron Dicker,WAS/LAC,FG Made (Combo),1.5,2025-10-05T14:57:07.523311,NFL
+Tee Higgins,CIN,Receiving Yards,24.5,2025-10-05T14:57:07.524000,NFL
+Ja'Marr Chase,CIN,Receiving Yards,32.5,2025-10-05T14:57:07.524016,NFL
+David Montgomery,DET,Rush Yards,25.5,2025-10-05T14:57:07.524031,NFL
+David Montgomery,DET,Receiving Yards,0.5,2025-10-05T14:57:07.524045,NFL
+Jameson Williams,DET,Receiving Yards,19.5,2025-10-05T14:57:07.524051,NFL
+Chase Brown,CIN,Rush Yards,18.5,2025-10-05T14:57:07.524065,NFL
+Chase Brown,CIN,Receiving Yards,6.5,2025-10-05T14:57:07.524070,NFL
+Jared Goff,DET,Pass Yards,101.5,2025-10-05T14:57:07.524085,NFL
+Amon-Ra St. Brown,DET,Receiving Yards,28.5,2025-10-05T14:57:07.524090,NFL
+Sam LaPorta,DET,Receiving Yards,17.5,2025-10-05T14:57:07.524104,NFL
+Andrei Iosivas,CIN,Receiving Yards,3.5,2025-10-05T14:57:07.524119,NFL
+Jake Browning,CIN,Pass Yards,113.5,2025-10-05T14:57:07.524133,NFL
+Jahmyr Gibbs,DET,Rush Yards,36.5,2025-10-05T14:57:07.524155,NFL
+Jake Bates,DET,Kicking Points,3.5,2025-10-05T14:57:07.524159,NFL
+Jake Bates + Evan McPherson,DET/CIN,FG Made (Combo),1.5,2025-10-05T14:57:07.524182,NFL
+Cade Otton,TB,Receiving Yards,3.5,2025-10-05T14:57:07.524188,NFL
+Jaxon Smith-Njigba,SEA,Receiving Yards,17.5,2025-10-05T14:57:07.524195,NFL
+Baker Mayfield,TB,Pass Yards,56.5,2025-10-05T14:57:07.524209,NFL
+Rachaad White,TB,Rush Yards,11.5,2025-10-05T14:57:07.524214,NFL
+Rachaad White,TB,Receiving Yards,3.5,2025-10-05T14:57:07.524219,NFL
+Chris Godwin,TB,Receiving Yards,9.5,2025-10-05T14:57:07.524225,NFL
+Emeka Egbuka,TB,Receiving Yards,12.5,2025-10-05T14:57:07.524248,NFL
+Sam Darnold,SEA,Pass Yards,65.5,2025-10-05T14:57:07.524254,NFL
+Cooper Kupp,SEA,Receiving Yards,9.5,2025-10-05T14:57:07.524259,NFL
+Rhamondre Stevenson + James Cook,NE/BUF,Rush+Rec TDs (Combo),1.5,2025-10-05T14:57:07.526811,NFL
+Drake Maye + Josh Allen,NE/BUF,Rush+Rec TDs (Combo),0.5,2025-10-05T14:57:07.526820,NFL
+Drake Maye + Josh Allen,NE/BUF,Rush+Rec TDs (Combo),1.5,2025-10-05T14:57:07.526828,NFL
+Josh Allen,BUF,Completions in First 10 Pass Attempts,6.5,2025-10-05T14:57:07.526844,NFL
+Josh Allen,BUF,Passing Yards in First 10 Attempts,69.5,2025-10-05T14:57:07.526857,NFL
+Josh Allen,BUF,Rush Yards in First 5 Attempts,24.5,2025-10-05T14:57:07.526886,NFL
+James Cook,BUF,Rush Yards in First 5 Attempts,21.5,2025-10-05T14:57:07.526905,NFL
+Hunter Henry,NE,Receiving Yards in First 2 Receptions,17.5,2025-10-05T14:57:07.526946,NFL
+Rhamondre Stevenson,NE,Rush Yards in First 5 Attempts,18.5,2025-10-05T14:57:07.526993,NFL
+Khalil Shakir,BUF,Receiving Yards in First 2 Receptions,18.5,2025-10-05T14:57:07.527026,NFL
+Dalton Kincaid,BUF,Receiving Yards in First 2 Receptions,16.5,2025-10-05T14:57:07.527068,NFL
+Drake Maye,NE,Completions in First 10 Pass Attempts,7.5,2025-10-05T14:57:07.527161,NFL
+Drake Maye,NE,Passing Yards in First 10 Attempts,66.5,2025-10-05T14:57:07.527173,NFL
+Kayshon Boutte,NE,Receiving Yards in First 2 Receptions,19.5,2025-10-05T14:57:07.527226,NFL
+Stefon Diggs,NE,Receiving Yards in First 2 Receptions,18.5,2025-10-05T14:57:07.527269,NFL
+TreVeyon Henderson,NE,Receiving Yards in First 2 Receptions,11.5,2025-10-05T14:57:07.527295,NFL
+Rhamondre Stevenson,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.527325,NFL
+Rhamondre Stevenson,NE,Rush Yards,24.5,2025-10-05T14:57:07.527331,NFL
+Rhamondre Stevenson,NE,Receiving Yards,4.5,2025-10-05T14:57:07.527336,NFL
+Rhamondre Stevenson,NE,Receiving Yards,9.5,2025-10-05T14:57:07.527341,NFL
+Rhamondre Stevenson,NE,Receiving Yards,14.5,2025-10-05T14:57:07.527347,NFL
+Rhamondre Stevenson,NE,Rush Yards,9.5,2025-10-05T14:57:07.527353,NFL
+Rhamondre Stevenson,NE,Rush Yards,14.5,2025-10-05T14:57:07.527358,NFL
+Rhamondre Stevenson,NE,Rush Yards,16.5,2025-10-05T14:57:07.527362,NFL
+Rhamondre Stevenson,NE,Rush Yards,29.5,2025-10-05T14:57:07.527367,NFL
+Gregory Rousseau,BUF,Sacks,0.5,2025-10-05T14:57:07.527372,NFL
+Gregory Rousseau,BUF,Sacks,1.5,2025-10-05T14:57:07.527379,NFL
+Dawson Knox,BUF,Receiving Yards,1.5,2025-10-05T14:57:07.527383,NFL
+Dawson Knox,BUF,Receiving Yards,9.5,2025-10-05T14:57:07.527389,NFL
+Dawson Knox,BUF,Receiving Yards,14.5,2025-10-05T14:57:07.527395,NFL
+Stefon Diggs + Dalton Kincaid,NE/BUF,Rush+Rec TDs (Combo),0.5,2025-10-05T14:57:07.527403,NFL
+Josh Allen,BUF,Pass TDs,2.5,2025-10-05T14:57:07.527411,NFL
+Josh Allen,BUF,Rush+Rec TDs,1.5,2025-10-05T14:57:07.527416,NFL
+Josh Allen,BUF,Pass TDs,1.5,2025-10-05T14:57:07.527421,NFL
+Josh Allen,BUF,Pass Yards,199.5,2025-10-05T14:57:07.527429,NFL
+Josh Allen,BUF,Pass Yards,274.5,2025-10-05T14:57:07.527434,NFL
+Josh Allen,BUF,Pass Yards,249.5,2025-10-05T14:57:07.527439,NFL
+Josh Allen,BUF,Pass Yards,299.5,2025-10-05T14:57:07.527443,NFL
+Josh Allen,BUF,Pass Attempts,29.0,2025-10-05T14:57:07.527449,NFL
+Josh Allen,BUF,Pass Completions,20.0,2025-10-05T14:57:07.527454,NFL
+Josh Allen,BUF,Pass Yards,229.5,2025-10-05T14:57:07.527473,NFL
+Josh Allen,BUF,Rush Yards,24.5,2025-10-05T14:57:07.527478,NFL
+Josh Allen,BUF,Rush Yards,49.5,2025-10-05T14:57:07.527483,NFL
+Josh Allen,BUF,Rush Yards,39.5,2025-10-05T14:57:07.527489,NFL
+Josh Allen,BUF,Rush Yards,64.5,2025-10-05T14:57:07.527493,NFL
+Josh Allen,BUF,Rush Yards,31.5,2025-10-05T14:57:07.527498,NFL
+Josh Allen,BUF,Pass Yards,189.5,2025-10-05T14:57:07.527503,NFL
+Josh Allen,BUF,Pass Yards,209.5,2025-10-05T14:57:07.527508,NFL
+Josh Allen,BUF,Pass Yards,259.5,2025-10-05T14:57:07.527513,NFL
+Josh Allen,BUF,Rush Yards,14.5,2025-10-05T14:57:07.527518,NFL
+Josh Allen,BUF,Rush Yards,59.5,2025-10-05T14:57:07.527523,NFL
+Josh Allen,BUF,Pass Attempts,33.5,2025-10-05T14:57:07.527528,NFL
+Josh Allen,BUF,Pass Attempts,27.5,2025-10-05T14:57:07.527534,NFL
+Josh Allen,BUF,Pass Attempts,25.5,2025-10-05T14:57:07.527539,NFL
+Josh Allen,BUF,Pass Completions,21.5,2025-10-05T14:57:07.527545,NFL
+Josh Allen,BUF,Pass Completions,17.5,2025-10-05T14:57:07.527552,NFL
+Josh Allen,BUF,Longest Rush,12.5,2025-10-05T14:57:07.527559,NFL
+Josh Allen,BUF,Rush Attempts,5.5,2025-10-05T14:57:07.527574,NFL
+Josh Allen,BUF,Rush Attempts,8.5,2025-10-05T14:57:07.527580,NFL
+Josh Allen,BUF,Rush Attempts,6.5,2025-10-05T14:57:07.527587,NFL
+Josh Allen,BUF,Rush Yards,19.5,2025-10-05T14:57:07.527592,NFL
+Josh Allen,BUF,Longest Rush,14.5,2025-10-05T14:57:07.527629,NFL
+Josh Allen,BUF,Longest Rush,19.5,2025-10-05T14:57:07.527635,NFL
+Josh Allen,BUF,Longest Rush,9.5,2025-10-05T14:57:07.527640,NFL
+Josh Allen,BUF,Rush Attempts,11.5,2025-10-05T14:57:07.527658,NFL
+Josh Allen,BUF,Rush Attempts,4.5,2025-10-05T14:57:07.527668,NFL
+Josh Allen,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.527725,NFL
+Josh Allen,BUF,Quarters with 5+ Rush Yards,3.5,2025-10-05T14:57:07.527731,NFL
+Josh Allen,BUF,Halves with 25+ Rush Yards,1.5,2025-10-05T14:57:07.527743,NFL
+Josh Allen,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.527754,NFL
+Josh Allen,BUF,Sacks Taken,1.5,2025-10-05T14:57:07.527774,NFL
+Ray Davis,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.527780,NFL
+Ray Davis,BUF,Rush Yards,24.5,2025-10-05T14:57:07.527786,NFL
+James Cook,BUF,Rush+Rec TDs,1.5,2025-10-05T14:57:07.527791,NFL
+James Cook,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.527796,NFL
+James Cook,BUF,Receiving Yards,15.5,2025-10-05T14:57:07.527801,NFL
+James Cook,BUF,Rush Yards,64.5,2025-10-05T14:57:07.527822,NFL
+James Cook,BUF,Rush Yards,72.5,2025-10-05T14:57:07.527828,NFL
+James Cook,BUF,Rush Yards,99.5,2025-10-05T14:57:07.527833,NFL
+James Cook,BUF,Rush Yards,59.5,2025-10-05T14:57:07.527838,NFL
+James Cook,BUF,Rush Yards,109.5,2025-10-05T14:57:07.527842,NFL
+James Cook,BUF,Rush Yards,89.5,2025-10-05T14:57:07.527847,NFL
+James Cook,BUF,Rush Yards,119.5,2025-10-05T14:57:07.527851,NFL
+James Cook,BUF,Longest Reception,9.5,2025-10-05T14:57:07.527856,NFL
+James Cook,BUF,Longest Rush,14.5,2025-10-05T14:57:07.527863,NFL
+James Cook,BUF,Receiving Yards,24.5,2025-10-05T14:57:07.527868,NFL
+James Cook,BUF,Receiving Yards,39.5,2025-10-05T14:57:07.527874,NFL
+James Cook,BUF,Receiving Yards,49.5,2025-10-05T14:57:07.527880,NFL
+James Cook,BUF,Receptions,1.5,2025-10-05T14:57:07.527887,NFL
+James Cook,BUF,Receptions,3.5,2025-10-05T14:57:07.527892,NFL
+James Cook,BUF,Receptions,2.5,2025-10-05T14:57:07.527896,NFL
+James Cook,BUF,Rush Attempts,14.5,2025-10-05T14:57:07.527901,NFL
+James Cook,BUF,Rush Attempts,20.5,2025-10-05T14:57:07.527906,NFL
+James Cook,BUF,Longest Reception,14.5,2025-10-05T14:57:07.527928,NFL
+James Cook,BUF,Longest Reception,19.5,2025-10-05T14:57:07.527935,NFL
+James Cook,BUF,Longest Rush,19.5,2025-10-05T14:57:07.527943,NFL
+James Cook,BUF,Longest Rush,24.5,2025-10-05T14:57:07.527948,NFL
+James Cook,BUF,Rush Attempts,19.5,2025-10-05T14:57:07.527953,NFL
+James Cook,BUF,Receiving Yards,9.5,2025-10-05T14:57:07.527959,NFL
+James Cook,BUF,Quarters with 5+ Rush Yards,3.5,2025-10-05T14:57:07.527995,NFL
+James Cook,BUF,Halves with 25+ Rush Yards,1.5,2025-10-05T14:57:07.528007,NFL
+James Cook,BUF,Receptions,4.5,2025-10-05T14:57:07.528026,NFL
+James Cook,BUF,Receiving Yards,4.5,2025-10-05T14:57:07.528031,NFL
+Hunter Henry,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.528037,NFL
+Hunter Henry,NE,Longest Reception,17.5,2025-10-05T14:57:07.528042,NFL
+Hunter Henry,NE,Receiving Yards,41.5,2025-10-05T14:57:07.528050,NFL
+Hunter Henry,NE,Receiving Yards,24.5,2025-10-05T14:57:07.528056,NFL
+Hunter Henry,NE,Receiving Yards,64.5,2025-10-05T14:57:07.528062,NFL
+Hunter Henry,NE,Receiving Yards,49.5,2025-10-05T14:57:07.528068,NFL
+Hunter Henry,NE,Receiving Yards,79.5,2025-10-05T14:57:07.528074,NFL
+Hunter Henry,NE,Receiving Yards,59.5,2025-10-05T14:57:07.528081,NFL
+Hunter Henry,NE,Receptions,5.5,2025-10-05T14:57:07.528087,NFL
+Hunter Henry,NE,Receiving Yards,29.5,2025-10-05T14:57:07.528092,NFL
+Hunter Henry,NE,Receptions,4.5,2025-10-05T14:57:07.528098,NFL
+Hunter Henry,NE,Receptions,2.5,2025-10-05T14:57:07.528103,NFL
+Hunter Henry,NE,Longest Reception,24.5,2025-10-05T14:57:07.528107,NFL
+Hunter Henry,NE,Longest Reception,19.5,2025-10-05T14:57:07.528114,NFL
+Hunter Henry,NE,Longest Reception,14.5,2025-10-05T14:57:07.528121,NFL
+Hunter Henry,NE,Receptions,3.5,2025-10-05T14:57:07.528128,NFL
+Hunter Henry,NE,Receptions,6.5,2025-10-05T14:57:07.528133,NFL
+Hunter Henry,NE,Receptions,4.0,2025-10-05T14:57:07.528137,NFL
+Hunter Henry,NE,Halves with 25+ Receiving Yards,1.5,2025-10-05T14:57:07.528149,NFL
+Rhamondre Stevenson,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.528177,NFL
+Rhamondre Stevenson,NE,Rush+Rec TDs,1.5,2025-10-05T14:57:07.528183,NFL
+Rhamondre Stevenson,NE,Rush Yards,24.5,2025-10-05T14:57:07.528188,NFL
+Rhamondre Stevenson,NE,Rush Yards,39.5,2025-10-05T14:57:07.528193,NFL
+Rhamondre Stevenson,NE,Rush Yards,49.5,2025-10-05T14:57:07.528198,NFL
+Rhamondre Stevenson,NE,Rush Yards,64.5,2025-10-05T14:57:07.528202,NFL
+Rhamondre Stevenson,NE,Rush Yards,32.5,2025-10-05T14:57:07.528207,NFL
+Rhamondre Stevenson,NE,Rush Yards,59.5,2025-10-05T14:57:07.528212,NFL
+Rhamondre Stevenson,NE,Longest Reception,9.5,2025-10-05T14:57:07.528217,NFL
+Rhamondre Stevenson,NE,Longest Rush,10.5,2025-10-05T14:57:07.528224,NFL
+Rhamondre Stevenson,NE,Receiving Yards,24.5,2025-10-05T14:57:07.528229,NFL
+Rhamondre Stevenson,NE,Receiving Yards,39.5,2025-10-05T14:57:07.528235,NFL
+Rhamondre Stevenson,NE,Receiving Yards,49.5,2025-10-05T14:57:07.528241,NFL
+Rhamondre Stevenson,NE,Receiving Yards,12.5,2025-10-05T14:57:07.528247,NFL
+Rhamondre Stevenson,NE,Receptions,1.5,2025-10-05T14:57:07.528252,NFL
+Rhamondre Stevenson,NE,Receptions,2.5,2025-10-05T14:57:07.528257,NFL
+Rhamondre Stevenson,NE,Receptions,3.5,2025-10-05T14:57:07.528263,NFL
+Rhamondre Stevenson,NE,Rush Attempts,11.5,2025-10-05T14:57:07.528268,NFL
+Rhamondre Stevenson,NE,Rush Attempts,14.5,2025-10-05T14:57:07.528274,NFL
+Rhamondre Stevenson,NE,Rush Yards,19.5,2025-10-05T14:57:07.528289,NFL
+Rhamondre Stevenson,NE,Receiving Yards,19.5,2025-10-05T14:57:07.528294,NFL
+Rhamondre Stevenson,NE,Longest Reception,14.5,2025-10-05T14:57:07.528300,NFL
+Rhamondre Stevenson,NE,Longest Reception,19.5,2025-10-05T14:57:07.528307,NFL
+Rhamondre Stevenson,NE,Longest Rush,14.5,2025-10-05T14:57:07.528313,NFL
+Rhamondre Stevenson,NE,Longest Rush,19.5,2025-10-05T14:57:07.528319,NFL
+Rhamondre Stevenson,NE,Longest Rush,9.5,2025-10-05T14:57:07.528324,NFL
+Rhamondre Stevenson,NE,Receiving Yards,9.5,2025-10-05T14:57:07.528330,NFL
+Rhamondre Stevenson,NE,Receiving Yards,4.5,2025-10-05T14:57:07.528381,NFL
+Rhamondre Stevenson,NE,Receptions,4.5,2025-10-05T14:57:07.528387,NFL
+Rhamondre Stevenson,NE,Rush Attempts,8.5,2025-10-05T14:57:07.528392,NFL
+Rhamondre Stevenson,NE,Rush Attempts,6.5,2025-10-05T14:57:07.528399,NFL
+Rhamondre Stevenson,NE,Rush Attempts,7.5,2025-10-05T14:57:07.528405,NFL
+Rhamondre Stevenson,NE,Halves with 25+ Rush Yards,1.5,2025-10-05T14:57:07.528411,NFL
+Curtis Samuel,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.528423,NFL
+Curtis Samuel,BUF,Longest Reception,8.5,2025-10-05T14:57:07.528428,NFL
+Curtis Samuel,BUF,Receiving Yards,9.5,2025-10-05T14:57:07.528435,NFL
+Curtis Samuel,BUF,Receptions,1.5,2025-10-05T14:57:07.528441,NFL
+Curtis Samuel,BUF,Receiving Yards,24.5,2025-10-05T14:57:07.528446,NFL
+Curtis Samuel,BUF,Receiving Yards,39.5,2025-10-05T14:57:07.528452,NFL
+Curtis Samuel,BUF,Receiving Yards,49.5,2025-10-05T14:57:07.528458,NFL
+Curtis Samuel,BUF,Longest Reception,14.5,2025-10-05T14:57:07.528466,NFL
+Curtis Samuel,BUF,Receiving Yards,64.5,2025-10-05T14:57:07.528473,NFL
+Khalil Shakir,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.528479,NFL
+Khalil Shakir,BUF,Longest Reception,19.5,2025-10-05T14:57:07.528484,NFL
+Khalil Shakir,BUF,Receiving Yards,42.5,2025-10-05T14:57:07.528491,NFL
+Khalil Shakir,BUF,Receiving Yards,64.5,2025-10-05T14:57:07.528497,NFL
+Khalil Shakir,BUF,Receiving Yards,79.5,2025-10-05T14:57:07.528503,NFL
+Khalil Shakir,BUF,Receiving Yards,49.5,2025-10-05T14:57:07.528509,NFL
+Khalil Shakir,BUF,Receiving Yards,24.5,2025-10-05T14:57:07.528515,NFL
+Khalil Shakir,BUF,Receiving Yards,59.5,2025-10-05T14:57:07.528522,NFL
+Khalil Shakir,BUF,Receptions,5.5,2025-10-05T14:57:07.528528,NFL
+Khalil Shakir,BUF,Receptions,4.5,2025-10-05T14:57:07.528532,NFL
+Khalil Shakir,BUF,Receiving Yards,29.5,2025-10-05T14:57:07.528537,NFL
+Khalil Shakir,BUF,Longest Reception,24.5,2025-10-05T14:57:07.528543,NFL
+Khalil Shakir,BUF,Longest Reception,29.5,2025-10-05T14:57:07.528550,NFL
+Khalil Shakir,BUF,Longest Reception,14.5,2025-10-05T14:57:07.528556,NFL
+Khalil Shakir,BUF,Receptions,2.5,2025-10-05T14:57:07.528563,NFL
+Khalil Shakir,BUF,Receptions,6.5,2025-10-05T14:57:07.528568,NFL
+Khalil Shakir,BUF,Quarters with 5+ Receiving Yards,3.5,2025-10-05T14:57:07.528596,NFL
+Khalil Shakir,BUF,Halves with 25+ Receiving Yards,1.5,2025-10-05T14:57:07.528608,NFL
+Khalil Shakir,BUF,Receptions,4.0,2025-10-05T14:57:07.528621,NFL
+Khalil Shakir,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.528626,NFL
+Khalil Shakir,BUF,Receiving Yards,24.5,2025-10-05T14:57:07.528631,NFL
+Khalil Shakir,BUF,Receiving Yards,34.5,2025-10-05T14:57:07.528637,NFL
+Khalil Shakir,BUF,Receiving Yards,9.5,2025-10-05T14:57:07.528643,NFL
+Khalil Shakir,BUF,Receiving Yards,14.5,2025-10-05T14:57:07.528649,NFL
+Khalil Shakir,BUF,Receiving Yards,21.5,2025-10-05T14:57:07.528655,NFL
+Dalton Kincaid,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.528661,NFL
+Dalton Kincaid,BUF,Longest Reception,16.5,2025-10-05T14:57:07.528667,NFL
+Dalton Kincaid,BUF,Receiving Yards,24.5,2025-10-05T14:57:07.528674,NFL
+Dalton Kincaid,BUF,Receiving Yards,49.5,2025-10-05T14:57:07.528680,NFL
+Dalton Kincaid,BUF,Receiving Yards,64.5,2025-10-05T14:57:07.528686,NFL
+Dalton Kincaid,BUF,Receiving Yards,39.5,2025-10-05T14:57:07.528692,NFL
+Dalton Kincaid,BUF,Receiving Yards,79.5,2025-10-05T14:57:07.528699,NFL
+Dalton Kincaid,BUF,Receiving Yards,32.5,2025-10-05T14:57:07.528705,NFL
+Dalton Kincaid,BUF,Receiving Yards,14.5,2025-10-05T14:57:07.528711,NFL
+Dalton Kincaid,BUF,Receptions,3.5,2025-10-05T14:57:07.528717,NFL
+Dalton Kincaid,BUF,Receptions,5.5,2025-10-05T14:57:07.528722,NFL
+Dalton Kincaid,BUF,Receiving Yards,19.5,2025-10-05T14:57:07.528727,NFL
+Dalton Kincaid,BUF,Receptions,4.5,2025-10-05T14:57:07.528733,NFL
+Dalton Kincaid,BUF,Receptions,2.5,2025-10-05T14:57:07.528738,NFL
+Dalton Kincaid,BUF,Longest Reception,24.5,2025-10-05T14:57:07.528743,NFL
+Dalton Kincaid,BUF,Longest Reception,29.5,2025-10-05T14:57:07.528750,NFL
+Dalton Kincaid,BUF,Longest Reception,14.5,2025-10-05T14:57:07.528757,NFL
+Dalton Kincaid,BUF,Longest Reception,9.5,2025-10-05T14:57:07.528764,NFL
+Josh Allen,BUF,Pass Yards,149.5,2025-10-05T14:57:07.528778,NFL
+Josh Allen,BUF,Pass Yards,99.5,2025-10-05T14:57:07.528784,NFL
+Josh Allen,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.528789,NFL
+Josh Allen,BUF,Pass Yards,174.5,2025-10-05T14:57:07.528795,NFL
+Josh Allen,BUF,Rush Yards,24.5,2025-10-05T14:57:07.528800,NFL
+Josh Allen,BUF,Rush Yards,19.5,2025-10-05T14:57:07.528804,NFL
+Josh Allen,BUF,Rush Yards,15.5,2025-10-05T14:57:07.528809,NFL
+Josh Allen,BUF,Rush Yards,9.5,2025-10-05T14:57:07.528814,NFL
+Josh Allen,BUF,Rush Yards,4.5,2025-10-05T14:57:07.528819,NFL
+Josh Allen,BUF,Pass Yards,120.5,2025-10-05T14:57:07.528824,NFL
+Josh Allen,BUF,Pass Yards,94.5,2025-10-05T14:57:07.528829,NFL
+James Cook,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.528834,NFL
+James Cook,BUF,Rush Yards,54.5,2025-10-05T14:57:07.528840,NFL
+James Cook,BUF,Rush Yards,49.5,2025-10-05T14:57:07.528845,NFL
+James Cook,BUF,Rush Yards,36.5,2025-10-05T14:57:07.528849,NFL
+James Cook,BUF,Rush Yards,29.5,2025-10-05T14:57:07.528854,NFL
+James Cook,BUF,Rush Yards,24.5,2025-10-05T14:57:07.528860,NFL
+James Cook,BUF,Receiving Yards,5.5,2025-10-05T14:57:07.528864,NFL
+James Cook,BUF,Receiving Yards,14.5,2025-10-05T14:57:07.528870,NFL
+James Cook,BUF,Receiving Yards,9.5,2025-10-05T14:57:07.528876,NFL
+James Cook,BUF,Receiving Yards,5.5,2025-10-05T14:57:07.528882,NFL
+Dalton Kincaid,BUF,Receiving Yards,24.5,2025-10-05T14:57:07.528888,NFL
+Dalton Kincaid,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.528895,NFL
+Dalton Kincaid,BUF,Receiving Yards,29.5,2025-10-05T14:57:07.528900,NFL
+Dalton Kincaid,BUF,Receiving Yards,4.5,2025-10-05T14:57:07.528907,NFL
+Dalton Kincaid,BUF,Receiving Yards,9.5,2025-10-05T14:57:07.528914,NFL
+Dalton Kincaid,BUF,Receiving Yards,14.5,2025-10-05T14:57:07.528920,NFL
+Rhamondre Stevenson,NE,Rush Yards,4.5,2025-10-05T14:57:07.528926,NFL
+Rhamondre Stevenson,NE,Rush Yards,9.5,2025-10-05T14:57:07.528930,NFL
+Rhamondre Stevenson,NE,Rush Yards,14.5,2025-10-05T14:57:07.528935,NFL
+Rhamondre Stevenson,NE,Rush Yards,19.5,2025-10-05T14:57:07.528940,NFL
+Rhamondre Stevenson,NE,Rush Yards,24.5,2025-10-05T14:57:07.528944,NFL
+Rhamondre Stevenson,NE,Receiving Yards,4.5,2025-10-05T14:57:07.528949,NFL
+Rhamondre Stevenson,NE,Receiving Yards,9.5,2025-10-05T14:57:07.528955,NFL
+Rhamondre Stevenson,NE,Receiving Yards,0.5,2025-10-05T14:57:07.528961,NFL
+Rhamondre Stevenson,NE,Rush Yards,7.5,2025-10-05T14:57:07.528967,NFL
+Demario Douglas,NE,Receiving Yards,4.5,2025-10-05T14:57:07.528989,NFL
+Demario Douglas,NE,Receiving Yards,9.5,2025-10-05T14:57:07.528995,NFL
+Josh Allen,BUF,Pass Yards,39.5,2025-10-05T14:57:07.529001,NFL
+Josh Allen,BUF,Pass Yards,29.5,2025-10-05T14:57:07.529006,NFL
+Josh Allen,BUF,Pass Yards,69.5,2025-10-05T14:57:07.529011,NFL
+Josh Allen,BUF,Pass Yards,79.5,2025-10-05T14:57:07.529016,NFL
+Josh Allen,BUF,Pass Yards,59.5,2025-10-05T14:57:07.529021,NFL
+Josh Allen,BUF,Pass Yards,89.5,2025-10-05T14:57:07.529026,NFL
+Josh Allen,BUF,Rush Yards,9.5,2025-10-05T14:57:07.529030,NFL
+Josh Allen,BUF,Rush Yards,14.5,2025-10-05T14:57:07.529036,NFL
+Josh Allen,BUF,Rush Yards,19.5,2025-10-05T14:57:07.529040,NFL
+Josh Allen,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.529045,NFL
+Josh Allen,BUF,Pass Yards,49.5,2025-10-05T14:57:07.529049,NFL
+Josh Allen,BUF,Rush Yards,5.5,2025-10-05T14:57:07.529054,NFL
+Dalton Kincaid,BUF,Receiving Yards,14.5,2025-10-05T14:57:07.529059,NFL
+Dalton Kincaid,BUF,Receiving Yards,9.5,2025-10-05T14:57:07.529065,NFL
+Dalton Kincaid,BUF,Receiving Yards,19.5,2025-10-05T14:57:07.529071,NFL
+Dalton Kincaid,BUF,Receiving Yards,24.5,2025-10-05T14:57:07.529077,NFL
+Dalton Kincaid,BUF,Receiving Yards,0.5,2025-10-05T14:57:07.529084,NFL
+James Cook,BUF,Rush Yards,9.5,2025-10-05T14:57:07.529090,NFL
+James Cook,BUF,Rush Yards,14.5,2025-10-05T14:57:07.529096,NFL
+James Cook,BUF,Rush Yards,24.5,2025-10-05T14:57:07.529100,NFL
+James Cook,BUF,Rush Yards,29.5,2025-10-05T14:57:07.529105,NFL
+James Cook,BUF,Rush Yards,39.5,2025-10-05T14:57:07.529110,NFL
+James Cook,BUF,Receiving Yards,4.5,2025-10-05T14:57:07.529115,NFL
+James Cook,BUF,Receiving Yards,14.5,2025-10-05T14:57:07.529121,NFL
+James Cook,BUF,Receiving Yards,9.5,2025-10-05T14:57:07.529128,NFL
+James Cook,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.529134,NFL
+James Cook,BUF,Rush Yards,16.5,2025-10-05T14:57:07.529140,NFL
+James Cook,BUF,Receiving Yards,0.5,2025-10-05T14:57:07.529152,NFL
+Dawson Knox,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.529166,NFL
+Dawson Knox,BUF,Longest Reception,8.5,2025-10-05T14:57:07.529171,NFL
+Dawson Knox,BUF,Receptions,1.5,2025-10-05T14:57:07.529178,NFL
+Dawson Knox,BUF,Receiving Yards,10.5,2025-10-05T14:57:07.529183,NFL
+Dawson Knox,BUF,Receiving Yards,24.5,2025-10-05T14:57:07.529189,NFL
+Dawson Knox,BUF,Receiving Yards,39.5,2025-10-05T14:57:07.529195,NFL
+Dawson Knox,BUF,Receiving Yards,49.5,2025-10-05T14:57:07.529201,NFL
+Dawson Knox,BUF,Receiving Yards,19.5,2025-10-05T14:57:07.529208,NFL
+Dawson Knox,BUF,Receptions,2.5,2025-10-05T14:57:07.529214,NFL
+Dawson Knox,BUF,Longest Reception,14.5,2025-10-05T14:57:07.529219,NFL
+Dawson Knox,BUF,Receiving Yards,4.5,2025-10-05T14:57:07.529226,NFL
+Dawson Knox,BUF,Receptions,0.5,2025-10-05T14:57:07.529232,NFL
+Antonio Gibson,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.529238,NFL
+Antonio Gibson,NE,Rush Yards,14.5,2025-10-05T14:57:07.529243,NFL
+Antonio Gibson,NE,Rush Yards,24.5,2025-10-05T14:57:07.529248,NFL
+Antonio Gibson,NE,Rush Yards,39.5,2025-10-05T14:57:07.529253,NFL
+Antonio Gibson,NE,Rush Yards,9.5,2025-10-05T14:57:07.529259,NFL
+Antonio Gibson,NE,Rush Yards,29.5,2025-10-05T14:57:07.529264,NFL
+Antonio Gibson,NE,Rush Yards,19.5,2025-10-05T14:57:07.529270,NFL
+Keon Coleman,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.529275,NFL
+Keon Coleman,BUF,Longest Reception,19.5,2025-10-05T14:57:07.529281,NFL
+Keon Coleman,BUF,Receiving Yards,24.5,2025-10-05T14:57:07.529288,NFL
+Keon Coleman,BUF,Receiving Yards,49.5,2025-10-05T14:57:07.529294,NFL
+Keon Coleman,BUF,Receiving Yards,64.5,2025-10-05T14:57:07.529300,NFL
+Keon Coleman,BUF,Receiving Yards,79.5,2025-10-05T14:57:07.529306,NFL
+Keon Coleman,BUF,Receiving Yards,41.5,2025-10-05T14:57:07.529313,NFL
+Keon Coleman,BUF,Receiving Yards,59.5,2025-10-05T14:57:07.529320,NFL
+Keon Coleman,BUF,Receiving Yards,14.5,2025-10-05T14:57:07.529326,NFL
+Keon Coleman,BUF,Receptions,3.5,2025-10-05T14:57:07.529333,NFL
+Keon Coleman,BUF,Receptions,5.5,2025-10-05T14:57:07.529338,NFL
+Keon Coleman,BUF,Receiving Yards,19.5,2025-10-05T14:57:07.529342,NFL
+Keon Coleman,BUF,Receptions,4.5,2025-10-05T14:57:07.529349,NFL
+Keon Coleman,BUF,Receptions,2.5,2025-10-05T14:57:07.529353,NFL
+Keon Coleman,BUF,Longest Reception,24.5,2025-10-05T14:57:07.529358,NFL
+Keon Coleman,BUF,Longest Reception,29.5,2025-10-05T14:57:07.529365,NFL
+Keon Coleman,BUF,Longest Reception,14.5,2025-10-05T14:57:07.529372,NFL
+Keon Coleman,BUF,Halves with 25+ Receiving Yards,1.5,2025-10-05T14:57:07.529395,NFL
+Austin Hooper,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.529408,NFL
+Austin Hooper,NE,Longest Reception,10.5,2025-10-05T14:57:07.529413,NFL
+Austin Hooper,NE,Receiving Yards,24.5,2025-10-05T14:57:07.529420,NFL
+Austin Hooper,NE,Receiving Yards,39.5,2025-10-05T14:57:07.529426,NFL
+Austin Hooper,NE,Receiving Yards,49.5,2025-10-05T14:57:07.529432,NFL
+Austin Hooper,NE,Receiving Yards,64.5,2025-10-05T14:57:07.529438,NFL
+Austin Hooper,NE,Receiving Yards,14.5,2025-10-05T14:57:07.529444,NFL
+Austin Hooper,NE,Receptions,3.5,2025-10-05T14:57:07.529450,NFL
+Austin Hooper,NE,Receptions,2.5,2025-10-05T14:57:07.529455,NFL
+Austin Hooper,NE,Longest Reception,14.5,2025-10-05T14:57:07.529460,NFL
+Austin Hooper,NE,Longest Reception,19.5,2025-10-05T14:57:07.529467,NFL
+Austin Hooper,NE,Longest Reception,9.5,2025-10-05T14:57:07.529474,NFL
+Austin Hooper,NE,Receptions,1.5,2025-10-05T14:57:07.529481,NFL
+Austin Hooper,NE,Receiving Yards,9.5,2025-10-05T14:57:07.529485,NFL
+Hunter Henry,NE,Receiving Yards,24.5,2025-10-05T14:57:07.529492,NFL
+Hunter Henry,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.529498,NFL
+Hunter Henry,NE,Receiving Yards,17.5,2025-10-05T14:57:07.529504,NFL
+Hunter Henry,NE,Receiving Yards,9.5,2025-10-05T14:57:07.529510,NFL
+Hunter Henry,NE,Receiving Yards,4.5,2025-10-05T14:57:07.529517,NFL
+Hunter Henry,NE,Receiving Yards,29.5,2025-10-05T14:57:07.529523,NFL
+Keon Coleman,BUF,Receiving Yards,24.5,2025-10-05T14:57:07.529529,NFL
+Keon Coleman,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.529535,NFL
+Keon Coleman,BUF,Receiving Yards,34.5,2025-10-05T14:57:07.529541,NFL
+Keon Coleman,BUF,Receiving Yards,9.5,2025-10-05T14:57:07.529548,NFL
+Keon Coleman,BUF,Receiving Yards,4.5,2025-10-05T14:57:07.529553,NFL
+Keon Coleman,BUF,Receiving Yards,18.5,2025-10-05T14:57:07.529560,NFL
+Keon Coleman,BUF,Receiving Yards,9.5,2025-10-05T14:57:07.529575,NFL
+Keon Coleman,BUF,Receiving Yards,14.5,2025-10-05T14:57:07.529581,NFL
+Keon Coleman,BUF,Receiving Yards,19.5,2025-10-05T14:57:07.529587,NFL
+Keon Coleman,BUF,Receiving Yards,24.5,2025-10-05T14:57:07.529593,NFL
+Keon Coleman,BUF,Receiving Yards,1.5,2025-10-05T14:57:07.529598,NFL
+Ty Johnson,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.529605,NFL
+Ty Johnson,BUF,Rush Yards,10.5,2025-10-05T14:57:07.529611,NFL
+Ty Johnson,BUF,Rush Yards,24.5,2025-10-05T14:57:07.529616,NFL
+DeMario Douglas,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.529621,NFL
+DeMario Douglas,NE,Longest Reception,7.5,2025-10-05T14:57:07.529626,NFL
+DeMario Douglas,NE,Receiving Yards,8.5,2025-10-05T14:57:07.529633,NFL
+DeMario Douglas,NE,Receiving Yards,24.5,2025-10-05T14:57:07.529638,NFL
+DeMario Douglas,NE,Receiving Yards,39.5,2025-10-05T14:57:07.529644,NFL
+DeMario Douglas,NE,Receiving Yards,49.5,2025-10-05T14:57:07.529651,NFL
+DeMario Douglas,NE,Receptions,1.5,2025-10-05T14:57:07.529656,NFL
+DeMario Douglas,NE,Receiving Yards,14.5,2025-10-05T14:57:07.529662,NFL
+DeMario Douglas,NE,Receiving Yards,4.5,2025-10-05T14:57:07.529667,NFL
+DeMario Douglas,NE,Longest Reception,14.5,2025-10-05T14:57:07.529673,NFL
+DeMario Douglas,NE,Longest Reception,9.5,2025-10-05T14:57:07.529680,NFL
+DeMario Douglas,NE,Receptions,2.5,2025-10-05T14:57:07.529686,NFL
+Hunter Henry,NE,Receiving Yards,14.5,2025-10-05T14:57:07.529697,NFL
+Hunter Henry,NE,Receiving Yards,9.5,2025-10-05T14:57:07.529702,NFL
+Hunter Henry,NE,Receiving Yards,19.5,2025-10-05T14:57:07.529709,NFL
+Hunter Henry,NE,Receiving Yards,24.5,2025-10-05T14:57:07.529715,NFL
+Hunter Henry,NE,Receiving Yards,4.5,2025-10-05T14:57:07.529721,NFL
+Keion White,NE,Sacks,0.25,2025-10-05T14:57:07.529728,NFL
+Drake Maye,NE,Pass TDs,1.5,2025-10-05T14:57:07.529731,NFL
+Drake Maye,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.529736,NFL
+Drake Maye,NE,Pass TDs,2.5,2025-10-05T14:57:07.529741,NFL
+Drake Maye,NE,Pass Yards,199.5,2025-10-05T14:57:07.529756,NFL
+Drake Maye,NE,Pass Yards,249.5,2025-10-05T14:57:07.529760,NFL
+Drake Maye,NE,Pass Yards,274.5,2025-10-05T14:57:07.529765,NFL
+Drake Maye,NE,Pass Yards,299.5,2025-10-05T14:57:07.529770,NFL
+Drake Maye,NE,Rush Yards,39.5,2025-10-05T14:57:07.529775,NFL
+Drake Maye,NE,Rush Yards,49.5,2025-10-05T14:57:07.529780,NFL
+Drake Maye,NE,Rush Yards,64.5,2025-10-05T14:57:07.529784,NFL
+Drake Maye,NE,Pass Yards,225.5,2025-10-05T14:57:07.529789,NFL
+Drake Maye,NE,Pass Yards,189.5,2025-10-05T14:57:07.529794,NFL
+Drake Maye,NE,Pass Yards,209.5,2025-10-05T14:57:07.529798,NFL
+Drake Maye,NE,Pass Yards,179.5,2025-10-05T14:57:07.529804,NFL
+Drake Maye,NE,Pass Yards,259.5,2025-10-05T14:57:07.529808,NFL
+Drake Maye,NE,Rush Yards,14.5,2025-10-05T14:57:07.529814,NFL
+Drake Maye,NE,Rush Yards,59.5,2025-10-05T14:57:07.529819,NFL
+Drake Maye,NE,Pass TDs,0.5,2025-10-05T14:57:07.529823,NFL
+Drake Maye,NE,Rush Yards,30.5,2025-10-05T14:57:07.529828,NFL
+Drake Maye,NE,Pass Attempts,32.0,2025-10-05T14:57:07.529835,NFL
+Drake Maye,NE,Rush Attempts,8.5,2025-10-05T14:57:07.529840,NFL
+Drake Maye,NE,Pass Attempts,35.5,2025-10-05T14:57:07.529853,NFL
+Drake Maye,NE,Pass Attempts,29.5,2025-10-05T14:57:07.529859,NFL
+Drake Maye,NE,Pass Attempts,27.5,2025-10-05T14:57:07.529865,NFL
+Drake Maye,NE,Pass Completions,21.5,2025-10-05T14:57:07.529870,NFL
+Drake Maye,NE,Pass Completions,23.5,2025-10-05T14:57:07.529877,NFL
+Drake Maye,NE,Pass Completions,19.5,2025-10-05T14:57:07.529884,NFL
+Drake Maye,NE,Pass Completions,17.5,2025-10-05T14:57:07.529891,NFL
+Drake Maye,NE,Longest Rush,12.0,2025-10-05T14:57:07.529898,NFL
+Drake Maye,NE,Rush Yards,19.5,2025-10-05T14:57:07.529904,NFL
+Drake Maye,NE,Longest Rush,12.5,2025-10-05T14:57:07.529912,NFL
+Drake Maye,NE,Longest Rush,14.5,2025-10-05T14:57:07.529949,NFL
+Drake Maye,NE,Longest Rush,19.5,2025-10-05T14:57:07.529955,NFL
+Drake Maye,NE,Longest Rush,9.5,2025-10-05T14:57:07.529960,NFL
+Drake Maye,NE,Rush Attempts,3.5,2025-10-05T14:57:07.529976,NFL
+Drake Maye,NE,Rush Attempts,4.5,2025-10-05T14:57:07.530015,NFL
+Drake Maye,NE,Rush Attempts,5.5,2025-10-05T14:57:07.530036,NFL
+Drake Maye,NE,Rush Attempts,6.5,2025-10-05T14:57:07.530042,NFL
+Drake Maye,NE,Sacks Taken,2.5,2025-10-05T14:57:07.530047,NFL
+Drake Maye,NE,Pass Yards,124.5,2025-10-05T14:57:07.530052,NFL
+Drake Maye,NE,Pass Yards,149.5,2025-10-05T14:57:07.530056,NFL
+Drake Maye,NE,Pass Yards,74.5,2025-10-05T14:57:07.530061,NFL
+Drake Maye,NE,Pass Yards,99.5,2025-10-05T14:57:07.530066,NFL
+Drake Maye,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.530071,NFL
+Drake Maye,NE,Rush Yards,14.5,2025-10-05T14:57:07.530076,NFL
+Drake Maye,NE,Rush Yards,9.5,2025-10-05T14:57:07.530080,NFL
+Drake Maye,NE,Rush Yards,24.5,2025-10-05T14:57:07.530085,NFL
+Drake Maye,NE,Rush Yards,19.5,2025-10-05T14:57:07.530090,NFL
+Drake Maye,NE,Rush Yards,4.5,2025-10-05T14:57:07.530094,NFL
+Drake Maye,NE,Pass Yards,105.5,2025-10-05T14:57:07.530099,NFL
+Antonio Gibson,NE,Rush Yards,4.5,2025-10-05T14:57:07.530104,NFL
+Antonio Gibson,NE,Rush Yards,9.5,2025-10-05T14:57:07.530109,NFL
+Antonio Gibson,NE,Rush Yards,14.5,2025-10-05T14:57:07.530113,NFL
+Drake Maye,NE,Pass Yards,29.5,2025-10-05T14:57:07.530118,NFL
+Drake Maye,NE,Pass Yards,39.5,2025-10-05T14:57:07.530123,NFL
+Drake Maye,NE,Pass Yards,59.5,2025-10-05T14:57:07.530128,NFL
+Drake Maye,NE,Pass Yards,69.5,2025-10-05T14:57:07.530133,NFL
+Drake Maye,NE,Pass Yards,49.5,2025-10-05T14:57:07.530137,NFL
+Drake Maye,NE,Pass Yards,79.5,2025-10-05T14:57:07.530142,NFL
+Drake Maye,NE,Rush Yards,9.5,2025-10-05T14:57:07.530146,NFL
+Drake Maye,NE,Rush Yards,14.5,2025-10-05T14:57:07.530151,NFL
+Drake Maye,NE,Rush Yards,19.5,2025-10-05T14:57:07.530156,NFL
+Drake Maye,NE,Pass Yards,43.5,2025-10-05T14:57:07.530160,NFL
+Drake Maye,NE,Rush Yards,5.5,2025-10-05T14:57:07.530165,NFL
+Kayshon Boutte,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.530170,NFL
+Kayshon Boutte,NE,Longest Reception,15.5,2025-10-05T14:57:07.530175,NFL
+Kayshon Boutte,NE,Receiving Yards,39.5,2025-10-05T14:57:07.530182,NFL
+Kayshon Boutte,NE,Receiving Yards,49.5,2025-10-05T14:57:07.530188,NFL
+Kayshon Boutte,NE,Receiving Yards,64.5,2025-10-05T14:57:07.530194,NFL
+Kayshon Boutte,NE,Receiving Yards,26.5,2025-10-05T14:57:07.530200,NFL
+Kayshon Boutte,NE,Receptions,1.5,2025-10-05T14:57:07.530205,NFL
+Kayshon Boutte,NE,Receptions,3.5,2025-10-05T14:57:07.530210,NFL
+Kayshon Boutte,NE,Receptions,2.5,2025-10-05T14:57:07.530215,NFL
+Kayshon Boutte,NE,Receiving Yards,19.5,2025-10-05T14:57:07.530219,NFL
+Kayshon Boutte,NE,Longest Reception,24.5,2025-10-05T14:57:07.530225,NFL
+Kayshon Boutte,NE,Longest Reception,19.5,2025-10-05T14:57:07.530231,NFL
+Kayshon Boutte,NE,Longest Reception,9.5,2025-10-05T14:57:07.530238,NFL
+Kayshon Boutte,NE,Receiving Yards,9.5,2025-10-05T14:57:07.530244,NFL
+Kayshon Boutte,NE,Receiving Yards,14.5,2025-10-05T14:57:07.530250,NFL
+Kayshon Boutte,NE,Receptions,4.5,2025-10-05T14:57:07.530255,NFL
+Khalil Shakir,BUF,Receiving Yards,14.5,2025-10-05T14:57:07.530267,NFL
+Khalil Shakir,BUF,Receiving Yards,19.5,2025-10-05T14:57:07.530273,NFL
+Khalil Shakir,BUF,Receiving Yards,9.5,2025-10-05T14:57:07.530279,NFL
+Khalil Shakir,BUF,Receiving Yards,24.5,2025-10-05T14:57:07.530285,NFL
+Khalil Shakir,BUF,Receiving Yards,5.5,2025-10-05T14:57:07.530291,NFL
+Kayshon Boutte,NE,Receiving Yards,24.5,2025-10-05T14:57:07.530297,NFL
+Kayshon Boutte,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.530302,NFL
+Kayshon Boutte,NE,Receiving Yards,10.5,2025-10-05T14:57:07.530308,NFL
+Kayshon Boutte,NE,Receiving Yards,19.5,2025-10-05T14:57:07.530314,NFL
+Kayshon Boutte,NE,Receiving Yards,4.5,2025-10-05T14:57:07.530320,NFL
+Mack Hollins,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.530326,NFL
+Mack Hollins,NE,Longest Reception,10.5,2025-10-05T14:57:07.530332,NFL
+Mack Hollins,NE,Receiving Yards,13.5,2025-10-05T14:57:07.530338,NFL
+Mack Hollins,NE,Receiving Yards,24.5,2025-10-05T14:57:07.530344,NFL
+Mack Hollins,NE,Receiving Yards,39.5,2025-10-05T14:57:07.530350,NFL
+Mack Hollins,NE,Receiving Yards,49.5,2025-10-05T14:57:07.530355,NFL
+Mack Hollins,NE,Receiving Yards,64.5,2025-10-05T14:57:07.530361,NFL
+Mack Hollins,NE,Receptions,1.5,2025-10-05T14:57:07.530367,NFL
+Mack Hollins,NE,Longest Reception,9.5,2025-10-05T14:57:07.530371,NFL
+Mack Hollins,NE,Longest Reception,14.5,2025-10-05T14:57:07.530378,NFL
+Mack Hollins,NE,Longest Reception,19.5,2025-10-05T14:57:07.530384,NFL
+Mack Hollins,NE,Receiving Yards,9.5,2025-10-05T14:57:07.530391,NFL
+Stefon Diggs,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.530397,NFL
+Stefon Diggs,NE,Receiving Yards,48.5,2025-10-05T14:57:07.530402,NFL
+Stefon Diggs,NE,Longest Reception,18.5,2025-10-05T14:57:07.530408,NFL
+Stefon Diggs,NE,Receiving Yards,64.5,2025-10-05T14:57:07.530415,NFL
+Stefon Diggs,NE,Receiving Yards,79.5,2025-10-05T14:57:07.530421,NFL
+Stefon Diggs,NE,Receiving Yards,99.5,2025-10-05T14:57:07.530427,NFL
+Stefon Diggs,NE,Receiving Yards,39.5,2025-10-05T14:57:07.530433,NFL
+Stefon Diggs,NE,Receiving Yards,24.5,2025-10-05T14:57:07.530439,NFL
+Stefon Diggs,NE,Receiving Yards,69.5,2025-10-05T14:57:07.530445,NFL
+Stefon Diggs,NE,Receptions,3.5,2025-10-05T14:57:07.530451,NFL
+Stefon Diggs,NE,Receptions,5.5,2025-10-05T14:57:07.530456,NFL
+Stefon Diggs,NE,Receptions,4.5,2025-10-05T14:57:07.530460,NFL
+Stefon Diggs,NE,Receiving Yards,29.5,2025-10-05T14:57:07.530464,NFL
+Stefon Diggs,NE,Longest Reception,24.5,2025-10-05T14:57:07.530470,NFL
+Stefon Diggs,NE,Longest Reception,29.5,2025-10-05T14:57:07.530478,NFL
+Stefon Diggs,NE,Longest Reception,14.5,2025-10-05T14:57:07.530485,NFL
+Stefon Diggs,NE,Receptions,6.5,2025-10-05T14:57:07.530492,NFL
+Stefon Diggs,NE,Receptions,2.5,2025-10-05T14:57:07.530497,NFL
+Stefon Diggs,NE,Quarters with 5+ Receiving Yards,3.5,2025-10-05T14:57:07.530522,NFL
+Stefon Diggs,NE,Halves with 25+ Receiving Yards,1.5,2025-10-05T14:57:07.530535,NFL
+TreVeyon Henderson,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.530548,NFL
+TreVeyon Henderson,NE,Longest Reception,10.5,2025-10-05T14:57:07.530553,NFL
+TreVeyon Henderson,NE,Receiving Yards,24.5,2025-10-05T14:57:07.530559,NFL
+TreVeyon Henderson,NE,Receiving Yards,39.5,2025-10-05T14:57:07.530565,NFL
+TreVeyon Henderson,NE,Receiving Yards,49.5,2025-10-05T14:57:07.530571,NFL
+TreVeyon Henderson,NE,Receiving Yards,64.5,2025-10-05T14:57:07.530577,NFL
+TreVeyon Henderson,NE,Receptions,1.5,2025-10-05T14:57:07.530583,NFL
+TreVeyon Henderson,NE,Receptions,3.5,2025-10-05T14:57:07.530587,NFL
+TreVeyon Henderson,NE,Receptions,2.5,2025-10-05T14:57:07.530591,NFL
+TreVeyon Henderson,NE,Rush Attempts,5.5,2025-10-05T14:57:07.530596,NFL
+TreVeyon Henderson,NE,Rush Attempts,8.5,2025-10-05T14:57:07.530601,NFL
+TreVeyon Henderson,NE,Rush Yards,39.5,2025-10-05T14:57:07.530606,NFL
+TreVeyon Henderson,NE,Rush Yards,49.5,2025-10-05T14:57:07.530611,NFL
+TreVeyon Henderson,NE,Rush Yards,26.5,2025-10-05T14:57:07.530615,NFL
+TreVeyon Henderson,NE,Receiving Yards,16.5,2025-10-05T14:57:07.530627,NFL
+TreVeyon Henderson,NE,Longest Rush,9.5,2025-10-05T14:57:07.530641,NFL
+TreVeyon Henderson,NE,Rush Yards,29.5,2025-10-05T14:57:07.530647,NFL
+TreVeyon Henderson,NE,Rush Yards,19.5,2025-10-05T14:57:07.530651,NFL
+TreVeyon Henderson,NE,Longest Reception,14.5,2025-10-05T14:57:07.530656,NFL
+TreVeyon Henderson,NE,Longest Reception,19.5,2025-10-05T14:57:07.530663,NFL
+TreVeyon Henderson,NE,Longest Reception,9.5,2025-10-05T14:57:07.530670,NFL
+TreVeyon Henderson,NE,Longest Rush,14.5,2025-10-05T14:57:07.530677,NFL
+TreVeyon Henderson,NE,Longest Rush,19.5,2025-10-05T14:57:07.530682,NFL
+TreVeyon Henderson,NE,Rush Yards,14.5,2025-10-05T14:57:07.530687,NFL
+TreVeyon Henderson,NE,Receiving Yards,9.5,2025-10-05T14:57:07.530691,NFL
+TreVeyon Henderson,NE,Rush Yards,34.5,2025-10-05T14:57:07.530697,NFL
+TreVeyon Henderson,NE,Receiving Yards,14.5,2025-10-05T14:57:07.530732,NFL
+TreVeyon Henderson,NE,Receptions,4.5,2025-10-05T14:57:07.530738,NFL
+Elijah Moore,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.530751,NFL
+Joshua Palmer,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.530756,NFL
+Joshua Palmer,BUF,Longest Reception,12.5,2025-10-05T14:57:07.530762,NFL
+Joshua Palmer,BUF,Receiving Yards,18.5,2025-10-05T14:57:07.530769,NFL
+Joshua Palmer,BUF,Receiving Yards,24.5,2025-10-05T14:57:07.530774,NFL
+Joshua Palmer,BUF,Receiving Yards,39.5,2025-10-05T14:57:07.530780,NFL
+Joshua Palmer,BUF,Receiving Yards,49.5,2025-10-05T14:57:07.530785,NFL
+Joshua Palmer,BUF,Receiving Yards,64.5,2025-10-05T14:57:07.530792,NFL
+Joshua Palmer,BUF,Longest Reception,9.5,2025-10-05T14:57:07.530798,NFL
+Joshua Palmer,BUF,Longest Reception,19.5,2025-10-05T14:57:07.530805,NFL
+Joshua Palmer,BUF,Longest Reception,24.5,2025-10-05T14:57:07.530811,NFL
+Joshua Palmer,BUF,Receiving Yards,9.5,2025-10-05T14:57:07.530818,NFL
+Joshua Palmer,BUF,Receptions,3.5,2025-10-05T14:57:07.530824,NFL
+Joshua Palmer,BUF,Receptions,1.5,2025-10-05T14:57:07.530828,NFL
+Joshua Palmer,BUF,Receptions,2.5,2025-10-05T14:57:07.530840,NFL
+Joshua Palmer,BUF,Receiving Yards,4.5,2025-10-05T14:57:07.530845,NFL
+Jackson Hawes,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.530851,NFL
+TreVeyon Henderson,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.530858,NFL
+TreVeyon Henderson,NE,Rush Yards,24.5,2025-10-05T14:57:07.530871,NFL
+TreVeyon Henderson,NE,Receiving Yards,4.5,2025-10-05T14:57:07.530876,NFL
+TreVeyon Henderson,NE,Receiving Yards,6.5,2025-10-05T14:57:07.530881,NFL
+TreVeyon Henderson,NE,Receiving Yards,14.5,2025-10-05T14:57:07.530887,NFL
+TreVeyon Henderson,NE,Receiving Yards,9.5,2025-10-05T14:57:07.530893,NFL
+TreVeyon Henderson,NE,Rush Yards,9.5,2025-10-05T14:57:07.530899,NFL
+TreVeyon Henderson,NE,Rush Yards,12.5,2025-10-05T14:57:07.530903,NFL
+TreVeyon Henderson,NE,Rush Yards,19.5,2025-10-05T14:57:07.530908,NFL
+TreVeyon Henderson,NE,Receiving Yards,4.5,2025-10-05T14:57:07.530913,NFL
+TreVeyon Henderson,NE,Rush Yards,9.5,2025-10-05T14:57:07.530918,NFL
+Stefon Diggs,NE,Receiving Yards,14.5,2025-10-05T14:57:07.530923,NFL
+Stefon Diggs,NE,Receiving Yards,19.5,2025-10-05T14:57:07.530929,NFL
+Stefon Diggs,NE,Receiving Yards,9.5,2025-10-05T14:57:07.530935,NFL
+Stefon Diggs,NE,Receiving Yards,24.5,2025-10-05T14:57:07.530941,NFL
+Stefon Diggs,NE,Receiving Yards,5.5,2025-10-05T14:57:07.530947,NFL
+TreVeyon Henderson,NE,Receiving Yards,4.5,2025-10-05T14:57:07.530953,NFL
+TreVeyon Henderson,NE,Receiving Yards,9.5,2025-10-05T14:57:07.530959,NFL
+TreVeyon Henderson,NE,Receiving Yards,14.5,2025-10-05T14:57:07.530965,NFL
+TreVeyon Henderson,NE,Rush Yards,14.5,2025-10-05T14:57:07.530971,NFL
+TreVeyon Henderson,NE,Rush Yards,19.5,2025-10-05T14:57:07.530975,NFL
+TreVeyon Henderson,NE,Rush Yards,9.5,2025-10-05T14:57:07.530980,NFL
+TreVeyon Henderson,NE,Receiving Yards,0.5,2025-10-05T14:57:07.530985,NFL
+TreVeyon Henderson,NE,Rush Yards,5.5,2025-10-05T14:57:07.530992,NFL
+Joey Bosa,BUF,Sacks,0.25,2025-10-05T14:57:07.531012,NFL
+Joey Bosa,BUF,Sacks,0.5,2025-10-05T14:57:07.531015,NFL
+Joey Bosa,BUF,Sacks,1.5,2025-10-05T14:57:07.531019,NFL
+Christian Barmore,NE,Sacks,0.5,2025-10-05T14:57:07.531023,NFL
+Christian Barmore,NE,Sacks,0.25,2025-10-05T14:57:07.531026,NFL
+Harold Landry,NE,Sacks,0.5,2025-10-05T14:57:07.531030,NFL
+Harold Landry,NE,Sacks,0.25,2025-10-05T14:57:07.531048,NFL
+Ray Davis,BUF,Rush Yards,4.5,2025-10-05T14:57:07.531069,NFL
+Ray Davis,BUF,Rush Yards,9.5,2025-10-05T14:57:07.531074,NFL
+Milton Williams,NE,Sacks,0.25,2025-10-05T14:57:07.531080,NFL
+Milton Williams,NE,Sacks,0.5,2025-10-05T14:57:07.531083,NFL
+Robert Spillane,NE,Sacks,0.5,2025-10-05T14:57:07.531087,NFL
+Joshua Palmer,BUF,Receiving Yards,4.5,2025-10-05T14:57:07.531098,NFL
+Joshua Palmer,BUF,Receiving Yards,9.5,2025-10-05T14:57:07.531105,NFL
+Joshua Palmer,BUF,Receiving Yards,14.5,2025-10-05T14:57:07.531111,NFL
+Joshua Palmer,BUF,Receiving Yards,19.5,2025-10-05T14:57:07.531117,NFL
+Terrel Bernard,BUF,Sacks,0.5,2025-10-05T14:57:07.531161,NFL
+Dawson Knox,BUF,Receiving Yards,4.5,2025-10-05T14:57:07.531173,NFL
+Dawson Knox,BUF,Receiving Yards,9.5,2025-10-05T14:57:07.531179,NFL
+Dawson Knox,BUF,Receiving Yards,14.5,2025-10-05T14:57:07.531186,NFL
+Dawson Knox,BUF,Receiving Yards,0.5,2025-10-05T14:57:07.531192,NFL
+Stefon Diggs,NE,Receiving Yards,24.5,2025-10-05T14:57:07.531198,NFL
+Stefon Diggs,NE,Rush+Rec TDs,0.5,2025-10-05T14:57:07.531265,NFL
+Stefon Diggs,NE,Receiving Yards,20.5,2025-10-05T14:57:07.531277,NFL
+Stefon Diggs,NE,Receiving Yards,9.5,2025-10-05T14:57:07.531284,NFL
+Stefon Diggs,NE,Receiving Yards,14.5,2025-10-05T14:57:07.531291,NFL
+Stefon Diggs,NE,Receiving Yards,29.5,2025-10-05T14:57:07.531298,NFL
+Joshua Palmer,BUF,Rush+Rec TDs,0.5,2025-10-05T14:57:07.531305,NFL
+Joshua Palmer,BUF,Receiving Yards,6.5,2025-10-05T14:57:07.531312,NFL
+Joshua Palmer,BUF,Receiving Yards,19.5,2025-10-05T14:57:07.531333,NFL
+Joshua Palmer,BUF,Receiving Yards,14.5,2025-10-05T14:57:07.531342,NFL
+Andy Borregales,NE,Kicking Points,6.5,2025-10-05T14:57:07.531349,NFL
+Ty Johnson,BUF,Rush Yards,4.5,2025-10-05T14:57:07.531374,NFL
+Ty Johnson,BUF,Rush Yards,9.5,2025-10-05T14:57:07.531378,NFL
+Austin Hooper,NE,Receiving Yards,4.5,2025-10-05T14:57:07.531384,NFL
+Austin Hooper,NE,Receiving Yards,9.5,2025-10-05T14:57:07.531389,NFL
+Austin Hooper,NE,Receiving Yards,14.5,2025-10-05T14:57:07.531395,NFL
+Austin Hooper,NE,Receiving Yards,0.5,2025-10-05T14:57:07.531401,NFL
+Kayshon Boutte,NE,Receiving Yards,4.5,2025-10-05T14:57:07.531407,NFL
+Kayshon Boutte,NE,Receiving Yards,9.5,2025-10-05T14:57:07.531413,NFL
+Kayshon Boutte,NE,Receiving Yards,14.5,2025-10-05T14:57:07.531419,NFL
+Kayshon Boutte,NE,Receiving Yards,19.5,2025-10-05T14:57:07.531450,NFL
+Mack Hollins,NE,Receiving Yards,4.5,2025-10-05T14:57:07.531467,NFL
+Mack Hollins,NE,Receiving Yards,9.5,2025-10-05T14:57:07.531474,NFL
+Mack Hollins,NE,Receiving Yards,14.5,2025-10-05T14:57:07.531480,NFL
+Mack Hollins,NE,Receiving Yards,0.5,2025-10-05T14:57:07.531486,NFL
+Matt Prater,BUF,Kicking Points,7.5,2025-10-05T14:57:07.531494,NFL
+Matt Prater,BUF,PAT Made,2.5,2025-10-05T14:57:07.531521,NFL
+Matt Prater,BUF,PAT Made,3.5,2025-10-05T14:57:07.531572,NFL
+Matt Prater,BUF,FG Made,2.5,2025-10-05T14:57:07.531580,NFL
+Matt Prater,BUF,FG Made,0.5,2025-10-05T14:57:07.531584,NFL
+Matt Prater,BUF,FG Made,1.5,2025-10-05T14:57:07.531588,NFL
+DaQuan Jones,BUF,Sacks,0.25,2025-10-05T14:57:07.531604,NFL
+DaQuan Jones,BUF,Sacks,0.5,2025-10-05T14:57:07.531608,NFL
+Mack Hollins,NE,Receiving Yards,9.5,2025-10-05T14:57:07.531631,NFL
+Mack Hollins,NE,Receiving Yards,14.5,2025-10-05T14:57:07.531638,NFL
+Andy Borregales + Matt Prater,NE/BUF,FG Made (Combo),3.5,2025-10-05T14:57:07.531645,NFL
+Andy Borregales + Matt Prater,NE/BUF,Longest FG Made Yds (Combo),50.5,2025-10-05T14:57:07.531651,NFL
+Andy Borregales + Matt Prater,NE/BUF,Shortest FG Made Yds (Combo),26.5,2025-10-05T14:57:07.531662,NFL
+Andy Borregales + Matt Prater,NE/BUF,FG Made (Combo),2.0,2025-10-05T14:57:07.531688,NFL
+Andy Borregales + Matt Prater,NE/BUF,FG Made (Combo),0.5,2025-10-05T14:57:07.531695,NFL
+Drake Maye + Josh Allen,NE/BUF,Pass Yards (Combo),453.5,2025-10-05T14:57:07.531701,NFL
+Drake Maye + Josh Allen,NE/BUF,Rush Yards (Combo),61.5,2025-10-05T14:57:07.531708,NFL
+Stefon Diggs + Khalil Shakir,NE/BUF,Receiving Yards (Combo),91.5,2025-10-05T14:57:07.531715,NFL
+Austin Hooper,NE,Receiving Yards,14.5,2025-10-05T14:57:07.531724,NFL
+Austin Hooper,NE,Receiving Yards,9.5,2025-10-05T14:57:07.531730,NFL
+Austin Hooper,NE,Receiving Yards,4.5,2025-10-05T14:57:07.531736,NFL
+Curtis Samuel,BUF,Receiving Yards,4.5,2025-10-05T14:57:07.531742,NFL
+Curtis Samuel,BUF,Receiving Yards,9.5,2025-10-05T14:57:07.531749,NFL
+Curtis Samuel,BUF,Receiving Yards,14.5,2025-10-05T14:57:07.531755,NFL
+Stefon Diggs + Keon Coleman,NE/BUF,Rush+Rec TDs (Combo),0.5,2025-10-05T14:57:07.531767,NFL
+TreVeyon Henderson + Khalil Shakir,NE/BUF,Rush+Rec TDs (Combo),0.5,2025-10-05T14:57:07.531775,NFL
+Xavier Worthy + Brian Thomas,KC/JAC,Rush+Rec TDs (Combo),0.5,2025-10-05T14:57:07.538605,NFL
+Xavier Worthy + Brian Thomas,KC/JAC,Rush+Rec TDs (Combo),1.5,2025-10-05T14:57:07.538612,NFL
+Patrick Mahomes,KC,Passing Yards in First 10 Attempts,64.5,2025-10-05T14:57:07.538635,NFL
+Patrick Mahomes,KC,Completions in First 10 Pass Attempts,6.5,2025-10-05T14:57:07.538646,NFL
+Isiah Pacheco,KC,Rush Yards in First 5 Attempts,18.5,2025-10-05T14:57:07.538666,NFL
+Trevor Lawrence,JAC,Passing Yards in First 10 Attempts,62.5,2025-10-05T14:57:07.538758,NFL
+Trevor Lawrence,JAC,Completions in First 10 Pass Attempts,6.5,2025-10-05T14:57:07.538769,NFL
+Travis Etienne,JAC,Rush Yards in First 5 Attempts,18.5,2025-10-05T14:57:07.538790,NFL
+Patrick Mahomes + Trevor Lawrence,KC/JAC,Pass Yards (Combo),463.5,2025-10-05T14:57:07.538981,NFL
+Josh AlIen,JAC,Sacks,0.5,2025-10-05T14:57:07.538988,NFL
+Josh AlIen,JAC,Sacks,1.5,2025-10-05T14:57:07.538991,NFL
+Josh AlIen,JAC,Sacks,0.25,2025-10-05T14:57:07.538994,NFL
+Patrick Mahomes,KC,Pass TDs,1.5,2025-10-05T14:57:07.538998,NFL
+Patrick Mahomes,KC,Pass TDs,2.5,2025-10-05T14:57:07.539002,NFL
+Patrick Mahomes,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.539006,NFL
+Patrick Mahomes,KC,Longest Rush,11.5,2025-10-05T14:57:07.539025,NFL
+Patrick Mahomes,KC,Pass Attempts,36.0,2025-10-05T14:57:07.539030,NFL
+Patrick Mahomes,KC,Pass Completions,23.5,2025-10-05T14:57:07.539035,NFL
+Patrick Mahomes,KC,Pass Yards,224.5,2025-10-05T14:57:07.539042,NFL
+Patrick Mahomes,KC,Pass Yards,274.5,2025-10-05T14:57:07.539046,NFL
+Patrick Mahomes,KC,Pass Yards,299.5,2025-10-05T14:57:07.539051,NFL
+Patrick Mahomes,KC,Pass Yards,324.5,2025-10-05T14:57:07.539055,NFL
+Patrick Mahomes,KC,Rush Attempts,5.5,2025-10-05T14:57:07.539060,NFL
+Patrick Mahomes,KC,Rush Attempts,4.5,2025-10-05T14:57:07.539066,NFL
+Patrick Mahomes,KC,Rush Yards,39.5,2025-10-05T14:57:07.539071,NFL
+Patrick Mahomes,KC,Rush Yards,49.5,2025-10-05T14:57:07.539075,NFL
+Patrick Mahomes,KC,Pass Yards,249.5,2025-10-05T14:57:07.539080,NFL
+Patrick Mahomes,KC,Rush Yards,21.5,2025-10-05T14:57:07.539092,NFL
+Patrick Mahomes,KC,Longest Rush,14.5,2025-10-05T14:57:07.539127,NFL
+Patrick Mahomes,KC,Longest Rush,19.5,2025-10-05T14:57:07.539132,NFL
+Patrick Mahomes,KC,Longest Rush,9.5,2025-10-05T14:57:07.539137,NFL
+Patrick Mahomes,KC,Pass Attempts,33.5,2025-10-05T14:57:07.539144,NFL
+Patrick Mahomes,KC,Pass Attempts,31.5,2025-10-05T14:57:07.539150,NFL
+Patrick Mahomes,KC,Pass Attempts,39.5,2025-10-05T14:57:07.539155,NFL
+Patrick Mahomes,KC,Pass Completions,21.5,2025-10-05T14:57:07.539160,NFL
+Patrick Mahomes,KC,Pass Completions,27.5,2025-10-05T14:57:07.539167,NFL
+Patrick Mahomes,KC,Pass Yards,219.5,2025-10-05T14:57:07.539173,NFL
+Patrick Mahomes,KC,Pass Yards,209.5,2025-10-05T14:57:07.539178,NFL
+Patrick Mahomes,KC,Pass Yards,229.5,2025-10-05T14:57:07.539182,NFL
+Patrick Mahomes,KC,Pass Yards,289.5,2025-10-05T14:57:07.539186,NFL
+Patrick Mahomes,KC,Pass Completions,22.5,2025-10-05T14:57:07.539202,NFL
+Patrick Mahomes,KC,Rush Yards,14.5,2025-10-05T14:57:07.539209,NFL
+Patrick Mahomes,KC,Rush Yards,19.5,2025-10-05T14:57:07.539213,NFL
+Patrick Mahomes,KC,Rush Yards,34.5,2025-10-05T14:57:07.539218,NFL
+Patrick Mahomes,KC,Rush Attempts,3.5,2025-10-05T14:57:07.539259,NFL
+Patrick Mahomes,KC,Rush Attempts,2.5,2025-10-05T14:57:07.539265,NFL
+Isiah Pacheco,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.539277,NFL
+Isiah Pacheco,KC,Longest Reception,5.5,2025-10-05T14:57:07.539282,NFL
+Isiah Pacheco,KC,Longest Rush,9.5,2025-10-05T14:57:07.539289,NFL
+Isiah Pacheco,KC,Receiving Yards,6.5,2025-10-05T14:57:07.539294,NFL
+Isiah Pacheco,KC,Receiving Yards,24.5,2025-10-05T14:57:07.539300,NFL
+Isiah Pacheco,KC,Receiving Yards,39.5,2025-10-05T14:57:07.539306,NFL
+Isiah Pacheco,KC,Rush Yards,29.5,2025-10-05T14:57:07.539312,NFL
+Isiah Pacheco,KC,Rush Yards,24.5,2025-10-05T14:57:07.539316,NFL
+Isiah Pacheco,KC,Rush Yards,39.5,2025-10-05T14:57:07.539320,NFL
+Isiah Pacheco,KC,Rush Yards,49.5,2025-10-05T14:57:07.539324,NFL
+Isiah Pacheco,KC,Rush Yards,64.5,2025-10-05T14:57:07.539329,NFL
+Isiah Pacheco,KC,Longest Rush,14.5,2025-10-05T14:57:07.539340,NFL
+Isiah Pacheco,KC,Longest Rush,19.5,2025-10-05T14:57:07.539345,NFL
+Isiah Pacheco,KC,Rush Yards,19.5,2025-10-05T14:57:07.539350,NFL
+Isiah Pacheco,KC,Rush Yards,44.5,2025-10-05T14:57:07.539354,NFL
+Isiah Pacheco,KC,Rush Attempts,8.5,2025-10-05T14:57:07.539393,NFL
+Isiah Pacheco,KC,Receptions,1.5,2025-10-05T14:57:07.539398,NFL
+Isiah Pacheco,KC,Receiving Yards,14.5,2025-10-05T14:57:07.539402,NFL
+Isiah Pacheco,KC,Receiving Yards,9.5,2025-10-05T14:57:07.539408,NFL
+Isiah Pacheco,KC,Receiving Yards,4.5,2025-10-05T14:57:07.539413,NFL
+Isiah Pacheco,KC,Receptions,2.5,2025-10-05T14:57:07.539419,NFL
+Isiah Pacheco,KC,Receptions,3.5,2025-10-05T14:57:07.539423,NFL
+Isiah Pacheco,KC,Receptions,0.5,2025-10-05T14:57:07.539427,NFL
+Isiah Pacheco,KC,Rush Yards,14.5,2025-10-05T14:57:07.539432,NFL
+Isiah Pacheco,KC,Rush Attempts,5.5,2025-10-05T14:57:07.539443,NFL
+Isiah Pacheco,KC,Rush Attempts,9.5,2025-10-05T14:57:07.539448,NFL
+Isiah Pacheco,KC,Rush Attempts,8.0,2025-10-05T14:57:07.539454,NFL
+Isiah Pacheco,KC,Rush Attempts,6.5,2025-10-05T14:57:07.539459,NFL
+Isiah Pacheco,KC,Quarters with 5+ Rush Yards,3.5,2025-10-05T14:57:07.539464,NFL
+Isiah Pacheco,KC,Halves with 25+ Rush Yards,1.5,2025-10-05T14:57:07.539475,NFL
+Harrison Butker,KC,FG Made,2.5,2025-10-05T14:57:07.539485,NFL
+Harrison Butker,KC,FG Made,3.5,2025-10-05T14:57:07.539490,NFL
+Harrison Butker,KC,PAT Made,2.5,2025-10-05T14:57:07.539493,NFL
+Harrison Butker,KC,PAT Made,3.5,2025-10-05T14:57:07.539497,NFL
+Harrison Butker,KC,PAT Made,1.5,2025-10-05T14:57:07.539501,NFL
+Harrison Butker,KC,FG Made,1.5,2025-10-05T14:57:07.539505,NFL
+Patrick Mahomes,KC,Pass Yards,99.5,2025-10-05T14:57:07.539517,NFL
+Patrick Mahomes,KC,Pass Yards,124.5,2025-10-05T14:57:07.539522,NFL
+Patrick Mahomes,KC,Pass Yards,149.5,2025-10-05T14:57:07.539526,NFL
+Patrick Mahomes,KC,Pass Yards,174.5,2025-10-05T14:57:07.539530,NFL
+Patrick Mahomes,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.539535,NFL
+Patrick Mahomes,KC,Pass Yards,126.5,2025-10-05T14:57:07.539540,NFL
+Patrick Mahomes,KC,Rush Yards,9.5,2025-10-05T14:57:07.539544,NFL
+Patrick Mahomes,KC,Rush Yards,14.5,2025-10-05T14:57:07.539549,NFL
+Patrick Mahomes,KC,Rush Yards,19.5,2025-10-05T14:57:07.539553,NFL
+Patrick Mahomes,KC,Rush Yards,4.5,2025-10-05T14:57:07.539556,NFL
+Xavier Worthy,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.539560,NFL
+Xavier Worthy,KC,Rush Yards,4.5,2025-10-05T14:57:07.539565,NFL
+Xavier Worthy,KC,Longest Reception,22.5,2025-10-05T14:57:07.539569,NFL
+Xavier Worthy,KC,Receiving Yards,58.5,2025-10-05T14:57:07.539576,NFL
+Xavier Worthy,KC,Receiving Yards,39.5,2025-10-05T14:57:07.539582,NFL
+Xavier Worthy,KC,Receiving Yards,49.5,2025-10-05T14:57:07.539588,NFL
+Xavier Worthy,KC,Receiving Yards,79.5,2025-10-05T14:57:07.539594,NFL
+Xavier Worthy,KC,Receiving Yards,99.5,2025-10-05T14:57:07.539599,NFL
+Xavier Worthy,KC,Receiving Yards,64.5,2025-10-05T14:57:07.539604,NFL
+Xavier Worthy,KC,Rush Yards,3.5,2025-10-05T14:57:07.539610,NFL
+Xavier Worthy,KC,Longest Reception,29.5,2025-10-05T14:57:07.539622,NFL
+Xavier Worthy,KC,Longest Reception,34.5,2025-10-05T14:57:07.539628,NFL
+Xavier Worthy,KC,Longest Reception,19.5,2025-10-05T14:57:07.539634,NFL
+Xavier Worthy,KC,Receiving Yards,89.5,2025-10-05T14:57:07.539641,NFL
+Xavier Worthy,KC,Receptions,4.5,2025-10-05T14:57:07.539647,NFL
+Xavier Worthy,KC,Receptions,6.5,2025-10-05T14:57:07.539651,NFL
+Xavier Worthy,KC,Receptions,5.5,2025-10-05T14:57:07.539655,NFL
+Xavier Worthy,KC,Receptions,7.5,2025-10-05T14:57:07.539659,NFL
+Xavier Worthy,KC,Receptions,3.5,2025-10-05T14:57:07.539664,NFL
+Xavier Worthy,KC,Rush Yards,14.5,2025-10-05T14:57:07.539668,NFL
+Xavier Worthy,KC,Rush Yards,9.5,2025-10-05T14:57:07.539672,NFL
+Xavier Worthy,KC,Rush Yards,19.5,2025-10-05T14:57:07.539676,NFL
+Xavier Worthy,KC,Receptions,5.0,2025-10-05T14:57:07.539716,NFL
+Xavier Worthy,KC,Longest Reception,14.5,2025-10-05T14:57:07.539740,NFL
+Xavier Worthy,KC,Quarters with 5+ Receiving Yards,3.5,2025-10-05T14:57:07.539746,NFL
+Xavier Worthy,KC,Halves with 25+ Receiving Yards,1.5,2025-10-05T14:57:07.539758,NFL
+Isiah Pacheco,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.539770,NFL
+Isiah Pacheco,KC,Rush Yards,12.5,2025-10-05T14:57:07.539775,NFL
+Isiah Pacheco,KC,Rush Yards,19.5,2025-10-05T14:57:07.539779,NFL
+Isiah Pacheco,KC,Rush Yards,24.5,2025-10-05T14:57:07.539783,NFL
+Isiah Pacheco,KC,Rush Yards,9.5,2025-10-05T14:57:07.539788,NFL
+Isiah Pacheco,KC,Rush Yards,4.5,2025-10-05T14:57:07.539793,NFL
+Xavier Worthy,KC,Receiving Yards,49.5,2025-10-05T14:57:07.539797,NFL
+Xavier Worthy,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.539803,NFL
+Xavier Worthy,KC,Receiving Yards,29.5,2025-10-05T14:57:07.539808,NFL
+Xavier Worthy,KC,Receiving Yards,44.5,2025-10-05T14:57:07.539813,NFL
+Xavier Worthy,KC,Receiving Yards,19.5,2025-10-05T14:57:07.539820,NFL
+Travis Kelce,KC,Receiving Yards,24.5,2025-10-05T14:57:07.539825,NFL
+Travis Kelce,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.539831,NFL
+Travis Kelce,KC,Receiving Yards,49.5,2025-10-05T14:57:07.539836,NFL
+Travis Kelce,KC,Receiving Yards,20.5,2025-10-05T14:57:07.539842,NFL
+Travis Kelce,KC,Receiving Yards,9.5,2025-10-05T14:57:07.539848,NFL
+Travis Kelce,KC,Receiving Yards,14.5,2025-10-05T14:57:07.539854,NFL
+Chris Jones,KC,Sacks,0.25,2025-10-05T14:57:07.539859,NFL
+Chris Jones,KC,Sacks,0.5,2025-10-05T14:57:07.539862,NFL
+George Karlaftis,KC,Sacks,0.5,2025-10-05T14:57:07.539866,NFL
+George Karlaftis,KC,Sacks,1.5,2025-10-05T14:57:07.539870,NFL
+Noah Gray,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.539873,NFL
+Noah Gray,KC,Longest Reception,9.5,2025-10-05T14:57:07.539878,NFL
+Noah Gray,KC,Receiving Yards,12.5,2025-10-05T14:57:07.539884,NFL
+Noah Gray,KC,Receiving Yards,24.5,2025-10-05T14:57:07.539889,NFL
+Noah Gray,KC,Receiving Yards,39.5,2025-10-05T14:57:07.539895,NFL
+Noah Gray,KC,Receiving Yards,49.5,2025-10-05T14:57:07.539900,NFL
+Noah Gray,KC,Longest Reception,14.5,2025-10-05T14:57:07.539906,NFL
+Noah Gray,KC,Longest Reception,19.5,2025-10-05T14:57:07.539912,NFL
+Noah Gray,KC,Receptions,1.5,2025-10-05T14:57:07.539919,NFL
+Noah Gray,KC,Receiving Yards,19.5,2025-10-05T14:57:07.539923,NFL
+Noah Gray,KC,Receiving Yards,4.5,2025-10-05T14:57:07.539928,NFL
+Noah Gray,KC,Receiving Yards,9.5,2025-10-05T14:57:07.539934,NFL
+Noah Gray,KC,Receptions,2.5,2025-10-05T14:57:07.539939,NFL
+Noah Gray,KC,Receptions,3.5,2025-10-05T14:57:07.539943,NFL
+Trevor Lawrence,JAC,Rush Yards,10.5,2025-10-05T14:57:07.539948,NFL
+Trevor Lawrence,JAC,Pass TDs,2.5,2025-10-05T14:57:07.539965,NFL
+Trevor Lawrence,JAC,Pass TDs,1.5,2025-10-05T14:57:07.539969,NFL
+Trevor Lawrence,JAC,Pass Yards,199.5,2025-10-05T14:57:07.539972,NFL
+Trevor Lawrence,JAC,Pass Yards,274.5,2025-10-05T14:57:07.539977,NFL
+Trevor Lawrence,JAC,Pass Yards,249.5,2025-10-05T14:57:07.539981,NFL
+Trevor Lawrence,JAC,Pass Yards,299.5,2025-10-05T14:57:07.539985,NFL
+Trevor Lawrence,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.539989,NFL
+Trevor Lawrence,JAC,Pass Yards,216.5,2025-10-05T14:57:07.539994,NFL
+Trevor Lawrence,JAC,Pass TDs,0.5,2025-10-05T14:57:07.540028,NFL
+Trevor Lawrence,JAC,Pass Yards,239.5,2025-10-05T14:57:07.540033,NFL
+Trevor Lawrence,JAC,Pass Yards,189.5,2025-10-05T14:57:07.540037,NFL
+Trevor Lawrence,JAC,Pass Yards,179.5,2025-10-05T14:57:07.540041,NFL
+Trevor Lawrence,JAC,Pass Yards,169.5,2025-10-05T14:57:07.540045,NFL
+Trevor Lawrence,JAC,Pass Attempts,33.5,2025-10-05T14:57:07.540056,NFL
+Trevor Lawrence,JAC,Pass Completions,20.5,2025-10-05T14:57:07.540061,NFL
+Trevor Lawrence,JAC,Rush Yards,19.5,2025-10-05T14:57:07.540113,NFL
+Trevor Lawrence,JAC,Rush Yards,14.5,2025-10-05T14:57:07.540118,NFL
+Trevor Lawrence,JAC,Rush Yards,24.5,2025-10-05T14:57:07.540122,NFL
+Trevor Lawrence,JAC,Rush Yards,29.5,2025-10-05T14:57:07.540126,NFL
+Trevor Lawrence,JAC,Rush Yards,4.5,2025-10-05T14:57:07.540131,NFL
+Trevor Lawrence,JAC,Pass Attempts,29.5,2025-10-05T14:57:07.540135,NFL
+Trevor Lawrence,JAC,Pass Attempts,39.5,2025-10-05T14:57:07.540140,NFL
+Trevor Lawrence,JAC,Pass Completions,17.5,2025-10-05T14:57:07.540146,NFL
+Trevor Lawrence,JAC,Pass Completions,19.5,2025-10-05T14:57:07.540152,NFL
+Trevor Lawrence,JAC,Pass Completions,22.5,2025-10-05T14:57:07.540159,NFL
+Trevor Lawrence,JAC,Pass Attempts,31.5,2025-10-05T14:57:07.540166,NFL
+Trevor Lawrence,JAC,Longest Rush,6.5,2025-10-05T14:57:07.540171,NFL
+Trevor Lawrence,JAC,Rush Attempts,5.5,2025-10-05T14:57:07.540176,NFL
+Trevor Lawrence,JAC,Longest Rush,9.5,2025-10-05T14:57:07.540181,NFL
+Trevor Lawrence,JAC,Longest Rush,14.5,2025-10-05T14:57:07.540186,NFL
+Travis Etienne,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.540206,NFL
+Travis Etienne,JAC,Rush+Rec TDs,1.5,2025-10-05T14:57:07.540211,NFL
+Travis Etienne,JAC,Rush Yards,64.5,2025-10-05T14:57:07.540217,NFL
+Travis Etienne,JAC,Receiving Yards,11.5,2025-10-05T14:57:07.540221,NFL
+Travis Etienne,JAC,Longest Reception,7.5,2025-10-05T14:57:07.540227,NFL
+Travis Etienne,JAC,Longest Rush,13.5,2025-10-05T14:57:07.540233,NFL
+Travis Etienne,JAC,Receiving Yards,24.5,2025-10-05T14:57:07.540238,NFL
+Travis Etienne,JAC,Receiving Yards,39.5,2025-10-05T14:57:07.540244,NFL
+Travis Etienne,JAC,Receiving Yards,49.5,2025-10-05T14:57:07.540249,NFL
+Travis Etienne,JAC,Rush Yards,49.5,2025-10-05T14:57:07.540255,NFL
+Travis Etienne,JAC,Rush Yards,39.5,2025-10-05T14:57:07.540259,NFL
+Travis Etienne,JAC,Rush Yards,79.5,2025-10-05T14:57:07.540263,NFL
+Travis Etienne,JAC,Rush Yards,99.5,2025-10-05T14:57:07.540267,NFL
+Travis Etienne,JAC,Longest Rush,19.5,2025-10-05T14:57:07.540278,NFL
+Travis Etienne,JAC,Longest Rush,9.5,2025-10-05T14:57:07.540284,NFL
+Travis Etienne,JAC,Rush Yards,69.5,2025-10-05T14:57:07.540289,NFL
+Travis Etienne,JAC,Rush Yards,44.5,2025-10-05T14:57:07.540293,NFL
+Travis Etienne,JAC,Receiving Yards,11.5,2025-10-05T14:57:07.540298,NFL
+Travis Etienne,JAC,Receptions,1.5,2025-10-05T14:57:07.540303,NFL
+Travis Etienne,JAC,Rush Attempts,14.5,2025-10-05T14:57:07.540307,NFL
+Travis Etienne,JAC,Receiving Yards,19.5,2025-10-05T14:57:07.540312,NFL
+Travis Etienne,JAC,Receiving Yards,4.5,2025-10-05T14:57:07.540318,NFL
+Travis Etienne,JAC,Receptions,2.5,2025-10-05T14:57:07.540324,NFL
+Travis Etienne,JAC,Receptions,3.5,2025-10-05T14:57:07.540328,NFL
+Travis Etienne,JAC,Receptions,4.5,2025-10-05T14:57:07.540333,NFL
+Travis Etienne,JAC,Rush Attempts,11.5,2025-10-05T14:57:07.540374,NFL
+Travis Etienne,JAC,Rush Attempts,19.5,2025-10-05T14:57:07.540380,NFL
+Travis Etienne,JAC,Rush Attempts,13.5,2025-10-05T14:57:07.540385,NFL
+Travis Etienne,JAC,Quarters with 5+ Rush Yards,3.5,2025-10-05T14:57:07.540390,NFL
+Travis Etienne,JAC,Halves with 25+ Rush Yards,1.5,2025-10-05T14:57:07.540401,NFL
+Travis Etienne,JAC,Receptions,2.0,2025-10-05T14:57:07.540411,NFL
+Patrick Mahomes,KC,Pass Yards,39.5,2025-10-05T14:57:07.540422,NFL
+Patrick Mahomes,KC,Pass Yards,69.5,2025-10-05T14:57:07.540427,NFL
+Patrick Mahomes,KC,Pass Yards,79.5,2025-10-05T14:57:07.540431,NFL
+Patrick Mahomes,KC,Pass Yards,89.5,2025-10-05T14:57:07.540436,NFL
+Patrick Mahomes,KC,Pass Yards,59.5,2025-10-05T14:57:07.540440,NFL
+Patrick Mahomes,KC,Rush Yards,9.5,2025-10-05T14:57:07.540444,NFL
+Patrick Mahomes,KC,Rush Yards,4.5,2025-10-05T14:57:07.540448,NFL
+Patrick Mahomes,KC,Rush Yards,14.5,2025-10-05T14:57:07.540453,NFL
+Patrick Mahomes,KC,Pass Yards,51.5,2025-10-05T14:57:07.540457,NFL
+Patrick Mahomes,KC,Rush Yards,1.5,2025-10-05T14:57:07.540462,NFL
+Travis Kelce,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.540466,NFL
+Travis Kelce,KC,Longest Reception,17.5,2025-10-05T14:57:07.540471,NFL
+Travis Kelce,KC,Receiving Yards,43.5,2025-10-05T14:57:07.540478,NFL
+Travis Kelce,KC,Receiving Yards,24.5,2025-10-05T14:57:07.540483,NFL
+Travis Kelce,KC,Receiving Yards,64.5,2025-10-05T14:57:07.540489,NFL
+Travis Kelce,KC,Receiving Yards,49.5,2025-10-05T14:57:07.540495,NFL
+Travis Kelce,KC,Receiving Yards,79.5,2025-10-05T14:57:07.540500,NFL
+Travis Kelce,KC,Longest Reception,24.5,2025-10-05T14:57:07.540506,NFL
+Travis Kelce,KC,Longest Reception,19.5,2025-10-05T14:57:07.540512,NFL
+Travis Kelce,KC,Longest Reception,14.5,2025-10-05T14:57:07.540518,NFL
+Travis Kelce,KC,Receiving Yards,59.5,2025-10-05T14:57:07.540524,NFL
+Travis Kelce,KC,Receiving Yards,29.5,2025-10-05T14:57:07.540530,NFL
+Travis Kelce,KC,Receptions,3.5,2025-10-05T14:57:07.540535,NFL
+Travis Kelce,KC,Receptions,5.5,2025-10-05T14:57:07.540539,NFL
+Travis Kelce,KC,Receptions,6.5,2025-10-05T14:57:07.540544,NFL
+Travis Kelce,KC,Receptions,2.5,2025-10-05T14:57:07.540548,NFL
+Travis Kelce,KC,Receptions,4.0,2025-10-05T14:57:07.540552,NFL
+Travis Kelce,KC,Halves with 25+ Receiving Yards,1.5,2025-10-05T14:57:07.540563,NFL
+Isiah Pacheco,KC,Receiving Yards,4.5,2025-10-05T14:57:07.540575,NFL
+Isiah Pacheco,KC,Rush Yards,9.5,2025-10-05T14:57:07.540581,NFL
+Isiah Pacheco,KC,Rush Yards,14.5,2025-10-05T14:57:07.540585,NFL
+Isiah Pacheco,KC,Rush Yards,19.5,2025-10-05T14:57:07.540589,NFL
+Isiah Pacheco,KC,Receiving Yards,9.5,2025-10-05T14:57:07.540594,NFL
+Isiah Pacheco,KC,Rush Yards,4.5,2025-10-05T14:57:07.540600,NFL
+Cam Little,JAC,PAT Made,2.5,2025-10-05T14:57:07.540604,NFL
+Cam Little,JAC,PAT Made,1.5,2025-10-05T14:57:07.540608,NFL
+Cam Little,JAC,Kicking Points,7.0,2025-10-05T14:57:07.540612,NFL
+Cam Little,JAC,FG Made,2.5,2025-10-05T14:57:07.540618,NFL
+Cam Little,JAC,FG Made,3.5,2025-10-05T14:57:07.540621,NFL
+Trevor Lawrence,JAC,Pass Yards,29.5,2025-10-05T14:57:07.540640,NFL
+Trevor Lawrence,JAC,Pass Yards,39.5,2025-10-05T14:57:07.540645,NFL
+Trevor Lawrence,JAC,Pass Yards,59.5,2025-10-05T14:57:07.540649,NFL
+Trevor Lawrence,JAC,Pass Yards,69.5,2025-10-05T14:57:07.540654,NFL
+Trevor Lawrence,JAC,Pass Yards,79.5,2025-10-05T14:57:07.540658,NFL
+Trevor Lawrence,JAC,Pass Yards,89.5,2025-10-05T14:57:07.540662,NFL
+Trevor Lawrence,JAC,Pass Yards,42.5,2025-10-05T14:57:07.540667,NFL
+Trevor Lawrence,JAC,Rush Yards,0.5,2025-10-05T14:57:07.540671,NFL
+Trevor Lawrence,JAC,Rush Yards,4.5,2025-10-05T14:57:07.540674,NFL
+Trevor Lawrence,JAC,Rush Yards,9.5,2025-10-05T14:57:07.540679,NFL
+Travis Etienne,JAC,Receiving Yards,4.5,2025-10-05T14:57:07.540684,NFL
+Travis Etienne,JAC,Receiving Yards,9.5,2025-10-05T14:57:07.540690,NFL
+Travis Etienne,JAC,Rush Yards,9.5,2025-10-05T14:57:07.540696,NFL
+Travis Etienne,JAC,Rush Yards,19.5,2025-10-05T14:57:07.540700,NFL
+Travis Etienne,JAC,Rush Yards,24.5,2025-10-05T14:57:07.540704,NFL
+Travis Etienne,JAC,Rush Yards,29.5,2025-10-05T14:57:07.540709,NFL
+Travis Etienne,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.540713,NFL
+Travis Etienne,JAC,Receiving Yards,0.5,2025-10-05T14:57:07.540718,NFL
+Travis Etienne,JAC,Rush Yards,14.5,2025-10-05T14:57:07.540723,NFL
+Trevor Lawrence,JAC,Pass Yards,74.5,2025-10-05T14:57:07.540735,NFL
+Trevor Lawrence,JAC,Pass Yards,99.5,2025-10-05T14:57:07.540739,NFL
+Trevor Lawrence,JAC,Pass Yards,124.5,2025-10-05T14:57:07.540744,NFL
+Trevor Lawrence,JAC,Pass Yards,149.5,2025-10-05T14:57:07.540749,NFL
+Trevor Lawrence,JAC,Pass Yards,100.5,2025-10-05T14:57:07.540761,NFL
+Trevor Lawrence,JAC,Rush Yards,3.5,2025-10-05T14:57:07.540766,NFL
+Trevor Lawrence,JAC,Rush Yards,9.5,2025-10-05T14:57:07.540770,NFL
+Trevor Lawrence,JAC,Rush Yards,14.5,2025-10-05T14:57:07.540774,NFL
+Travis Etienne,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.540778,NFL
+Travis Etienne,JAC,Rush Yards,32.5,2025-10-05T14:57:07.540784,NFL
+Travis Etienne,JAC,Rush Yards,24.5,2025-10-05T14:57:07.540788,NFL
+Travis Etienne,JAC,Rush Yards,19.5,2025-10-05T14:57:07.540792,NFL
+Travis Etienne,JAC,Rush Yards,44.5,2025-10-05T14:57:07.540796,NFL
+Travis Etienne,JAC,Rush Yards,49.5,2025-10-05T14:57:07.540800,NFL
+Travis Etienne,JAC,Receiving Yards,4.5,2025-10-05T14:57:07.540804,NFL
+Travis Etienne,JAC,Receiving Yards,9.5,2025-10-05T14:57:07.540810,NFL
+Travis Etienne,JAC,Receiving Yards,14.5,2025-10-05T14:57:07.540816,NFL
+Travis Kelce,KC,Receiving Yards,4.5,2025-10-05T14:57:07.540829,NFL
+Travis Kelce,KC,Receiving Yards,14.5,2025-10-05T14:57:07.540835,NFL
+Travis Kelce,KC,Receiving Yards,19.5,2025-10-05T14:57:07.540840,NFL
+Travis Kelce,KC,Receiving Yards,9.5,2025-10-05T14:57:07.540845,NFL
+Travis Kelce,KC,Receiving Yards,24.5,2025-10-05T14:57:07.540851,NFL
+Travis Kelce,KC,Receiving Yards,6.5,2025-10-05T14:57:07.540856,NFL
+Brian Thomas,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.540862,NFL
+Brian Thomas,JAC,Longest Reception,22.5,2025-10-05T14:57:07.540867,NFL
+Brian Thomas,JAC,Receiving Yards,39.5,2025-10-05T14:57:07.540873,NFL
+Brian Thomas,JAC,Receiving Yards,49.5,2025-10-05T14:57:07.540878,NFL
+Brian Thomas,JAC,Receiving Yards,79.5,2025-10-05T14:57:07.540884,NFL
+Brian Thomas,JAC,Receiving Yards,99.5,2025-10-05T14:57:07.540889,NFL
+Brian Thomas,JAC,Receiving Yards,64.5,2025-10-05T14:57:07.540895,NFL
+Brian Thomas,JAC,Longest Reception,29.5,2025-10-05T14:57:07.540901,NFL
+Brian Thomas,JAC,Longest Reception,34.5,2025-10-05T14:57:07.540907,NFL
+Brian Thomas,JAC,Longest Reception,19.5,2025-10-05T14:57:07.540914,NFL
+Brian Thomas,JAC,Longest Reception,14.5,2025-10-05T14:57:07.540920,NFL
+Brian Thomas,JAC,Receiving Yards,89.5,2025-10-05T14:57:07.540926,NFL
+Brian Thomas,JAC,Receiving Yards,56.5,2025-10-05T14:57:07.540932,NFL
+Brian Thomas,JAC,Receptions,4.5,2025-10-05T14:57:07.540937,NFL
+Brian Thomas,JAC,Receptions,5.5,2025-10-05T14:57:07.540941,NFL
+Brian Thomas,JAC,Receptions,6.5,2025-10-05T14:57:07.540946,NFL
+Brian Thomas,JAC,Receptions,7.5,2025-10-05T14:57:07.540950,NFL
+Brian Thomas,JAC,Receptions,3.5,2025-10-05T14:57:07.540954,NFL
+Brian Thomas,JAC,Quarters with 5+ Receiving Yards,3.5,2025-10-05T14:57:07.540979,NFL
+Brian Thomas,JAC,Halves with 25+ Receiving Yards,1.5,2025-10-05T14:57:07.540991,NFL
+Xavier Worthy,KC,Receiving Yards,4.5,2025-10-05T14:57:07.541003,NFL
+Xavier Worthy,KC,Receiving Yards,19.5,2025-10-05T14:57:07.541010,NFL
+Xavier Worthy,KC,Receiving Yards,14.5,2025-10-05T14:57:07.541015,NFL
+Xavier Worthy,KC,Receiving Yards,24.5,2025-10-05T14:57:07.541020,NFL
+Xavier Worthy,KC,Receiving Yards,29.5,2025-10-05T14:57:07.541026,NFL
+Xavier Worthy,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541031,NFL
+Xavier Worthy,KC,Receiving Yards,10.5,2025-10-05T14:57:07.541035,NFL
+Brian Thomas,JAC,Receiving Yards,4.5,2025-10-05T14:57:07.541041,NFL
+Brian Thomas,JAC,Receiving Yards,19.5,2025-10-05T14:57:07.541046,NFL
+Brian Thomas,JAC,Receiving Yards,24.5,2025-10-05T14:57:07.541051,NFL
+Brian Thomas,JAC,Receiving Yards,14.5,2025-10-05T14:57:07.541057,NFL
+Brian Thomas,JAC,Receiving Yards,29.5,2025-10-05T14:57:07.541063,NFL
+Brian Thomas,JAC,Receiving Yards,9.5,2025-10-05T14:57:07.541068,NFL
+Brian Thomas,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541073,NFL
+Arik Armstead,JAC,Sacks,0.25,2025-10-05T14:57:07.541079,NFL
+Arik Armstead,JAC,Sacks,0.5,2025-10-05T14:57:07.541082,NFL
+JuJu Smith-Schuster,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541086,NFL
+JuJu Smith-Schuster,KC,Longest Reception,14.5,2025-10-05T14:57:07.541091,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,27.5,2025-10-05T14:57:07.541097,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,39.5,2025-10-05T14:57:07.541103,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,49.5,2025-10-05T14:57:07.541109,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,64.5,2025-10-05T14:57:07.541114,NFL
+JuJu Smith-Schuster,KC,Longest Reception,19.5,2025-10-05T14:57:07.541119,NFL
+JuJu Smith-Schuster,KC,Longest Reception,24.5,2025-10-05T14:57:07.541126,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,14.5,2025-10-05T14:57:07.541132,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,59.5,2025-10-05T14:57:07.541137,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,19.5,2025-10-05T14:57:07.541143,NFL
+JuJu Smith-Schuster,KC,Receptions,2.5,2025-10-05T14:57:07.541149,NFL
+JuJu Smith-Schuster,KC,Receptions,3.5,2025-10-05T14:57:07.541153,NFL
+JuJu Smith-Schuster,KC,Receptions,4.5,2025-10-05T14:57:07.541157,NFL
+JuJu Smith-Schuster,KC,Longest Reception,9.5,2025-10-05T14:57:07.541161,NFL
+JuJu Smith-Schuster,KC,Receptions,5.5,2025-10-05T14:57:07.541167,NFL
+JuJu Smith-Schuster,KC,Receptions,1.5,2025-10-05T14:57:07.541172,NFL
+Brian Thomas,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541176,NFL
+Brian Thomas,JAC,Receiving Yards,49.5,2025-10-05T14:57:07.541181,NFL
+Brian Thomas,JAC,Receiving Yards,39.5,2025-10-05T14:57:07.541187,NFL
+Brian Thomas,JAC,Receiving Yards,14.5,2025-10-05T14:57:07.541193,NFL
+Brian Thomas,JAC,Receiving Yards,9.5,2025-10-05T14:57:07.541198,NFL
+Brian Thomas,JAC,Receiving Yards,25.5,2025-10-05T14:57:07.541204,NFL
+Brenton Strange,JAC,Longest Reception,15.5,2025-10-05T14:57:07.541218,NFL
+Brenton Strange,JAC,Receiving Yards,24.5,2025-10-05T14:57:07.541225,NFL
+Brenton Strange,JAC,Receiving Yards,49.5,2025-10-05T14:57:07.541231,NFL
+Brenton Strange,JAC,Receiving Yards,64.5,2025-10-05T14:57:07.541236,NFL
+Brenton Strange,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541242,NFL
+Brenton Strange,JAC,Receiving Yards,33.5,2025-10-05T14:57:07.541247,NFL
+Brenton Strange,JAC,Receiving Yards,39.5,2025-10-05T14:57:07.541253,NFL
+Brenton Strange,JAC,Longest Reception,19.5,2025-10-05T14:57:07.541258,NFL
+Brenton Strange,JAC,Longest Reception,24.5,2025-10-05T14:57:07.541265,NFL
+Brenton Strange,JAC,Longest Reception,14.5,2025-10-05T14:57:07.541271,NFL
+Brenton Strange,JAC,Receptions,3.5,2025-10-05T14:57:07.541278,NFL
+Brenton Strange,JAC,Receiving Yards,19.5,2025-10-05T14:57:07.541282,NFL
+Brenton Strange,JAC,Receiving Yards,29.5,2025-10-05T14:57:07.541288,NFL
+Brenton Strange,JAC,Receptions,4.5,2025-10-05T14:57:07.541293,NFL
+Brenton Strange,JAC,Receptions,5.5,2025-10-05T14:57:07.541297,NFL
+Brenton Strange,JAC,Receptions,6.5,2025-10-05T14:57:07.541301,NFL
+Brenton Strange,JAC,Receptions,2.5,2025-10-05T14:57:07.541305,NFL
+Brenton Strange,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541316,NFL
+Brenton Strange,JAC,Receiving Yards,24.5,2025-10-05T14:57:07.541322,NFL
+Brenton Strange,JAC,Receiving Yards,15.5,2025-10-05T14:57:07.541327,NFL
+Brenton Strange,JAC,Receiving Yards,29.5,2025-10-05T14:57:07.541333,NFL
+Brenton Strange,JAC,Receiving Yards,9.5,2025-10-05T14:57:07.541338,NFL
+Brenton Strange,JAC,Receiving Yards,4.5,2025-10-05T14:57:07.541344,NFL
+Kareem Hunt,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541350,NFL
+Kareem Hunt,KC,Longest Reception,6.5,2025-10-05T14:57:07.541355,NFL
+Kareem Hunt,KC,Receiving Yards,24.5,2025-10-05T14:57:07.541361,NFL
+Kareem Hunt,KC,Receiving Yards,39.5,2025-10-05T14:57:07.541367,NFL
+Kareem Hunt,KC,Rush Yards,39.5,2025-10-05T14:57:07.541373,NFL
+Kareem Hunt,KC,Rush Yards,49.5,2025-10-05T14:57:07.541377,NFL
+Kareem Hunt,KC,Receiving Yards,7.5,2025-10-05T14:57:07.541381,NFL
+Kareem Hunt,KC,Rush Yards,28.5,2025-10-05T14:57:07.541387,NFL
+Kareem Hunt,KC,Rush Yards,24.5,2025-10-05T14:57:07.541398,NFL
+Kareem Hunt,KC,Longest Rush,14.5,2025-10-05T14:57:07.541403,NFL
+Kareem Hunt,KC,Longest Rush,19.5,2025-10-05T14:57:07.541408,NFL
+Kareem Hunt,KC,Rush Yards,19.5,2025-10-05T14:57:07.541413,NFL
+Kareem Hunt,KC,Rush Yards,44.5,2025-10-05T14:57:07.541417,NFL
+Kareem Hunt,KC,Rush Yards,34.5,2025-10-05T14:57:07.541421,NFL
+Kareem Hunt,KC,Rush Attempts,8.5,2025-10-05T14:57:07.541460,NFL
+Kareem Hunt,KC,Rush Yards,14.5,2025-10-05T14:57:07.541466,NFL
+Kareem Hunt,KC,Rush Attempts,9.5,2025-10-05T14:57:07.541470,NFL
+Kareem Hunt,KC,Rush Attempts,6.5,2025-10-05T14:57:07.541475,NFL
+Kareem Hunt,KC,Rush Attempts,11.5,2025-10-05T14:57:07.541480,NFL
+Kareem Hunt,KC,Rush Attempts,7.5,2025-10-05T14:57:07.541484,NFL
+Kareem Hunt,KC,Halves with 25+ Rush Yards,1.5,2025-10-05T14:57:07.541489,NFL
+Kareem Hunt,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541500,NFL
+Kareem Hunt,KC,Rush Yards,11.5,2025-10-05T14:57:07.541504,NFL
+Kareem Hunt,KC,Rush Yards,19.5,2025-10-05T14:57:07.541509,NFL
+Kareem Hunt,KC,Rush Yards,24.5,2025-10-05T14:57:07.541513,NFL
+Kareem Hunt,KC,Rush Yards,4.5,2025-10-05T14:57:07.541517,NFL
+Kareem Hunt,KC,Rush Yards,9.5,2025-10-05T14:57:07.541521,NFL
+Kareem Hunt,KC,Receiving Yards,4.5,2025-10-05T14:57:07.541525,NFL
+Kareem Hunt,KC,Receiving Yards,9.5,2025-10-05T14:57:07.541531,NFL
+Kareem Hunt,KC,Rush Yards,9.5,2025-10-05T14:57:07.541536,NFL
+Kareem Hunt,KC,Rush Yards,14.5,2025-10-05T14:57:07.541540,NFL
+Kareem Hunt,KC,Rush Yards,19.5,2025-10-05T14:57:07.541544,NFL
+Kareem Hunt,KC,Rush Yards,3.5,2025-10-05T14:57:07.541549,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,24.5,2025-10-05T14:57:07.541554,NFL
+JuJu Smith-Schuster,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541560,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,19.5,2025-10-05T14:57:07.541565,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,12.5,2025-10-05T14:57:07.541570,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,4.5,2025-10-05T14:57:07.541576,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,9.5,2025-10-05T14:57:07.541581,NFL
+Parker Washington,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541587,NFL
+Parker Washington,JAC,Longest Reception,10.5,2025-10-05T14:57:07.541591,NFL
+Parker Washington,JAC,Receiving Yards,16.5,2025-10-05T14:57:07.541598,NFL
+Parker Washington,JAC,Receiving Yards,39.5,2025-10-05T14:57:07.541604,NFL
+Parker Washington,JAC,Receiving Yards,49.5,2025-10-05T14:57:07.541610,NFL
+Parker Washington,JAC,Receiving Yards,29.5,2025-10-05T14:57:07.541616,NFL
+Parker Washington,JAC,Receiving Yards,59.5,2025-10-05T14:57:07.541622,NFL
+Parker Washington,JAC,Receptions,3.5,2025-10-05T14:57:07.541627,NFL
+Parker Washington,JAC,Receptions,4.5,2025-10-05T14:57:07.541632,NFL
+Parker Washington,JAC,Receiving Yards,9.5,2025-10-05T14:57:07.541636,NFL
+Parker Washington,JAC,Longest Reception,9.5,2025-10-05T14:57:07.541642,NFL
+Parker Washington,JAC,Longest Reception,19.5,2025-10-05T14:57:07.541647,NFL
+Parker Washington,JAC,Longest Reception,24.5,2025-10-05T14:57:07.541653,NFL
+Parker Washington,JAC,Receptions,2.5,2025-10-05T14:57:07.541659,NFL
+Parker Washington,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541664,NFL
+Parker Washington,JAC,Receiving Yards,5.5,2025-10-05T14:57:07.541668,NFL
+Parker Washington,JAC,Receiving Yards,14.5,2025-10-05T14:57:07.541674,NFL
+Parker Washington,JAC,Receiving Yards,9.5,2025-10-05T14:57:07.541684,NFL
+Hollywood Brown,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541689,NFL
+Hollywood Brown,KC,Longest Reception,16.5,2025-10-05T14:57:07.541694,NFL
+Hollywood Brown,KC,Receiving Yards,35.5,2025-10-05T14:57:07.541701,NFL
+Hollywood Brown,KC,Receiving Yards,24.5,2025-10-05T14:57:07.541706,NFL
+Hollywood Brown,KC,Receiving Yards,49.5,2025-10-05T14:57:07.541712,NFL
+Hollywood Brown,KC,Receiving Yards,64.5,2025-10-05T14:57:07.541717,NFL
+Hollywood Brown,KC,Receiving Yards,79.5,2025-10-05T14:57:07.541723,NFL
+Hollywood Brown,KC,Longest Reception,24.5,2025-10-05T14:57:07.541728,NFL
+Hollywood Brown,KC,Longest Reception,19.5,2025-10-05T14:57:07.541734,NFL
+Hollywood Brown,KC,Longest Reception,14.5,2025-10-05T14:57:07.541740,NFL
+Hollywood Brown,KC,Receiving Yards,59.5,2025-10-05T14:57:07.541746,NFL
+Hollywood Brown,KC,Receiving Yards,29.5,2025-10-05T14:57:07.541752,NFL
+Hollywood Brown,KC,Receiving Yards,19.5,2025-10-05T14:57:07.541757,NFL
+Hollywood Brown,KC,Receptions,3.5,2025-10-05T14:57:07.541762,NFL
+Hollywood Brown,KC,Receptions,5.5,2025-10-05T14:57:07.541766,NFL
+Hollywood Brown,KC,Receptions,6.5,2025-10-05T14:57:07.541770,NFL
+Hollywood Brown,KC,Receptions,2.5,2025-10-05T14:57:07.541774,NFL
+Hollywood Brown,KC,Receptions,4.0,2025-10-05T14:57:07.541779,NFL
+Hollywood Brown,KC,Halves with 25+ Receiving Yards,1.5,2025-10-05T14:57:07.541790,NFL
+Hollywood Brown,KC,Receiving Yards,24.5,2025-10-05T14:57:07.541802,NFL
+Hollywood Brown,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541808,NFL
+Hollywood Brown,KC,Receiving Yards,18.5,2025-10-05T14:57:07.541814,NFL
+Hollywood Brown,KC,Receiving Yards,29.5,2025-10-05T14:57:07.541821,NFL
+Hollywood Brown,KC,Receiving Yards,9.5,2025-10-05T14:57:07.541827,NFL
+Hollywood Brown,KC,Receiving Yards,4.5,2025-10-05T14:57:07.541832,NFL
+Brashard Smith,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541838,NFL
+Tyquan Thornton,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541842,NFL
+Tyquan Thornton,KC,Receiving Yards,13.5,2025-10-05T14:57:07.541847,NFL
+Tyquan Thornton,KC,Receiving Yards,24.5,2025-10-05T14:57:07.541855,NFL
+Tyquan Thornton,KC,Receiving Yards,39.5,2025-10-05T14:57:07.541862,NFL
+Tyquan Thornton,KC,Receiving Yards,49.5,2025-10-05T14:57:07.541868,NFL
+Tyquan Thornton,KC,Receiving Yards,64.5,2025-10-05T14:57:07.541875,NFL
+Tyquan Thornton,KC,Receptions,1.5,2025-10-05T14:57:07.541881,NFL
+Tyquan Thornton,KC,Receiving Yards,4.5,2025-10-05T14:57:07.541892,NFL
+Tyquan Thornton,KC,Receiving Yards,9.5,2025-10-05T14:57:07.541899,NFL
+Tyquan Thornton,KC,Receptions,2.5,2025-10-05T14:57:07.541905,NFL
+Tyquan Thornton,KC,Receptions,0.5,2025-10-05T14:57:07.541910,NFL
+Bhayshul Tuten,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541915,NFL
+Bhayshul Tuten,JAC,Rush Yards,20.5,2025-10-05T14:57:07.541920,NFL
+Bhayshul Tuten,JAC,Rush Yards,39.5,2025-10-05T14:57:07.541929,NFL
+Bhayshul Tuten,JAC,Rush Yards,24.5,2025-10-05T14:57:07.541934,NFL
+Bhayshul Tuten,JAC,Longest Rush,9.5,2025-10-05T14:57:07.541939,NFL
+Bhayshul Tuten,JAC,Longest Rush,14.5,2025-10-05T14:57:07.541944,NFL
+Bhayshul Tuten,JAC,Rush Yards,29.5,2025-10-05T14:57:07.541949,NFL
+Bhayshul Tuten,JAC,Rush Yards,9.5,2025-10-05T14:57:07.541953,NFL
+Bhayshul Tuten,JAC,Rush Yards,49.5,2025-10-05T14:57:07.541958,NFL
+Bhayshul Tuten,JAC,Rush Yards,14.5,2025-10-05T14:57:07.541963,NFL
+Dyami Brown,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.541967,NFL
+Dyami Brown,JAC,Longest Reception,15.5,2025-10-05T14:57:07.541973,NFL
+Dyami Brown,JAC,Receiving Yards,49.5,2025-10-05T14:57:07.541981,NFL
+Dyami Brown,JAC,Receiving Yards,39.5,2025-10-05T14:57:07.541986,NFL
+Dyami Brown,JAC,Receiving Yards,64.5,2025-10-05T14:57:07.541993,NFL
+Dyami Brown,JAC,Receiving Yards,28.5,2025-10-05T14:57:07.541998,NFL
+Dyami Brown,JAC,Receiving Yards,24.5,2025-10-05T14:57:07.542004,NFL
+Dyami Brown,JAC,Receiving Yards,59.5,2025-10-05T14:57:07.542010,NFL
+Dyami Brown,JAC,Receiving Yards,19.5,2025-10-05T14:57:07.542016,NFL
+Dyami Brown,JAC,Receiving Yards,14.5,2025-10-05T14:57:07.542022,NFL
+Dyami Brown,JAC,Receptions,3.5,2025-10-05T14:57:07.542027,NFL
+Dyami Brown,JAC,Receptions,4.5,2025-10-05T14:57:07.542032,NFL
+Dyami Brown,JAC,Receptions,5.5,2025-10-05T14:57:07.542036,NFL
+Dyami Brown,JAC,Receptions,1.5,2025-10-05T14:57:07.542041,NFL
+Dyami Brown,JAC,Receptions,2.5,2025-10-05T14:57:07.542046,NFL
+Dyami Brown,JAC,Longest Reception,9.5,2025-10-05T14:57:07.542050,NFL
+Dyami Brown,JAC,Longest Reception,14.5,2025-10-05T14:57:07.542056,NFL
+Dyami Brown,JAC,Longest Reception,19.5,2025-10-05T14:57:07.542062,NFL
+Dyami Brown,JAC,Longest Reception,24.5,2025-10-05T14:57:07.542068,NFL
+Travis Hunter,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.542075,NFL
+Travis Hunter,JAC,Longest Reception,14.5,2025-10-05T14:57:07.542080,NFL
+Travis Hunter,JAC,Receiving Yards,26.5,2025-10-05T14:57:07.542086,NFL
+Travis Hunter,JAC,Receptions,2.5,2025-10-05T14:57:07.542092,NFL
+Travis Hunter,JAC,Receiving Yards,39.5,2025-10-05T14:57:07.542096,NFL
+Travis Hunter,JAC,Receiving Yards,49.5,2025-10-05T14:57:07.542102,NFL
+Travis Hunter,JAC,Receiving Yards,59.5,2025-10-05T14:57:07.542107,NFL
+Travis Hunter,JAC,Receiving Yards,14.5,2025-10-05T14:57:07.542112,NFL
+Travis Hunter,JAC,Receiving Yards,19.5,2025-10-05T14:57:07.542118,NFL
+Travis Hunter,JAC,Receptions,3.5,2025-10-05T14:57:07.542124,NFL
+Travis Hunter,JAC,Receptions,4.5,2025-10-05T14:57:07.542128,NFL
+Travis Hunter,JAC,Receptions,5.5,2025-10-05T14:57:07.542132,NFL
+Travis Hunter,JAC,Receptions,1.5,2025-10-05T14:57:07.542137,NFL
+Travis Hunter,JAC,Longest Reception,9.5,2025-10-05T14:57:07.542141,NFL
+Travis Hunter,JAC,Longest Reception,19.5,2025-10-05T14:57:07.542147,NFL
+Travis Hunter,JAC,Longest Reception,24.5,2025-10-05T14:57:07.542154,NFL
+Travis Hunter,JAC,Receptions,3.0,2025-10-05T14:57:07.542160,NFL
+Hollywood Brown,KC,Receiving Yards,14.5,2025-10-05T14:57:07.542172,NFL
+Hollywood Brown,KC,Receiving Yards,9.5,2025-10-05T14:57:07.542177,NFL
+Hollywood Brown,KC,Receiving Yards,19.5,2025-10-05T14:57:07.542183,NFL
+Hollywood Brown,KC,Receiving Yards,24.5,2025-10-05T14:57:07.542188,NFL
+Hollywood Brown,KC,Receiving Yards,4.5,2025-10-05T14:57:07.542194,NFL
+Travis Hunter,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.542200,NFL
+Travis Hunter,JAC,Receiving Yards,24.5,2025-10-05T14:57:07.542205,NFL
+Travis Hunter,JAC,Receiving Yards,19.5,2025-10-05T14:57:07.542210,NFL
+Travis Hunter,JAC,Receiving Yards,4.5,2025-10-05T14:57:07.542215,NFL
+Travis Hunter,JAC,Receiving Yards,9.5,2025-10-05T14:57:07.542221,NFL
+Travis Hunter,JAC,Receiving Yards,11.5,2025-10-05T14:57:07.542227,NFL
+Drue Tranquill,KC,Sacks,0.25,2025-10-05T14:57:07.542233,NFL
+Brenton Strange,JAC,Receiving Yards,9.5,2025-10-05T14:57:07.542236,NFL
+Brenton Strange,JAC,Receiving Yards,14.5,2025-10-05T14:57:07.542242,NFL
+Brenton Strange,JAC,Receiving Yards,19.5,2025-10-05T14:57:07.542247,NFL
+Brenton Strange,JAC,Receiving Yards,24.5,2025-10-05T14:57:07.542252,NFL
+Brenton Strange,JAC,Receiving Yards,4.5,2025-10-05T14:57:07.542258,NFL
+Parker Washington,JAC,Receiving Yards,4.5,2025-10-05T14:57:07.542263,NFL
+Parker Washington,JAC,Receiving Yards,0.5,2025-10-05T14:57:07.542276,NFL
+Parker Washington,JAC,Receiving Yards,9.5,2025-10-05T14:57:07.542282,NFL
+Parker Washington,JAC,Receiving Yards,14.5,2025-10-05T14:57:07.542288,NFL
+Travis Hunter,JAC,Receiving Yards,0.5,2025-10-05T14:57:07.542294,NFL
+Travis Hunter,JAC,Receiving Yards,9.5,2025-10-05T14:57:07.542300,NFL
+Travis Hunter,JAC,Receiving Yards,4.5,2025-10-05T14:57:07.542305,NFL
+Travis Hunter,JAC,Receiving Yards,14.5,2025-10-05T14:57:07.542311,NFL
+Travis Hunter,JAC,Receiving Yards,19.5,2025-10-05T14:57:07.542316,NFL
+Emmanuel Ogbah,JAC,Sacks,0.25,2025-10-05T14:57:07.542323,NFL
+Emmanuel Ogbah,JAC,Sacks,0.5,2025-10-05T14:57:07.542325,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,9.5,2025-10-05T14:57:07.542329,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,4.5,2025-10-05T14:57:07.542335,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,14.5,2025-10-05T14:57:07.542341,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,19.5,2025-10-05T14:57:07.542353,NFL
+JuJu Smith-Schuster,KC,Receiving Yards,0.5,2025-10-05T14:57:07.542360,NFL
+Noah Gray,KC,Receiving Yards,4.5,2025-10-05T14:57:07.542365,NFL
+Noah Gray,KC,Receiving Yards,9.5,2025-10-05T14:57:07.542371,NFL
+Noah Gray,KC,Receiving Yards,14.5,2025-10-05T14:57:07.542376,NFL
+Dyami Brown,JAC,Receiving Yards,9.5,2025-10-05T14:57:07.542382,NFL
+Dyami Brown,JAC,Receiving Yards,14.5,2025-10-05T14:57:07.542387,NFL
+Dyami Brown,JAC,Receiving Yards,4.5,2025-10-05T14:57:07.542392,NFL
+Dyami Brown,JAC,Receiving Yards,19.5,2025-10-05T14:57:07.542398,NFL
+Foyesade Oluokun,JAC,Sacks,0.5,2025-10-05T14:57:07.542403,NFL
+Devin Lloyd,JAC,Sacks,0.5,2025-10-05T14:57:07.542414,NFL
+Tim Patrick,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.542420,NFL
+Tyquan Thornton,KC,Receiving Yards,4.5,2025-10-05T14:57:07.542425,NFL
+Tyquan Thornton,KC,Receiving Yards,9.5,2025-10-05T14:57:07.542431,NFL
+Tyquan Thornton,KC,Receiving Yards,14.5,2025-10-05T14:57:07.542436,NFL
+Tyquan Thornton,KC,Receiving Yards,19.5,2025-10-05T14:57:07.542442,NFL
+Tyquan Thornton,KC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.542447,NFL
+Tyquan Thornton,KC,Receiving Yards,24.5,2025-10-05T14:57:07.542453,NFL
+Dyami Brown,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.542459,NFL
+Dyami Brown,JAC,Receiving Yards,4.5,2025-10-05T14:57:07.542463,NFL
+Dyami Brown,JAC,Receiving Yards,9.5,2025-10-05T14:57:07.542469,NFL
+Dyami Brown,JAC,Receiving Yards,11.5,2025-10-05T14:57:07.542475,NFL
+Dyami Brown,JAC,Receiving Yards,19.5,2025-10-05T14:57:07.542480,NFL
+Dyami Brown,JAC,Receiving Yards,24.5,2025-10-05T14:57:07.542486,NFL
+Bhayshul Tuten,JAC,Rush Yards,4.5,2025-10-05T14:57:07.542491,NFL
+Bhayshul Tuten,JAC,Rush Yards,14.5,2025-10-05T14:57:07.542495,NFL
+Bhayshul Tuten,JAC,Rush+Rec TDs,0.5,2025-10-05T14:57:07.542500,NFL
+Dawuane Smoot,JAC,Sacks,0.5,2025-10-05T14:57:07.542505,NFL
+Charles Omenihu,KC,Sacks,0.25,2025-10-05T14:57:07.542509,NFL
+Charles Omenihu,KC,Sacks,0.5,2025-10-05T14:57:07.542512,NFL
+Harrison Butker + Cam Little,KC/JAC,FG Made (Combo),3.5,2025-10-05T14:57:07.542515,NFL
+Harrison Butker + Cam Little,KC/JAC,Longest FG Made Yds (Combo),50.5,2025-10-05T14:57:07.542521,NFL
+Harrison Butker + Cam Little,KC/JAC,Shortest FG Made Yds (Combo),27.5,2025-10-05T14:57:07.542532,NFL
+Harrison Butker + Cam Little,KC/JAC,FG Made (Combo),2.0,2025-10-05T14:57:07.542555,NFL
+Harrison Butker + Cam Little,KC/JAC,FG Made (Combo),0.5,2025-10-05T14:57:07.542562,NFL
+Xavier Worthy + Brian Thomas,KC/JAC,Receiving Yards (Combo),117.5,2025-10-05T14:57:07.542568,NFL
+Travis Kelce + Travis Hunter,KC/JAC,Rush+Rec TDs (Combo),0.5,2025-10-05T14:57:07.542576,NFL
+Hollywood Brown + Brian Thomas,KC/JAC,Rush+Rec TDs (Combo),0.5,2025-10-05T14:57:07.542584,NFL
+Xavier Worthy + Travis Hunter,KC/JAC,Rush+Rec TDs (Combo),0.5,2025-10-05T14:57:07.542591,NFL
