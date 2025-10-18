@@ -2,7 +2,7 @@
 
 ![Tests](https://github.com/Jeanthedon/-6-parlay-lock/workflows/Automated%20Testing/badge.svg)
 ![Docs](https://github.com/Jeanthedon/-6-parlay-lock/workflows/Deploy%20Documentation/badge.svg)
-![Python](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11-blue)
+![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
 ![Grade](https://img.shields.io/badge/grade-A%2B-brightgreen)
 ![Tests](https://img.shields.io/badge/tests-22%2F22%20passing-success)
 
