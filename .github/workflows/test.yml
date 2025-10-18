@@ -46,6 +46,8 @@ jobs:
                   ls -la run_tests.py
 
             - name: Run test suite
+              env:
+                  PYTHONPATH: ${{ github.workspace }}
               run: |
                   python3 run_tests.py
 
