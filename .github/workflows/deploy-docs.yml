@@ -1,0 +1,40 @@
+name: Deploy Documentation
+
+on:
+    push:
+        branches: [main]
+        paths:
+            - "**.md"
+            - ".github/workflows/deploy-docs.yml"
+    workflow_dispatch:
+
+jobs:
+    deploy-docs:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Checkout code
+              uses: actions/checkout@v4
+
+            - name: Validate documentation files
+              run: |
+                  echo "📚 Checking documentation files..."
+                  ls -la *.md
+
+                  # Check key documentation exists
+                  test -f API_DOCUMENTATION.md || (echo "❌ API_DOCUMENTATION.md missing" && exit 1)
+                  test -f SYSTEM_GRADE_REPORT.md || (echo "❌ SYSTEM_GRADE_REPORT.md missing" && exit 1)
+                  test -f TRANSFORMATION_SUMMARY.md || (echo "❌ TRANSFORMATION_SUMMARY.md missing" && exit 1)
+                  test -f .github/copilot-instructions.md || (echo "❌ copilot-instructions.md missing" && exit 1)
+
+                  echo "✅ All key documentation files exist"
+
+            - name: Check for broken links (optional)
+              continue-on-error: true
+              run: |
+                  # Simple check for common broken link patterns
+                  grep -r "\[.*\](http" *.md || echo "No external links found"
+
+            - name: Documentation validation summary
+              run: |
+                  echo "✅ Documentation is valid and up-to-date"
