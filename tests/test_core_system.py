@@ -21,9 +21,7 @@ class TestOptimizedSixParlaySystem(unittest.TestCase):
     def setUp(self):
         """Set up test fixtures"""
         self.system = OptimizedSixParlaySystem(
-            use_advanced_risk=False,
-            use_bias_tracker=False,
-            use_mandatory_checks=False
+            use_advanced_risk=False
         )
 
     def test_system_initialization(self):
@@ -202,9 +200,7 @@ class TestDataLoading(unittest.TestCase):
     def setUp(self):
         """Set up test fixtures"""
         self.system = OptimizedSixParlaySystem(
-            use_advanced_risk=False,
-            use_bias_tracker=False,
-            use_mandatory_checks=False
+            use_advanced_risk=False
         )
 
     def test_load_data_with_valid_csv(self):
