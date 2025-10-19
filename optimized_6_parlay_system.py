@@ -767,6 +767,56 @@ class OptimizedSixParlaySystem:
                     df = self.quiz_calibrator.apply_calibration_to_props(df)
                 except Exception as e:
                     print(f"⚠️  Quiz calibration skipped: {e}")
+            
+            # Apply historical game data calibration (system self-testing)
+            try:
+                historical_cal_path = "data/override/historical_calibration.json"
+                if os.path.exists(historical_cal_path):
+                    with open(historical_cal_path, 'r') as f:
+                        historical_cal = json.load(f)
+                    
+                    # Normalize stat multipliers to lowercase for matching
+                    stat_multipliers_raw = historical_cal.get('stat_multipliers', {})
+                    stat_multipliers = {k.lower(): v for k, v in stat_multipliers_raw.items()}
+                    
+                    # Create mapping of common market variations to calibrated stats
+                    market_mappings = {
+                        'pass yards': 'passing yards',
+                        'passing yards': 'passing yards',
+                        'rush yards': 'rushing yards',
+                        'rushing yards': 'rushing yards',
+                        'receiving yards': 'receiving yards',
+                        'rec yards': 'receiving yards',
+                        'receptions': 'receptions',
+                        'rec': 'receptions'
+                    }
+                    
+                    applied_count = 0
+                    shown_samples = 0
+                    
+                    for idx in df.index:
+                        market = str(df.loc[idx, 'market']).strip().lower()
+                        
+                        # Try direct match first, then mapping
+                        mapped_market = market_mappings.get(market, market)
+                        
+                        if mapped_market in stat_multipliers:
+                            multiplier = stat_multipliers[mapped_market]['multiplier']
+                            old_conf = df.loc[idx, 'confidence']
+                            new_conf = old_conf * multiplier
+                            df.loc[idx, 'confidence'] = new_conf
+                            level = stat_multipliers[mapped_market]['level']
+                            accuracy = stat_multipliers[mapped_market]['accuracy']
+                            applied_count += 1
+                            
+                            if shown_samples < 3:  # Show first 3 applications
+                                print(f"   📊 Historical: {market} → {multiplier}x ({accuracy:.1f}%, {level})")
+                                shown_samples += 1
+                    
+                    overall_acc = historical_cal.get('overall_accuracy', 0)
+                    print(f"✅ Applied historical calibration: {applied_count} props adjusted (system {overall_acc:.1f}% accurate)")
+            except Exception as e:
+                print(f"⚠️  Historical calibration skipped: {e}")
 
             return df
         except Exception as e:
