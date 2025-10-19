@@ -258,7 +258,7 @@ class HistoricalCalibrationQuiz:
         return predictions
 
     def calculate_accuracy_by_stat(self, predictions: List[Dict]) -> Dict[str, Dict]:
-        """Calculate system accuracy by stat type AND difficulty tier"""
+        """Calculate system accuracy by stat type, difficulty tier, AND context"""
         stats = {}
 
         for pred in predictions:
@@ -274,6 +274,18 @@ class HistoricalCalibrationQuiz:
                         'EASY': {'correct': 0, 'total': 0},
                         'MODERATE': {'correct': 0, 'total': 0},
                         'HARD': {'correct': 0, 'total': 0}
+                    },
+                    'by_context': {
+                        'weather': {
+                            'dome': {'correct': 0, 'total': 0},
+                            'clear': {'correct': 0, 'total': 0},
+                            'rain': {'correct': 0, 'total': 0},
+                            'snow': {'correct': 0, 'total': 0}
+                        },
+                        'location': {
+                            'home': {'correct': 0, 'total': 0},
+                            'away': {'correct': 0, 'total': 0}
+                        }
                     }
                 }
 
@@ -286,6 +298,33 @@ class HistoricalCalibrationQuiz:
             stats[stat]['by_difficulty'][difficulty]['total'] += 1
             if pred['is_correct']:
                 stats[stat]['by_difficulty'][difficulty]['correct'] += 1
+            
+            # Track by weather context
+            weather = pred.get('weather', 'Unknown').lower()
+            if 'dome' in weather or 'indoor' in weather:
+                weather_key = 'dome'
+            elif 'rain' in weather or 'wet' in weather:
+                weather_key = 'rain'
+            elif 'snow' in weather:
+                weather_key = 'snow'
+            else:
+                weather_key = 'clear'
+            
+            if weather_key in stats[stat]['by_context']['weather']:
+                stats[stat]['by_context']['weather'][weather_key]['total'] += 1
+                if pred['is_correct']:
+                    stats[stat]['by_context']['weather'][weather_key]['correct'] += 1
+            
+            # Track by home/away context
+            location = pred.get('home_away', 'Unknown').lower()
+            if 'home' in location:
+                stats[stat]['by_context']['location']['home']['total'] += 1
+                if pred['is_correct']:
+                    stats[stat]['by_context']['location']['home']['correct'] += 1
+            elif 'away' in location:
+                stats[stat]['by_context']['location']['away']['total'] += 1
+                if pred['is_correct']:
+                    stats[stat]['by_context']['location']['away']['correct'] += 1
 
         # Calculate percentages
         for stat, data in stats.items():
@@ -301,6 +340,22 @@ class HistoricalCalibrationQuiz:
                     diff_data['accuracy'] = diff_accuracy
                 else:
                     diff_data['accuracy'] = 0.0
+            
+            # Calculate accuracy by weather
+            for weather_type in ['dome', 'clear', 'rain', 'snow']:
+                weather_data = data['by_context']['weather'][weather_type]
+                if weather_data['total'] > 0:
+                    weather_data['accuracy'] = (weather_data['correct'] / weather_data['total'] * 100)
+                else:
+                    weather_data['accuracy'] = 0.0
+            
+            # Calculate accuracy by location
+            for location in ['home', 'away']:
+                loc_data = data['by_context']['location'][location]
+                if loc_data['total'] > 0:
+                    loc_data['accuracy'] = (loc_data['correct'] / loc_data['total'] * 100)
+                else:
+                    loc_data['accuracy'] = 0.0
 
         return stats
 
@@ -426,6 +481,38 @@ class HistoricalCalibrationQuiz:
         print("   EASY   = Season avg >15% from line (should be 80%+ accurate)")
         print("   MODERATE = Season avg 5-15% from line (target 65-75% accurate)")
         print("   HARD   = Season avg <5% from line (coin flip, ~50% expected)")
+        
+        # Show context insights
+        print("\n🌦️  Context Performance Breakdown:")
+        print("="*90)
+        for stat, data in sorted(accuracy_by_stat.items()):
+            print(f"\n{stat}:")
+            
+            # Weather context
+            weather_ctx = data['by_context']['weather']
+            weather_parts = []
+            if weather_ctx['dome']['total'] > 0:
+                weather_parts.append(f"Dome: {weather_ctx['dome']['accuracy']:.0f}% ({weather_ctx['dome']['correct']}/{weather_ctx['dome']['total']})")
+            if weather_ctx['clear']['total'] > 0:
+                weather_parts.append(f"Clear: {weather_ctx['clear']['accuracy']:.0f}% ({weather_ctx['clear']['correct']}/{weather_ctx['clear']['total']})")
+            if weather_ctx['rain']['total'] > 0:
+                weather_parts.append(f"Rain: {weather_ctx['rain']['accuracy']:.0f}% ({weather_ctx['rain']['correct']}/{weather_ctx['rain']['total']})")
+            
+            if weather_parts:
+                print(f"  Weather: {' | '.join(weather_parts)}")
+            
+            # Location context
+            loc_ctx = data['by_context']['location']
+            loc_parts = []
+            if loc_ctx['home']['total'] > 0:
+                loc_parts.append(f"Home: {loc_ctx['home']['accuracy']:.0f}% ({loc_ctx['home']['correct']}/{loc_ctx['home']['total']})")
+            if loc_ctx['away']['total'] > 0:
+                loc_parts.append(f"Away: {loc_ctx['away']['accuracy']:.0f}% ({loc_ctx['away']['correct']}/{loc_ctx['away']['total']})")
+            
+            if loc_parts:
+                print(f"  Location: {' | '.join(loc_parts)}")
+        
+        print("="*90)
         print()
 
         # Generate and save calibration
