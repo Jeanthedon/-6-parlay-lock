@@ -935,10 +935,13 @@ class OptimizedSixParlaySystem:
     def create_unique_key(self, player: str, market: str, line: float) -> str:
         """
         Create unique identifier for a play
-        Uses only player+market to prevent same player appearing twice in same parlay
-        (even with different lines, same player creates correlation risk)
+        Uses ONLY PLAYER NAME to enforce GLOBAL zero-overlap:
+        Each player can only appear in ONE parlay across the entire system
+        (different markets of same player = correlation risk, not diversification)
+        
+        This prevents: Caleb Williams in both THE CRUSHER and VALUE STACK
         """
-        return f"{player}|{market}"
+        return f"{player}"  # GLOBAL zero-overlap: one player = one parlay only
 
     def select_plays_for_tier(self, available_plays: pd.DataFrame,
                               min_confidence: float,
