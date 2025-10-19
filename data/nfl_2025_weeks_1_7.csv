@@ -1,0 +1,369 @@
+player,stat_type,line,season_avg,actual,opponent,home_away,weather,game_date,week,team,question,correct_answer,distance_from_line
+Patrick Mahomes,Passing Yards,290.1,285.0,316.1,NE,away,rain,2025-09-05,1,KC,Patrick Mahomes Passing Yards OVER 290.1,over,26.0
+Patrick Mahomes,Pass Completions,20.5,24.0,21.7,NE,away,rain,2025-09-05,1,KC,Patrick Mahomes Pass Completions OVER 20.5,over,1.2
+Patrick Mahomes,Pass TDs,1.5,2.1,1.0,NE,away,rain,2025-09-05,1,KC,Patrick Mahomes Pass TDs UNDER 1.5,under,-0.5
+Josh Allen,Passing Yards,306.3,270.0,336.4,DAL,home,clear,2025-09-05,1,BUF,Josh Allen Passing Yards OVER 306.3,over,30.1
+Josh Allen,Pass Completions,23.4,23.0,25.5,DAL,home,clear,2025-09-05,1,BUF,Josh Allen Pass Completions OVER 23.4,over,2.1
+Josh Allen,Pass TDs,0.5,2.3,1.0,DAL,home,clear,2025-09-05,1,BUF,Josh Allen Pass TDs OVER 0.5,over,0.5
+Jalen Hurts,Passing Yards,195.7,245.0,206.1,ATL,home,rain,2025-09-05,1,PHI,Jalen Hurts Passing Yards OVER 195.7,over,10.4
+Jalen Hurts,Pass Completions,20.4,20.0,21.5,ATL,home,rain,2025-09-05,1,PHI,Jalen Hurts Pass Completions OVER 20.4,over,1.1
+Jalen Hurts,Pass TDs,0.5,1.8,0.0,ATL,home,rain,2025-09-05,1,PHI,Jalen Hurts Pass TDs UNDER 0.5,under,-0.5
+Lamar Jackson,Passing Yards,190.2,255.0,208.6,MIA,home,clear,2025-09-05,1,BAL,Lamar Jackson Passing Yards OVER 190.2,over,18.4
+Lamar Jackson,Pass Completions,13.8,21.0,15.3,MIA,home,clear,2025-09-05,1,BAL,Lamar Jackson Pass Completions OVER 13.8,over,1.5
+Lamar Jackson,Pass TDs,1.5,2.0,4.0,MIA,home,clear,2025-09-05,1,BAL,Lamar Jackson Pass TDs OVER 1.5,over,2.5
+Dak Prescott,Passing Yards,333.6,275.0,352.4,CIN,home,dome,2025-09-05,1,DAL,Dak Prescott Passing Yards OVER 333.6,over,18.8
+Dak Prescott,Pass Completions,19.3,24.0,20.8,CIN,home,dome,2025-09-05,1,DAL,Dak Prescott Pass Completions OVER 19.3,over,1.5
+Dak Prescott,Pass TDs,1.5,2.0,3.0,CIN,home,dome,2025-09-05,1,DAL,Dak Prescott Pass TDs OVER 1.5,over,1.5
+Tua Tagovailoa,Passing Yards,351.2,265.0,394.8,NYJ,away,rain,2025-09-05,1,MIA,Tua Tagovailoa Passing Yards OVER 351.2,over,43.6
+Tua Tagovailoa,Pass Completions,14.4,23.0,15.0,NYJ,away,rain,2025-09-05,1,MIA,Tua Tagovailoa Pass Completions OVER 14.4,over,0.6
+Tua Tagovailoa,Pass TDs,1.5,1.9,1.0,NYJ,away,rain,2025-09-05,1,MIA,Tua Tagovailoa Pass TDs UNDER 1.5,under,-0.5
+Derrick Henry,Rushing Yards,119.4,115.0,134.0,CHI,away,dome,2025-09-05,1,BAL,Derrick Henry Rushing Yards OVER 119.4,over,14.6
+Derrick Henry,Rush TDs,0.5,1.2,1.0,CHI,away,dome,2025-09-05,1,BAL,Derrick Henry Rush TDs OVER 0.5,over,0.5
+Christian McCaffrey,Rushing Yards,108.0,95.0,122.3,ARI,home,rain,2025-09-05,1,SF,Christian McCaffrey Rushing Yards OVER 108.0,over,14.3
+Christian McCaffrey,Rush TDs,0.5,0.9,2.0,ARI,home,rain,2025-09-05,1,SF,Christian McCaffrey Rush TDs OVER 0.5,over,1.5
+Christian McCaffrey,Receptions,4.4,5.0,5.0,ARI,home,rain,2025-09-05,1,SF,Christian McCaffrey Receptions OVER 4.4,over,0.6
+Saquon Barkley,Rushing Yards,129.2,105.0,135.4,NYJ,home,clear,2025-09-05,1,PHI,Saquon Barkley Rushing Yards OVER 129.2,over,6.2
+Saquon Barkley,Rush TDs,0.5,1.0,0.0,NYJ,home,clear,2025-09-05,1,PHI,Saquon Barkley Rush TDs UNDER 0.5,under,-0.5
+Saquon Barkley,Receptions,4.8,3.0,5.4,NYJ,home,clear,2025-09-05,1,PHI,Saquon Barkley Receptions OVER 4.8,over,0.6
+Breece Hall,Rushing Yards,76.9,85.0,86.3,TEN,away,dome,2025-09-05,1,NYJ,Breece Hall Rushing Yards OVER 76.9,over,9.4
+Breece Hall,Receptions,7.5,4.0,8.9,TEN,away,dome,2025-09-05,1,NYJ,Breece Hall Receptions OVER 7.5,over,1.4
+Kyren Williams,Rushing Yards,73.3,88.0,78.4,CHI,away,rain,2025-09-05,1,LAR,Kyren Williams Rushing Yards OVER 73.3,over,5.1
+Kyren Williams,Rush TDs,0.5,1.1,0.0,CHI,away,rain,2025-09-05,1,LAR,Kyren Williams Rush TDs UNDER 0.5,under,-0.5
+Kyren Williams,Receptions,1.0,2.5,1.1,CHI,away,rain,2025-09-05,1,LAR,Kyren Williams Receptions OVER 1.0,over,0.1
+Tyreek Hill,Receptions,4.5,7.5,5.2,NYJ,home,clear,2025-09-05,1,MIA,Tyreek Hill Receptions OVER 4.5,over,0.7
+Tyreek Hill,Receiving Yards,112.3,105.0,117.4,NYJ,home,clear,2025-09-05,1,MIA,Tyreek Hill Receiving Yards OVER 112.3,over,5.1
+Tyreek Hill,Rec Targets,10.0,10.0,11.1,NYJ,home,clear,2025-09-05,1,MIA,Tyreek Hill Rec Targets OVER 10.0,over,1.1
+Amon-Ra St. Brown,Receptions,7.6,8.0,8.6,MIA,away,clear,2025-09-05,1,DET,Amon-Ra St. Brown Receptions OVER 7.6,over,1.0
+Amon-Ra St. Brown,Receiving Yards,72.9,85.0,80.8,MIA,away,clear,2025-09-05,1,DET,Amon-Ra St. Brown Receiving Yards OVER 72.9,over,7.9
+Amon-Ra St. Brown,Rec Targets,9.7,10.5,11.2,MIA,away,clear,2025-09-05,1,DET,Amon-Ra St. Brown Rec Targets OVER 9.7,over,1.5
+Amon-Ra St. Brown,Rec TDs,0.5,0.9,0.0,MIA,away,clear,2025-09-05,1,DET,Amon-Ra St. Brown Rec TDs UNDER 0.5,under,-0.5
+Justin Jefferson,Receptions,7.5,6.8,8.3,JAX,away,dome,2025-09-05,1,MIN,Justin Jefferson Receptions OVER 7.5,over,0.8
+Justin Jefferson,Receiving Yards,127.9,100.0,143.6,JAX,away,dome,2025-09-05,1,MIN,Justin Jefferson Receiving Yards OVER 127.9,over,15.7
+Justin Jefferson,Rec Targets,10.2,9.2,11.9,JAX,away,dome,2025-09-05,1,MIN,Justin Jefferson Rec Targets OVER 10.2,over,1.7
+Justin Jefferson,Rec TDs,0.5,0.7,1.0,JAX,away,dome,2025-09-05,1,MIN,Justin Jefferson Rec TDs OVER 0.5,over,0.5
+A.J. Brown,Receptions,8.1,6.2,8.7,CHI,away,clear,2025-09-05,1,PHI,A.J. Brown Receptions OVER 8.1,over,0.6
+A.J. Brown,Receiving Yards,79.8,92.0,89.7,CHI,away,clear,2025-09-05,1,PHI,A.J. Brown Receiving Yards OVER 79.8,over,9.9
+A.J. Brown,Rec Targets,10.5,8.5,11.7,CHI,away,clear,2025-09-05,1,PHI,A.J. Brown Rec Targets OVER 10.5,over,1.2
+A.J. Brown,Rec TDs,0.5,0.8,4.0,CHI,away,clear,2025-09-05,1,PHI,A.J. Brown Rec TDs OVER 0.5,over,3.5
+Puka Nacua,Receptions,8.1,7.2,9.4,SF,away,dome,2025-09-05,1,LAR,Puka Nacua Receptions OVER 8.1,over,1.3
+Puka Nacua,Receiving Yards,83.1,98.0,92.8,SF,away,dome,2025-09-05,1,LAR,Puka Nacua Receiving Yards OVER 83.1,over,9.7
+Puka Nacua,Rec Targets,5.4,9.8,5.6,SF,away,dome,2025-09-05,1,LAR,Puka Nacua Rec Targets OVER 5.4,over,0.2
+Patrick Mahomes,Passing Yards,279.3,285.0,308.2,CLE,away,dome,2025-09-12,2,KC,Patrick Mahomes Passing Yards OVER 279.3,over,28.9
+Patrick Mahomes,Pass Completions,23.3,24.0,25.8,CLE,away,dome,2025-09-12,2,KC,Patrick Mahomes Pass Completions OVER 23.3,over,2.5
+Patrick Mahomes,Pass TDs,1.5,2.1,1.0,CLE,away,dome,2025-09-12,2,KC,Patrick Mahomes Pass TDs UNDER 1.5,under,-0.5
+Jalen Hurts,Passing Yards,202.8,245.0,228.8,CHI,away,clear,2025-09-12,2,PHI,Jalen Hurts Passing Yards OVER 202.8,over,26.0
+Jalen Hurts,Pass Completions,16.4,20.0,17.9,CHI,away,clear,2025-09-12,2,PHI,Jalen Hurts Pass Completions OVER 16.4,over,1.5
+Jalen Hurts,Pass TDs,1.5,1.8,4.0,CHI,away,clear,2025-09-12,2,PHI,Jalen Hurts Pass TDs OVER 1.5,over,2.5
+Lamar Jackson,Passing Yards,232.3,255.0,244.8,KC,away,rain,2025-09-12,2,BAL,Lamar Jackson Passing Yards OVER 232.3,over,12.5
+Lamar Jackson,Pass Completions,16.9,21.0,17.9,KC,away,rain,2025-09-12,2,BAL,Lamar Jackson Pass Completions OVER 16.9,over,1.0
+Lamar Jackson,Pass TDs,1.5,2.0,5.0,KC,away,rain,2025-09-12,2,BAL,Lamar Jackson Pass TDs OVER 1.5,over,3.5
+Joe Burrow,Passing Yards,316.3,280.0,357.4,ATL,away,cloudy,2025-09-12,2,CIN,Joe Burrow Passing Yards OVER 316.3,over,41.1
+Joe Burrow,Pass Completions,26.9,25.0,28.6,ATL,away,cloudy,2025-09-12,2,CIN,Joe Burrow Pass Completions OVER 26.9,over,1.7
+Joe Burrow,Pass TDs,1.5,2.2,5.0,ATL,away,cloudy,2025-09-12,2,CIN,Joe Burrow Pass TDs OVER 1.5,over,3.5
+Tua Tagovailoa,Passing Yards,198.1,265.0,222.1,DEN,away,clear,2025-09-12,2,MIA,Tua Tagovailoa Passing Yards OVER 198.1,over,24.0
+Tua Tagovailoa,Pass Completions,20.5,23.0,21.6,DEN,away,clear,2025-09-12,2,MIA,Tua Tagovailoa Pass Completions OVER 20.5,over,1.1
+Tua Tagovailoa,Pass TDs,1.5,1.9,1.0,DEN,away,clear,2025-09-12,2,MIA,Tua Tagovailoa Pass TDs UNDER 1.5,under,-0.5
+Saquon Barkley,Rushing Yards,107.6,105.0,123.9,ARI,away,clear,2025-09-12,2,PHI,Saquon Barkley Rushing Yards OVER 107.6,over,16.3
+Saquon Barkley,Receptions,2.9,3.0,3.1,ARI,away,clear,2025-09-12,2,PHI,Saquon Barkley Receptions OVER 2.9,over,0.2
+Josh Jacobs,Rushing Yards,140.1,90.0,158.4,NO,home,clear,2025-09-12,2,GB,Josh Jacobs Rushing Yards OVER 140.1,over,18.3
+Josh Jacobs,Rush TDs,0.5,0.8,0.0,NO,home,clear,2025-09-12,2,GB,Josh Jacobs Rush TDs UNDER 0.5,under,-0.5
+Breece Hall,Rushing Yards,112.4,85.0,125.3,NE,away,clear,2025-09-12,2,NYJ,Breece Hall Rushing Yards OVER 112.4,over,12.9
+Breece Hall,Rush TDs,0.5,0.7,0.0,NE,away,clear,2025-09-12,2,NYJ,Breece Hall Rush TDs UNDER 0.5,under,-0.5
+Breece Hall,Receptions,3.5,4.0,4.1,NE,away,clear,2025-09-12,2,NYJ,Breece Hall Receptions OVER 3.5,over,0.6
+Bijan Robinson,Rushing Yards,63.2,92.0,66.5,CAR,away,dome,2025-09-12,2,ATL,Bijan Robinson Rushing Yards OVER 63.2,over,3.3
+Bijan Robinson,Receptions,1.2,3.5,1.4,CAR,away,dome,2025-09-12,2,ATL,Bijan Robinson Receptions OVER 1.2,over,0.2
+Tyreek Hill,Receptions,7.0,7.5,7.5,ATL,away,dome,2025-09-12,2,MIA,Tyreek Hill Receptions OVER 7.0,over,0.5
+Tyreek Hill,Receiving Yards,109.6,105.0,120.3,ATL,away,dome,2025-09-12,2,MIA,Tyreek Hill Receiving Yards OVER 109.6,over,10.7
+Tyreek Hill,Rec Targets,9.8,10.0,10.6,ATL,away,dome,2025-09-12,2,MIA,Tyreek Hill Rec Targets OVER 9.8,over,0.8
+CeeDee Lamb,Receptions,7.7,7.0,8.9,GB,home,dome,2025-09-12,2,DAL,CeeDee Lamb Receptions OVER 7.7,over,1.2
+CeeDee Lamb,Receiving Yards,39.4,95.0,43.4,GB,home,dome,2025-09-12,2,DAL,CeeDee Lamb Receiving Yards OVER 39.4,over,4.0
+CeeDee Lamb,Rec Targets,10.7,9.5,11.7,GB,home,dome,2025-09-12,2,DAL,CeeDee Lamb Rec Targets OVER 10.7,over,1.0
+Amon-Ra St. Brown,Receptions,6.9,8.0,7.8,LAC,away,clear,2025-09-12,2,DET,Amon-Ra St. Brown Receptions OVER 6.9,over,0.9
+Amon-Ra St. Brown,Receiving Yards,53.8,85.0,60.3,LAC,away,clear,2025-09-12,2,DET,Amon-Ra St. Brown Receiving Yards OVER 53.8,over,6.5
+Amon-Ra St. Brown,Rec Targets,11.2,10.5,12.6,LAC,away,clear,2025-09-12,2,DET,Amon-Ra St. Brown Rec Targets OVER 11.2,over,1.4
+Ja'Marr Chase,Receptions,4.7,6.5,5.0,NYG,home,clear,2025-09-12,2,CIN,Ja'Marr Chase Receptions OVER 4.7,over,0.3
+Ja'Marr Chase,Receiving Yards,107.6,90.0,115.4,NYG,home,clear,2025-09-12,2,CIN,Ja'Marr Chase Receiving Yards OVER 107.6,over,7.8
+Ja'Marr Chase,Rec Targets,7.7,9.0,9.1,NYG,home,clear,2025-09-12,2,CIN,Ja'Marr Chase Rec Targets OVER 7.7,over,1.4
+Ja'Marr Chase,Rec TDs,0.5,0.8,1.0,NYG,home,clear,2025-09-12,2,CIN,Ja'Marr Chase Rec TDs OVER 0.5,over,0.5
+Justin Jefferson,Receptions,6.0,6.8,6.9,CHI,away,cloudy,2025-09-12,2,MIN,Justin Jefferson Receptions OVER 6.0,over,0.9
+Justin Jefferson,Receiving Yards,58.9,100.0,66.7,CHI,away,cloudy,2025-09-12,2,MIN,Justin Jefferson Receiving Yards OVER 58.9,over,7.8
+Justin Jefferson,Rec Targets,3.3,9.2,3.8,CHI,away,cloudy,2025-09-12,2,MIN,Justin Jefferson Rec Targets OVER 3.3,over,0.5
+Garrett Wilson,Receptions,5.3,6.5,5.6,LAR,away,clear,2025-09-12,2,NYJ,Garrett Wilson Receptions OVER 5.3,over,0.3
+Garrett Wilson,Receiving Yards,78.8,88.0,86.2,LAR,away,clear,2025-09-12,2,NYJ,Garrett Wilson Receiving Yards OVER 78.8,over,7.4
+Garrett Wilson,Rec Targets,6.8,9.0,7.4,LAR,away,clear,2025-09-12,2,NYJ,Garrett Wilson Rec Targets OVER 6.8,over,0.6
+Garrett Wilson,Rec TDs,0.5,0.6,1.0,LAR,away,clear,2025-09-12,2,NYJ,Garrett Wilson Rec TDs OVER 0.5,over,0.5
+Puka Nacua,Receptions,8.3,7.2,9.3,PIT,home,dome,2025-09-12,2,LAR,Puka Nacua Receptions OVER 8.3,over,1.0
+Puka Nacua,Receiving Yards,96.8,98.0,108.8,PIT,home,dome,2025-09-12,2,LAR,Puka Nacua Receiving Yards OVER 96.8,over,12.0
+Puka Nacua,Rec Targets,10.3,9.8,11.1,PIT,home,dome,2025-09-12,2,LAR,Puka Nacua Rec Targets OVER 10.3,over,0.8
+Puka Nacua,Rec TDs,0.5,0.7,1.0,PIT,home,dome,2025-09-12,2,LAR,Puka Nacua Rec TDs OVER 0.5,over,0.5
+Josh Allen,Passing Yards,285.0,270.0,298.6,NYJ,away,clear,2025-09-19,3,BUF,Josh Allen Passing Yards OVER 285.0,over,13.6
+Josh Allen,Pass Completions,28.8,23.0,31.0,NYJ,away,clear,2025-09-19,3,BUF,Josh Allen Pass Completions OVER 28.8,over,2.2
+Josh Allen,Pass TDs,1.5,2.3,4.0,NYJ,away,clear,2025-09-19,3,BUF,Josh Allen Pass TDs OVER 1.5,over,2.5
+Jalen Hurts,Passing Yards,202.4,245.0,224.4,PIT,home,clear,2025-09-19,3,PHI,Jalen Hurts Passing Yards OVER 202.4,over,22.0
+Jalen Hurts,Pass Completions,13.8,20.0,15.0,PIT,home,clear,2025-09-19,3,PHI,Jalen Hurts Pass Completions OVER 13.8,over,1.2
+Jalen Hurts,Pass TDs,0.5,1.8,0.0,PIT,home,clear,2025-09-19,3,PHI,Jalen Hurts Pass TDs UNDER 0.5,under,-0.5
+Lamar Jackson,Passing Yards,280.0,255.0,291.9,IND,home,clear,2025-09-19,3,BAL,Lamar Jackson Passing Yards OVER 280.0,over,11.9
+Lamar Jackson,Pass Completions,20.8,21.0,22.0,IND,home,clear,2025-09-19,3,BAL,Lamar Jackson Pass Completions OVER 20.8,over,1.2
+Lamar Jackson,Pass TDs,0.5,2.0,1.0,IND,home,clear,2025-09-19,3,BAL,Lamar Jackson Pass TDs OVER 0.5,over,0.5
+Joe Burrow,Passing Yards,278.9,280.0,305.1,CHI,away,clear,2025-09-19,3,CIN,Joe Burrow Passing Yards OVER 278.9,over,26.2
+Joe Burrow,Pass Completions,22.6,25.0,24.8,CHI,away,clear,2025-09-19,3,CIN,Joe Burrow Pass Completions OVER 22.6,over,2.2
+Joe Burrow,Pass TDs,0.5,2.2,1.0,CHI,away,clear,2025-09-19,3,CIN,Joe Burrow Pass TDs OVER 0.5,over,0.5
+Dak Prescott,Passing Yards,213.0,275.0,239.3,CHI,home,dome,2025-09-19,3,DAL,Dak Prescott Passing Yards OVER 213.0,over,26.3
+Dak Prescott,Pass Completions,22.9,24.0,25.1,CHI,home,dome,2025-09-19,3,DAL,Dak Prescott Pass Completions OVER 22.9,over,2.2
+Dak Prescott,Pass TDs,0.5,2.0,0.0,CHI,home,dome,2025-09-19,3,DAL,Dak Prescott Pass TDs UNDER 0.5,under,-0.5
+Tua Tagovailoa,Passing Yards,240.0,265.0,255.7,GB,away,rain,2025-09-19,3,MIA,Tua Tagovailoa Passing Yards OVER 240.0,over,15.7
+Tua Tagovailoa,Pass Completions,23.9,23.0,26.1,GB,away,rain,2025-09-19,3,MIA,Tua Tagovailoa Pass Completions OVER 23.9,over,2.2
+Tua Tagovailoa,Pass TDs,1.5,1.9,1.0,GB,away,rain,2025-09-19,3,MIA,Tua Tagovailoa Pass TDs UNDER 1.5,under,-0.5
+Derrick Henry,Rushing Yards,102.8,115.0,111.4,TB,away,clear,2025-09-19,3,BAL,Derrick Henry Rushing Yards OVER 102.8,over,8.6
+Derrick Henry,Rush TDs,0.5,1.2,1.0,TB,away,clear,2025-09-19,3,BAL,Derrick Henry Rush TDs OVER 0.5,over,0.5
+Christian McCaffrey,Rushing Yards,89.5,95.0,99.0,TB,home,rain,2025-09-19,3,SF,Christian McCaffrey Rushing Yards OVER 89.5,over,9.5
+Christian McCaffrey,Rush TDs,0.5,0.9,0.0,TB,home,rain,2025-09-19,3,SF,Christian McCaffrey Rush TDs UNDER 0.5,under,-0.5
+Christian McCaffrey,Receptions,8.2,5.0,8.7,TB,home,rain,2025-09-19,3,SF,Christian McCaffrey Receptions OVER 8.2,over,0.5
+Saquon Barkley,Rushing Yards,124.4,105.0,138.6,GB,home,rain,2025-09-19,3,PHI,Saquon Barkley Rushing Yards OVER 124.4,over,14.2
+Saquon Barkley,Rush TDs,0.5,1.0,3.0,GB,home,rain,2025-09-19,3,PHI,Saquon Barkley Rush TDs OVER 0.5,over,2.5
+Saquon Barkley,Receptions,4.6,3.0,5.5,GB,home,rain,2025-09-19,3,PHI,Saquon Barkley Receptions OVER 4.6,over,0.9
+Josh Jacobs,Rushing Yards,97.3,90.0,113.0,NE,home,clear,2025-09-19,3,GB,Josh Jacobs Rushing Yards OVER 97.3,over,15.7
+Josh Jacobs,Rush TDs,0.5,0.8,2.0,NE,home,clear,2025-09-19,3,GB,Josh Jacobs Rush TDs OVER 0.5,over,1.5
+Breece Hall,Rushing Yards,85.5,85.0,97.1,JAX,home,clear,2025-09-19,3,NYJ,Breece Hall Rushing Yards OVER 85.5,over,11.6
+Breece Hall,Rush TDs,0.5,0.7,0.0,JAX,home,clear,2025-09-19,3,NYJ,Breece Hall Rush TDs UNDER 0.5,under,-0.5
+Breece Hall,Receptions,0.8,4.0,0.9,JAX,home,clear,2025-09-19,3,NYJ,Breece Hall Receptions OVER 0.8,over,0.1
+Kyren Williams,Rushing Yards,126.9,88.0,132.9,KC,away,clear,2025-09-19,3,LAR,Kyren Williams Rushing Yards OVER 126.9,over,6.0
+Kyren Williams,Rush TDs,0.5,1.1,1.0,KC,away,clear,2025-09-19,3,LAR,Kyren Williams Rush TDs OVER 0.5,over,0.5
+Kyren Williams,Receptions,3.0,2.5,3.4,KC,away,clear,2025-09-19,3,LAR,Kyren Williams Receptions OVER 3.0,over,0.4
+Bijan Robinson,Rushing Yards,83.8,92.0,87.5,TB,home,dome,2025-09-19,3,ATL,Bijan Robinson Rushing Yards OVER 83.8,over,3.7
+Bijan Robinson,Receptions,4.3,3.5,4.7,TB,home,dome,2025-09-19,3,ATL,Bijan Robinson Receptions OVER 4.3,over,0.4
+Tyreek Hill,Receptions,5.0,7.5,6.0,CAR,away,clear,2025-09-19,3,MIA,Tyreek Hill Receptions OVER 5.0,over,1.0
+Tyreek Hill,Receiving Yards,58.0,105.0,65.3,CAR,away,clear,2025-09-19,3,MIA,Tyreek Hill Receiving Yards OVER 58.0,over,7.3
+Tyreek Hill,Rec Targets,8.7,10.0,9.9,CAR,away,clear,2025-09-19,3,MIA,Tyreek Hill Rec Targets OVER 8.7,over,1.2
+Tyreek Hill,Rec TDs,0.5,0.8,3.0,CAR,away,clear,2025-09-19,3,MIA,Tyreek Hill Rec TDs OVER 0.5,over,2.5
+CeeDee Lamb,Receptions,7.4,7.0,7.8,NYG,away,clear,2025-09-19,3,DAL,CeeDee Lamb Receptions OVER 7.4,over,0.4
+CeeDee Lamb,Receiving Yards,147.4,95.0,167.4,NYG,away,clear,2025-09-19,3,DAL,CeeDee Lamb Receiving Yards OVER 147.4,over,20.0
+CeeDee Lamb,Rec Targets,5.8,9.5,6.3,NYG,away,clear,2025-09-19,3,DAL,CeeDee Lamb Rec Targets OVER 5.8,over,0.5
+CeeDee Lamb,Rec TDs,0.5,0.7,2.0,NYG,away,clear,2025-09-19,3,DAL,CeeDee Lamb Rec TDs OVER 0.5,over,1.5
+Amon-Ra St. Brown,Receptions,4.2,8.0,4.6,SEA,home,dome,2025-09-19,3,DET,Amon-Ra St. Brown Receptions OVER 4.2,over,0.4
+Amon-Ra St. Brown,Receiving Yards,86.4,85.0,94.3,SEA,home,dome,2025-09-19,3,DET,Amon-Ra St. Brown Receiving Yards OVER 86.4,over,7.9
+Amon-Ra St. Brown,Rec Targets,9.2,10.5,9.7,SEA,home,dome,2025-09-19,3,DET,Amon-Ra St. Brown Rec Targets OVER 9.2,over,0.5
+Ja'Marr Chase,Receptions,5.6,6.5,6.0,SF,away,clear,2025-09-19,3,CIN,Ja'Marr Chase Receptions OVER 5.6,over,0.4
+Ja'Marr Chase,Receiving Yards,96.7,90.0,107.4,SF,away,clear,2025-09-19,3,CIN,Ja'Marr Chase Receiving Yards OVER 96.7,over,10.7
+Ja'Marr Chase,Rec Targets,9.1,9.0,10.4,SF,away,clear,2025-09-19,3,CIN,Ja'Marr Chase Rec Targets OVER 9.1,over,1.3
+Justin Jefferson,Receptions,8.0,6.8,8.7,CIN,home,dome,2025-09-19,3,MIN,Justin Jefferson Receptions OVER 8.0,over,0.7
+Justin Jefferson,Receiving Yards,99.8,100.0,107.3,CIN,home,dome,2025-09-19,3,MIN,Justin Jefferson Receiving Yards OVER 99.8,over,7.5
+Justin Jefferson,Rec Targets,11.4,9.2,12.6,CIN,home,dome,2025-09-19,3,MIN,Justin Jefferson Rec Targets OVER 11.4,over,1.2
+Garrett Wilson,Receptions,6.5,6.5,7.0,SEA,away,clear,2025-09-19,3,NYJ,Garrett Wilson Receptions OVER 6.5,over,0.5
+Garrett Wilson,Receiving Yards,82.9,88.0,91.8,SEA,away,clear,2025-09-19,3,NYJ,Garrett Wilson Receiving Yards OVER 82.9,over,8.9
+Garrett Wilson,Rec Targets,9.8,9.0,10.9,SEA,away,clear,2025-09-19,3,NYJ,Garrett Wilson Rec Targets OVER 9.8,over,1.1
+Garrett Wilson,Rec TDs,0.5,0.6,1.0,SEA,away,clear,2025-09-19,3,NYJ,Garrett Wilson Rec TDs OVER 0.5,over,0.5
+Puka Nacua,Receptions,7.4,7.2,8.4,CLE,away,dome,2025-09-19,3,LAR,Puka Nacua Receptions OVER 7.4,over,1.0
+Puka Nacua,Receiving Yards,75.9,98.0,82.9,CLE,away,dome,2025-09-19,3,LAR,Puka Nacua Receiving Yards OVER 75.9,over,7.0
+Puka Nacua,Rec Targets,14.0,9.8,14.9,CLE,away,dome,2025-09-19,3,LAR,Puka Nacua Rec Targets OVER 14.0,over,0.9
+Puka Nacua,Rec TDs,0.5,0.7,1.0,CLE,away,dome,2025-09-19,3,LAR,Puka Nacua Rec TDs OVER 0.5,over,0.5
+Patrick Mahomes,Passing Yards,292.7,285.0,319.5,GB,home,clear,2025-09-26,4,KC,Patrick Mahomes Passing Yards OVER 292.7,over,26.8
+Patrick Mahomes,Pass Completions,23.9,24.0,24.9,GB,home,clear,2025-09-26,4,KC,Patrick Mahomes Pass Completions OVER 23.9,over,1.0
+Patrick Mahomes,Pass TDs,1.5,2.1,4.0,GB,home,clear,2025-09-26,4,KC,Patrick Mahomes Pass TDs OVER 1.5,over,2.5
+Josh Allen,Passing Yards,185.2,270.0,202.5,CHI,home,clear,2025-09-26,4,BUF,Josh Allen Passing Yards OVER 185.2,over,17.3
+Josh Allen,Pass Completions,22.3,23.0,23.6,CHI,home,clear,2025-09-26,4,BUF,Josh Allen Pass Completions OVER 22.3,over,1.3
+Josh Allen,Pass TDs,1.5,2.3,2.0,CHI,home,clear,2025-09-26,4,BUF,Josh Allen Pass TDs OVER 1.5,over,0.5
+Jalen Hurts,Passing Yards,342.8,245.0,364.9,BUF,home,clear,2025-09-26,4,PHI,Jalen Hurts Passing Yards OVER 342.8,over,22.1
+Jalen Hurts,Pass Completions,22.8,20.0,24.8,BUF,home,clear,2025-09-26,4,PHI,Jalen Hurts Pass Completions OVER 22.8,over,2.0
+Jalen Hurts,Pass TDs,1.5,1.8,5.0,BUF,home,clear,2025-09-26,4,PHI,Jalen Hurts Pass TDs OVER 1.5,over,3.5
+Lamar Jackson,Passing Yards,248.6,255.0,266.2,CAR,home,cloudy,2025-09-26,4,BAL,Lamar Jackson Passing Yards OVER 248.6,over,17.6
+Lamar Jackson,Pass Completions,20.0,21.0,21.3,CAR,home,cloudy,2025-09-26,4,BAL,Lamar Jackson Pass Completions OVER 20.0,over,1.3
+Lamar Jackson,Pass TDs,0.5,2.0,1.0,CAR,home,cloudy,2025-09-26,4,BAL,Lamar Jackson Pass TDs OVER 0.5,over,0.5
+Dak Prescott,Passing Yards,295.2,275.0,329.8,PHI,away,rain,2025-09-26,4,DAL,Dak Prescott Passing Yards OVER 295.2,over,34.6
+Dak Prescott,Pass Completions,16.2,24.0,17.9,PHI,away,rain,2025-09-26,4,DAL,Dak Prescott Pass Completions OVER 16.2,over,1.7
+Dak Prescott,Pass TDs,0.5,2.0,0.0,PHI,away,rain,2025-09-26,4,DAL,Dak Prescott Pass TDs UNDER 0.5,under,-0.5
+Derrick Henry,Rushing Yards,97.5,115.0,105.5,TB,away,clear,2025-09-26,4,BAL,Derrick Henry Rushing Yards OVER 97.5,over,8.0
+Christian McCaffrey,Rushing Yards,87.3,95.0,98.9,CIN,home,clear,2025-09-26,4,SF,Christian McCaffrey Rushing Yards OVER 87.3,over,11.6
+Christian McCaffrey,Rush TDs,0.5,0.9,0.0,CIN,home,clear,2025-09-26,4,SF,Christian McCaffrey Rush TDs UNDER 0.5,under,-0.5
+Christian McCaffrey,Receptions,5.0,5.0,5.2,CIN,home,clear,2025-09-26,4,SF,Christian McCaffrey Receptions OVER 5.0,over,0.2
+Saquon Barkley,Rushing Yards,100.1,105.0,113.0,MIA,away,clear,2025-09-26,4,PHI,Saquon Barkley Rushing Yards OVER 100.1,over,12.9
+Saquon Barkley,Receptions,2.9,3.0,3.6,MIA,away,clear,2025-09-26,4,PHI,Saquon Barkley Receptions OVER 2.9,over,0.7
+Josh Jacobs,Rushing Yards,110.8,90.0,119.2,DEN,home,clear,2025-09-26,4,GB,Josh Jacobs Rushing Yards OVER 110.8,over,8.4
+Josh Jacobs,Rush TDs,0.5,0.8,1.0,DEN,home,clear,2025-09-26,4,GB,Josh Jacobs Rush TDs OVER 0.5,over,0.5
+Breece Hall,Rushing Yards,126.4,85.0,137.1,MIA,away,clear,2025-09-26,4,NYJ,Breece Hall Rushing Yards OVER 126.4,over,10.7
+Breece Hall,Receptions,6.5,4.0,7.2,MIA,away,clear,2025-09-26,4,NYJ,Breece Hall Receptions OVER 6.5,over,0.7
+Kyren Williams,Rushing Yards,121.6,88.0,131.0,BUF,home,dome,2025-09-26,4,LAR,Kyren Williams Rushing Yards OVER 121.6,over,9.4
+Kyren Williams,Rush TDs,0.5,1.1,1.0,BUF,home,dome,2025-09-26,4,LAR,Kyren Williams Rush TDs OVER 0.5,over,0.5
+Kyren Williams,Receptions,3.2,2.5,3.3,BUF,home,dome,2025-09-26,4,LAR,Kyren Williams Receptions OVER 3.2,over,0.1
+Bijan Robinson,Rushing Yards,89.9,92.0,96.4,SEA,away,clear,2025-09-26,4,ATL,Bijan Robinson Rushing Yards OVER 89.9,over,6.5
+Bijan Robinson,Receptions,1.3,3.5,1.4,SEA,away,clear,2025-09-26,4,ATL,Bijan Robinson Receptions OVER 1.3,over,0.1
+Tyreek Hill,Receptions,4.6,7.5,5.3,TB,home,rain,2025-09-26,4,MIA,Tyreek Hill Receptions OVER 4.6,over,0.7
+Tyreek Hill,Receiving Yards,104.2,105.0,116.1,TB,home,rain,2025-09-26,4,MIA,Tyreek Hill Receiving Yards OVER 104.2,over,11.9
+Tyreek Hill,Rec Targets,5.2,10.0,5.7,TB,home,rain,2025-09-26,4,MIA,Tyreek Hill Rec Targets OVER 5.2,over,0.5
+Tyreek Hill,Rec TDs,0.5,0.8,1.0,TB,home,rain,2025-09-26,4,MIA,Tyreek Hill Rec TDs OVER 0.5,over,0.5
+Amon-Ra St. Brown,Receptions,7.8,8.0,9.3,SEA,away,clear,2025-09-26,4,DET,Amon-Ra St. Brown Receptions OVER 7.8,over,1.5
+Amon-Ra St. Brown,Receiving Yards,90.7,85.0,95.2,SEA,away,clear,2025-09-26,4,DET,Amon-Ra St. Brown Receiving Yards OVER 90.7,over,4.5
+Amon-Ra St. Brown,Rec Targets,5.4,10.5,6.0,SEA,away,clear,2025-09-26,4,DET,Amon-Ra St. Brown Rec Targets OVER 5.4,over,0.6
+Ja'Marr Chase,Receptions,5.5,6.5,5.8,PIT,home,cloudy,2025-09-26,4,CIN,Ja'Marr Chase Receptions OVER 5.5,over,0.3
+Ja'Marr Chase,Receiving Yards,142.2,90.0,156.3,PIT,home,cloudy,2025-09-26,4,CIN,Ja'Marr Chase Receiving Yards OVER 142.2,over,14.1
+Ja'Marr Chase,Rec Targets,7.1,9.0,7.7,PIT,home,cloudy,2025-09-26,4,CIN,Ja'Marr Chase Rec Targets OVER 7.1,over,0.6
+Ja'Marr Chase,Rec TDs,0.5,0.8,1.0,PIT,home,cloudy,2025-09-26,4,CIN,Ja'Marr Chase Rec TDs OVER 0.5,over,0.5
+A.J. Brown,Receptions,6.3,6.2,7.1,BAL,home,clear,2025-09-26,4,PHI,A.J. Brown Receptions OVER 6.3,over,0.8
+A.J. Brown,Receiving Yards,97.0,92.0,104.3,BAL,home,clear,2025-09-26,4,PHI,A.J. Brown Receiving Yards OVER 97.0,over,7.3
+A.J. Brown,Rec Targets,9.6,8.5,10.1,BAL,home,clear,2025-09-26,4,PHI,A.J. Brown Rec Targets OVER 9.6,over,0.5
+A.J. Brown,Rec TDs,0.5,0.8,1.0,BAL,home,clear,2025-09-26,4,PHI,A.J. Brown Rec TDs OVER 0.5,over,0.5
+Puka Nacua,Receptions,7.0,7.2,7.8,LV,home,dome,2025-09-26,4,LAR,Puka Nacua Receptions OVER 7.0,over,0.8
+Puka Nacua,Receiving Yards,85.1,98.0,90.6,LV,home,dome,2025-09-26,4,LAR,Puka Nacua Receiving Yards OVER 85.1,over,5.5
+Puka Nacua,Rec Targets,7.6,9.8,8.9,LV,home,dome,2025-09-26,4,LAR,Puka Nacua Rec Targets OVER 7.6,over,1.3
+Patrick Mahomes,Passing Yards,254.5,285.0,285.5,LAR,home,clear,2025-09-33,5,KC,Patrick Mahomes Passing Yards OVER 254.5,over,31.0
+Patrick Mahomes,Pass Completions,21.2,24.0,22.3,LAR,home,clear,2025-09-33,5,KC,Patrick Mahomes Pass Completions OVER 21.2,over,1.1
+Patrick Mahomes,Pass TDs,1.5,2.1,2.0,LAR,home,clear,2025-09-33,5,KC,Patrick Mahomes Pass TDs OVER 1.5,over,0.5
+Josh Allen,Passing Yards,254.0,270.0,277.2,DET,away,cloudy,2025-09-33,5,BUF,Josh Allen Passing Yards OVER 254.0,over,23.2
+Josh Allen,Pass Completions,25.0,23.0,27.6,DET,away,cloudy,2025-09-33,5,BUF,Josh Allen Pass Completions OVER 25.0,over,2.6
+Josh Allen,Pass TDs,1.5,2.3,2.0,DET,away,cloudy,2025-09-33,5,BUF,Josh Allen Pass TDs OVER 1.5,over,0.5
+Jalen Hurts,Passing Yards,238.6,245.0,271.1,SEA,home,clear,2025-09-33,5,PHI,Jalen Hurts Passing Yards OVER 238.6,over,32.5
+Jalen Hurts,Pass Completions,17.6,20.0,18.8,SEA,home,clear,2025-09-33,5,PHI,Jalen Hurts Pass Completions OVER 17.6,over,1.2
+Jalen Hurts,Pass TDs,1.5,1.8,3.0,SEA,home,clear,2025-09-33,5,PHI,Jalen Hurts Pass TDs OVER 1.5,over,1.5
+Lamar Jackson,Passing Yards,265.3,255.0,277.5,TB,home,cloudy,2025-09-33,5,BAL,Lamar Jackson Passing Yards OVER 265.3,over,12.2
+Lamar Jackson,Pass Completions,14.8,21.0,15.9,TB,home,cloudy,2025-09-33,5,BAL,Lamar Jackson Pass Completions OVER 14.8,over,1.1
+Lamar Jackson,Pass TDs,1.5,2.0,4.0,TB,home,cloudy,2025-09-33,5,BAL,Lamar Jackson Pass TDs OVER 1.5,over,2.5
+Dak Prescott,Passing Yards,208.2,275.0,232.1,CLE,away,dome,2025-09-33,5,DAL,Dak Prescott Passing Yards OVER 208.2,over,23.9
+Dak Prescott,Pass Completions,17.4,24.0,19.0,CLE,away,dome,2025-09-33,5,DAL,Dak Prescott Pass Completions OVER 17.4,over,1.6
+Dak Prescott,Pass TDs,1.5,2.0,1.0,CLE,away,dome,2025-09-33,5,DAL,Dak Prescott Pass TDs UNDER 1.5,under,-0.5
+Tua Tagovailoa,Passing Yards,337.1,265.0,360.0,PHI,away,clear,2025-09-33,5,MIA,Tua Tagovailoa Passing Yards OVER 337.1,over,22.9
+Tua Tagovailoa,Pass Completions,23.7,23.0,24.8,PHI,away,clear,2025-09-33,5,MIA,Tua Tagovailoa Pass Completions OVER 23.7,over,1.1
+Tua Tagovailoa,Pass TDs,1.5,1.9,3.0,PHI,away,clear,2025-09-33,5,MIA,Tua Tagovailoa Pass TDs OVER 1.5,over,1.5
+Derrick Henry,Rushing Yards,106.8,115.0,123.3,HOU,home,clear,2025-09-33,5,BAL,Derrick Henry Rushing Yards OVER 106.8,over,16.5
+Christian McCaffrey,Rushing Yards,107.3,95.0,113.3,NYG,home,cloudy,2025-09-33,5,SF,Christian McCaffrey Rushing Yards OVER 107.3,over,6.0
+Christian McCaffrey,Rush TDs,0.5,0.9,2.0,NYG,home,cloudy,2025-09-33,5,SF,Christian McCaffrey Rush TDs OVER 0.5,over,1.5
+Christian McCaffrey,Receptions,2.5,5.0,2.9,NYG,home,cloudy,2025-09-33,5,SF,Christian McCaffrey Receptions OVER 2.5,over,0.4
+Josh Jacobs,Rushing Yards,151.9,90.0,173.7,LAR,home,cloudy,2025-09-33,5,GB,Josh Jacobs Rushing Yards OVER 151.9,over,21.8
+Josh Jacobs,Rush TDs,0.5,0.8,2.0,LAR,home,cloudy,2025-09-33,5,GB,Josh Jacobs Rush TDs OVER 0.5,over,1.5
+Breece Hall,Rushing Yards,112.5,85.0,118.9,MIA,home,clear,2025-09-33,5,NYJ,Breece Hall Rushing Yards OVER 112.5,over,6.4
+Breece Hall,Receptions,2.4,4.0,2.8,MIA,home,clear,2025-09-33,5,NYJ,Breece Hall Receptions OVER 2.4,over,0.4
+Kyren Williams,Rushing Yards,75.3,88.0,83.8,SF,away,dome,2025-09-33,5,LAR,Kyren Williams Rushing Yards OVER 75.3,over,8.5
+Kyren Williams,Receptions,3.6,2.5,4.3,SF,away,dome,2025-09-33,5,LAR,Kyren Williams Receptions OVER 3.6,over,0.7
+Bijan Robinson,Rushing Yards,74.6,92.0,81.2,MIA,home,dome,2025-09-33,5,ATL,Bijan Robinson Rushing Yards OVER 74.6,over,6.6
+Bijan Robinson,Receptions,4.2,3.5,4.5,MIA,home,dome,2025-09-33,5,ATL,Bijan Robinson Receptions OVER 4.2,over,0.3
+CeeDee Lamb,Receptions,6.3,7.0,6.9,CAR,away,dome,2025-09-33,5,DAL,CeeDee Lamb Receptions OVER 6.3,over,0.6
+CeeDee Lamb,Receiving Yards,83.6,95.0,91.3,CAR,away,dome,2025-09-33,5,DAL,CeeDee Lamb Receiving Yards OVER 83.6,over,7.7
+CeeDee Lamb,Rec Targets,12.2,9.5,13.2,CAR,away,dome,2025-09-33,5,DAL,CeeDee Lamb Rec Targets OVER 12.2,over,1.0
+Amon-Ra St. Brown,Receptions,2.3,8.0,2.4,LAC,away,cloudy,2025-09-33,5,DET,Amon-Ra St. Brown Receptions OVER 2.3,over,0.1
+Amon-Ra St. Brown,Receiving Yards,105.6,85.0,114.6,LAC,away,cloudy,2025-09-33,5,DET,Amon-Ra St. Brown Receiving Yards OVER 105.6,over,9.0
+Amon-Ra St. Brown,Rec Targets,8.3,10.5,9.1,LAC,away,cloudy,2025-09-33,5,DET,Amon-Ra St. Brown Rec Targets OVER 8.3,over,0.8
+Amon-Ra St. Brown,Rec TDs,0.5,0.9,4.0,LAC,away,cloudy,2025-09-33,5,DET,Amon-Ra St. Brown Rec TDs OVER 0.5,over,3.5
+Ja'Marr Chase,Receptions,3.9,6.5,4.5,JAX,away,clear,2025-09-33,5,CIN,Ja'Marr Chase Receptions OVER 3.9,over,0.6
+Ja'Marr Chase,Receiving Yards,106.5,90.0,119.8,JAX,away,clear,2025-09-33,5,CIN,Ja'Marr Chase Receiving Yards OVER 106.5,over,13.3
+Ja'Marr Chase,Rec Targets,8.4,9.0,9.0,JAX,away,clear,2025-09-33,5,CIN,Ja'Marr Chase Rec Targets OVER 8.4,over,0.6
+Ja'Marr Chase,Rec TDs,0.5,0.8,1.0,JAX,away,clear,2025-09-33,5,CIN,Ja'Marr Chase Rec TDs OVER 0.5,over,0.5
+Justin Jefferson,Receptions,5.4,6.8,6.0,BUF,away,clear,2025-09-33,5,MIN,Justin Jefferson Receptions OVER 5.4,over,0.6
+Justin Jefferson,Receiving Yards,121.4,100.0,128.8,BUF,away,clear,2025-09-33,5,MIN,Justin Jefferson Receiving Yards OVER 121.4,over,7.4
+Justin Jefferson,Rec Targets,7.7,9.2,8.9,BUF,away,clear,2025-09-33,5,MIN,Justin Jefferson Rec Targets OVER 7.7,over,1.2
+Justin Jefferson,Rec TDs,0.5,0.7,0.0,BUF,away,clear,2025-09-33,5,MIN,Justin Jefferson Rec TDs UNDER 0.5,under,-0.5
+A.J. Brown,Receptions,7.0,6.2,8.2,BUF,away,rain,2025-09-33,5,PHI,A.J. Brown Receptions OVER 7.0,over,1.2
+A.J. Brown,Receiving Yards,53.5,92.0,56.4,BUF,away,rain,2025-09-33,5,PHI,A.J. Brown Receiving Yards OVER 53.5,over,2.9
+A.J. Brown,Rec Targets,5.2,8.5,5.6,BUF,away,rain,2025-09-33,5,PHI,A.J. Brown Rec Targets OVER 5.2,over,0.4
+Garrett Wilson,Receptions,9.4,6.5,10.0,SF,home,cloudy,2025-09-33,5,NYJ,Garrett Wilson Receptions OVER 9.4,over,0.6
+Garrett Wilson,Receiving Yards,77.7,88.0,81.3,SF,home,cloudy,2025-09-33,5,NYJ,Garrett Wilson Receiving Yards OVER 77.7,over,3.6
+Garrett Wilson,Rec Targets,2.9,9.0,3.3,SF,home,cloudy,2025-09-33,5,NYJ,Garrett Wilson Rec Targets OVER 2.9,over,0.4
+Garrett Wilson,Rec TDs,0.5,0.6,0.0,SF,home,cloudy,2025-09-33,5,NYJ,Garrett Wilson Rec TDs UNDER 0.5,under,-0.5
+Puka Nacua,Receptions,1.7,7.2,2.0,TEN,home,dome,2025-09-33,5,LAR,Puka Nacua Receptions OVER 1.7,over,0.3
+Puka Nacua,Receiving Yards,60.7,98.0,64.9,TEN,home,dome,2025-09-33,5,LAR,Puka Nacua Receiving Yards OVER 60.7,over,4.2
+Puka Nacua,Rec Targets,7.0,9.8,7.6,TEN,home,dome,2025-09-33,5,LAR,Puka Nacua Rec Targets OVER 7.0,over,0.6
+Puka Nacua,Rec TDs,0.5,0.7,0.0,TEN,home,dome,2025-09-33,5,LAR,Puka Nacua Rec TDs UNDER 0.5,under,-0.5
+Jalen Hurts,Passing Yards,215.1,245.0,243.8,CIN,away,dome,2025-09-40,6,PHI,Jalen Hurts Passing Yards OVER 215.1,over,28.7
+Jalen Hurts,Pass Completions,19.4,20.0,20.5,CIN,away,dome,2025-09-40,6,PHI,Jalen Hurts Pass Completions OVER 19.4,over,1.1
+Jalen Hurts,Pass TDs,1.5,1.8,3.0,CIN,away,dome,2025-09-40,6,PHI,Jalen Hurts Pass TDs OVER 1.5,over,1.5
+Joe Burrow,Passing Yards,272.7,280.0,299.8,KC,home,clear,2025-09-40,6,CIN,Joe Burrow Passing Yards OVER 272.7,over,27.1
+Joe Burrow,Pass Completions,20.2,25.0,22.1,KC,home,clear,2025-09-40,6,CIN,Joe Burrow Pass Completions OVER 20.2,over,1.9
+Joe Burrow,Pass TDs,0.5,2.2,1.0,KC,home,clear,2025-09-40,6,CIN,Joe Burrow Pass TDs OVER 0.5,over,0.5
+Dak Prescott,Passing Yards,273.0,275.0,308.1,BUF,home,dome,2025-09-40,6,DAL,Dak Prescott Passing Yards OVER 273.0,over,35.1
+Dak Prescott,Pass Completions,25.1,24.0,26.4,BUF,home,dome,2025-09-40,6,DAL,Dak Prescott Pass Completions OVER 25.1,over,1.3
+Dak Prescott,Pass TDs,1.5,2.0,1.0,BUF,home,dome,2025-09-40,6,DAL,Dak Prescott Pass TDs UNDER 1.5,under,-0.5
+Tua Tagovailoa,Passing Yards,245.1,265.0,269.4,SF,home,cloudy,2025-09-40,6,MIA,Tua Tagovailoa Passing Yards OVER 245.1,over,24.3
+Tua Tagovailoa,Pass Completions,22.1,23.0,24.5,SF,home,cloudy,2025-09-40,6,MIA,Tua Tagovailoa Pass Completions OVER 22.1,over,2.4
+Tua Tagovailoa,Pass TDs,0.5,1.9,0.0,SF,home,cloudy,2025-09-40,6,MIA,Tua Tagovailoa Pass TDs UNDER 0.5,under,-0.5
+Derrick Henry,Rushing Yards,121.3,115.0,132.1,JAX,home,rain,2025-09-40,6,BAL,Derrick Henry Rushing Yards OVER 121.3,over,10.8
+Derrick Henry,Rush TDs,0.5,1.2,1.0,JAX,home,rain,2025-09-40,6,BAL,Derrick Henry Rush TDs OVER 0.5,over,0.5
+Christian McCaffrey,Rushing Yards,85.0,95.0,94.2,ARI,home,rain,2025-09-40,6,SF,Christian McCaffrey Rushing Yards OVER 85.0,over,9.2
+Christian McCaffrey,Rush TDs,0.5,0.9,0.0,ARI,home,rain,2025-09-40,6,SF,Christian McCaffrey Rush TDs UNDER 0.5,under,-0.5
+Christian McCaffrey,Receptions,4.1,5.0,4.5,ARI,home,rain,2025-09-40,6,SF,Christian McCaffrey Receptions OVER 4.1,over,0.4
+Saquon Barkley,Rushing Yards,70.8,105.0,76.8,BAL,home,clear,2025-09-40,6,PHI,Saquon Barkley Rushing Yards OVER 70.8,over,6.0
+Saquon Barkley,Rush TDs,0.5,1.0,1.0,BAL,home,clear,2025-09-40,6,PHI,Saquon Barkley Rush TDs OVER 0.5,over,0.5
+Saquon Barkley,Receptions,1.7,3.0,1.9,BAL,home,clear,2025-09-40,6,PHI,Saquon Barkley Receptions OVER 1.7,over,0.2
+Josh Jacobs,Rushing Yards,107.7,90.0,116.5,MIA,home,clear,2025-09-40,6,GB,Josh Jacobs Rushing Yards OVER 107.7,over,8.8
+Josh Jacobs,Rush TDs,0.5,0.8,1.0,MIA,home,clear,2025-09-40,6,GB,Josh Jacobs Rush TDs OVER 0.5,over,0.5
+Breece Hall,Rushing Yards,78.5,85.0,89.2,ARI,home,clear,2025-09-40,6,NYJ,Breece Hall Rushing Yards OVER 78.5,over,10.7
+Breece Hall,Receptions,4.2,4.0,4.6,ARI,home,clear,2025-09-40,6,NYJ,Breece Hall Receptions OVER 4.2,over,0.4
+Kyren Williams,Rushing Yards,84.9,88.0,90.3,MIN,away,dome,2025-09-40,6,LAR,Kyren Williams Rushing Yards OVER 84.9,over,5.4
+Kyren Williams,Receptions,5.6,2.5,6.1,MIN,away,dome,2025-09-40,6,LAR,Kyren Williams Receptions OVER 5.6,over,0.5
+Bijan Robinson,Rushing Yards,123.3,92.0,131.2,DEN,home,dome,2025-09-40,6,ATL,Bijan Robinson Rushing Yards OVER 123.3,over,7.9
+Bijan Robinson,Rush TDs,0.5,0.8,1.0,DEN,home,dome,2025-09-40,6,ATL,Bijan Robinson Rush TDs OVER 0.5,over,0.5
+Bijan Robinson,Receptions,5.8,3.5,6.1,DEN,home,dome,2025-09-40,6,ATL,Bijan Robinson Receptions OVER 5.8,over,0.3
+Tyreek Hill,Receptions,8.1,7.5,9.1,IND,home,clear,2025-09-40,6,MIA,Tyreek Hill Receptions OVER 8.1,over,1.0
+Tyreek Hill,Receiving Yards,116.8,105.0,130.9,IND,home,clear,2025-09-40,6,MIA,Tyreek Hill Receiving Yards OVER 116.8,over,14.1
+Tyreek Hill,Rec Targets,8.4,10.0,8.9,IND,home,clear,2025-09-40,6,MIA,Tyreek Hill Rec Targets OVER 8.4,over,0.5
+CeeDee Lamb,Receptions,7.9,7.0,8.9,LAR,home,dome,2025-09-40,6,DAL,CeeDee Lamb Receptions OVER 7.9,over,1.0
+CeeDee Lamb,Receiving Yards,118.0,95.0,125.8,LAR,home,dome,2025-09-40,6,DAL,CeeDee Lamb Receiving Yards OVER 118.0,over,7.8
+CeeDee Lamb,Rec Targets,11.2,9.5,12.6,LAR,home,dome,2025-09-40,6,DAL,CeeDee Lamb Rec Targets OVER 11.2,over,1.4
+CeeDee Lamb,Rec TDs,0.5,0.7,1.0,LAR,home,dome,2025-09-40,6,DAL,CeeDee Lamb Rec TDs OVER 0.5,over,0.5
+Amon-Ra St. Brown,Receptions,6.8,8.0,7.3,PHI,away,clear,2025-09-40,6,DET,Amon-Ra St. Brown Receptions OVER 6.8,over,0.5
+Amon-Ra St. Brown,Receiving Yards,71.8,85.0,79.8,PHI,away,clear,2025-09-40,6,DET,Amon-Ra St. Brown Receiving Yards OVER 71.8,over,8.0
+Amon-Ra St. Brown,Rec Targets,8.1,10.5,8.8,PHI,away,clear,2025-09-40,6,DET,Amon-Ra St. Brown Rec Targets OVER 8.1,over,0.7
+Ja'Marr Chase,Receptions,3.2,6.5,3.6,NYG,away,dome,2025-09-40,6,CIN,Ja'Marr Chase Receptions OVER 3.2,over,0.4
+Ja'Marr Chase,Receiving Yards,68.3,90.0,72.7,NYG,away,dome,2025-09-40,6,CIN,Ja'Marr Chase Receiving Yards OVER 68.3,over,4.4
+Ja'Marr Chase,Rec Targets,8.1,9.0,9.3,NYG,away,dome,2025-09-40,6,CIN,Ja'Marr Chase Rec Targets OVER 8.1,over,1.2
+Justin Jefferson,Receptions,3.7,6.8,4.2,SEA,away,clear,2025-09-40,6,MIN,Justin Jefferson Receptions OVER 3.7,over,0.5
+Justin Jefferson,Receiving Yards,57.0,100.0,64.3,SEA,away,clear,2025-09-40,6,MIN,Justin Jefferson Receiving Yards OVER 57.0,over,7.3
+Justin Jefferson,Rec Targets,6.8,9.2,7.2,SEA,away,clear,2025-09-40,6,MIN,Justin Jefferson Rec Targets OVER 6.8,over,0.4
+Justin Jefferson,Rec TDs,0.5,0.7,0.0,SEA,away,clear,2025-09-40,6,MIN,Justin Jefferson Rec TDs UNDER 0.5,under,-0.5
+A.J. Brown,Receptions,7.5,6.2,8.9,NE,home,clear,2025-09-40,6,PHI,A.J. Brown Receptions OVER 7.5,over,1.4
+A.J. Brown,Receiving Yards,68.0,92.0,72.5,NE,home,clear,2025-09-40,6,PHI,A.J. Brown Receiving Yards OVER 68.0,over,4.5
+A.J. Brown,Rec Targets,3.1,8.5,3.6,NE,home,clear,2025-09-40,6,PHI,A.J. Brown Rec Targets OVER 3.1,over,0.5
+Garrett Wilson,Receptions,5.7,6.5,6.1,ATL,home,clear,2025-09-40,6,NYJ,Garrett Wilson Receptions OVER 5.7,over,0.4
+Garrett Wilson,Receiving Yards,95.9,88.0,100.9,ATL,home,clear,2025-09-40,6,NYJ,Garrett Wilson Receiving Yards OVER 95.9,over,5.0
+Garrett Wilson,Rec Targets,10.5,9.0,12.0,ATL,home,clear,2025-09-40,6,NYJ,Garrett Wilson Rec Targets OVER 10.5,over,1.5
+Garrett Wilson,Rec TDs,0.5,0.6,0.0,ATL,home,clear,2025-09-40,6,NYJ,Garrett Wilson Rec TDs UNDER 0.5,under,-0.5
+Patrick Mahomes,Passing Yards,285.9,285.0,300.7,LAC,home,clear,2025-09-47,7,KC,Patrick Mahomes Passing Yards OVER 285.9,over,14.8
+Patrick Mahomes,Pass Completions,21.9,24.0,22.9,LAC,home,clear,2025-09-47,7,KC,Patrick Mahomes Pass Completions OVER 21.9,over,1.0
+Patrick Mahomes,Pass TDs,1.5,2.1,4.0,LAC,home,clear,2025-09-47,7,KC,Patrick Mahomes Pass TDs OVER 1.5,over,2.5
+Jalen Hurts,Passing Yards,264.5,245.0,300.2,MIN,home,clear,2025-09-47,7,PHI,Jalen Hurts Passing Yards OVER 264.5,over,35.7
+Jalen Hurts,Pass Completions,20.8,20.0,21.7,MIN,home,clear,2025-09-47,7,PHI,Jalen Hurts Pass Completions OVER 20.8,over,0.9
+Jalen Hurts,Pass TDs,1.5,1.8,2.0,MIN,home,clear,2025-09-47,7,PHI,Jalen Hurts Pass TDs OVER 1.5,over,0.5
+Lamar Jackson,Passing Yards,243.0,255.0,253.8,JAX,home,clear,2025-09-47,7,BAL,Lamar Jackson Passing Yards OVER 243.0,over,10.8
+Lamar Jackson,Pass Completions,14.0,21.0,15.0,JAX,home,clear,2025-09-47,7,BAL,Lamar Jackson Pass Completions OVER 14.0,over,1.0
+Lamar Jackson,Pass TDs,1.5,2.0,2.0,JAX,home,clear,2025-09-47,7,BAL,Lamar Jackson Pass TDs OVER 1.5,over,0.5
+Joe Burrow,Passing Yards,189.9,280.0,201.3,LV,away,clear,2025-09-47,7,CIN,Joe Burrow Passing Yards OVER 189.9,over,11.4
+Joe Burrow,Pass Completions,31.1,25.0,32.9,LV,away,clear,2025-09-47,7,CIN,Joe Burrow Pass Completions OVER 31.1,over,1.8
+Joe Burrow,Pass TDs,0.5,2.2,1.0,LV,away,clear,2025-09-47,7,CIN,Joe Burrow Pass TDs OVER 0.5,over,0.5
+Dak Prescott,Passing Yards,280.0,275.0,303.0,KC,away,dome,2025-09-47,7,DAL,Dak Prescott Passing Yards OVER 280.0,over,23.0
+Dak Prescott,Pass Completions,19.4,24.0,20.3,KC,away,dome,2025-09-47,7,DAL,Dak Prescott Pass Completions OVER 19.4,over,0.9
+Dak Prescott,Pass TDs,1.5,2.0,1.0,KC,away,dome,2025-09-47,7,DAL,Dak Prescott Pass TDs UNDER 1.5,under,-0.5
+Tua Tagovailoa,Passing Yards,200.5,265.0,226.2,JAX,home,clear,2025-09-47,7,MIA,Tua Tagovailoa Passing Yards OVER 200.5,over,25.7
+Tua Tagovailoa,Pass Completions,23.1,23.0,24.9,JAX,home,clear,2025-09-47,7,MIA,Tua Tagovailoa Pass Completions OVER 23.1,over,1.8
+Tua Tagovailoa,Pass TDs,0.5,1.9,1.0,JAX,home,clear,2025-09-47,7,MIA,Tua Tagovailoa Pass TDs OVER 0.5,over,0.5
+Derrick Henry,Rushing Yards,122.0,115.0,128.5,DAL,away,clear,2025-09-47,7,BAL,Derrick Henry Rushing Yards OVER 122.0,over,6.5
+Derrick Henry,Rush TDs,0.5,1.2,2.0,DAL,away,clear,2025-09-47,7,BAL,Derrick Henry Rush TDs OVER 0.5,over,1.5
+Christian McCaffrey,Rushing Yards,124.6,95.0,132.0,ATL,away,dome,2025-09-47,7,SF,Christian McCaffrey Rushing Yards OVER 124.6,over,7.4
+Christian McCaffrey,Rush TDs,0.5,0.9,0.0,ATL,away,dome,2025-09-47,7,SF,Christian McCaffrey Rush TDs UNDER 0.5,under,-0.5
+Christian McCaffrey,Receptions,4.9,5.0,5.9,ATL,away,dome,2025-09-47,7,SF,Christian McCaffrey Receptions OVER 4.9,over,1.0
+Saquon Barkley,Rushing Yards,123.7,105.0,136.9,CAR,away,rain,2025-09-47,7,PHI,Saquon Barkley Rushing Yards OVER 123.7,over,13.2
+Saquon Barkley,Rush TDs,0.5,1.0,1.0,CAR,away,rain,2025-09-47,7,PHI,Saquon Barkley Rush TDs OVER 0.5,over,0.5
+Saquon Barkley,Receptions,3.9,3.0,4.3,CAR,away,rain,2025-09-47,7,PHI,Saquon Barkley Receptions OVER 3.9,over,0.4
+Josh Jacobs,Rushing Yards,34.2,90.0,35.7,NYJ,home,clear,2025-09-47,7,GB,Josh Jacobs Rushing Yards OVER 34.2,over,1.5
+Josh Jacobs,Rush TDs,0.5,0.8,1.0,NYJ,home,clear,2025-09-47,7,GB,Josh Jacobs Rush TDs OVER 0.5,over,0.5
+Kyren Williams,Rushing Yards,36.0,88.0,40.2,HOU,home,dome,2025-09-47,7,LAR,Kyren Williams Rushing Yards OVER 36.0,over,4.2
+Kyren Williams,Rush TDs,0.5,1.1,1.0,HOU,home,dome,2025-09-47,7,LAR,Kyren Williams Rush TDs OVER 0.5,over,0.5
+Kyren Williams,Receptions,2.3,2.5,2.5,HOU,home,dome,2025-09-47,7,LAR,Kyren Williams Receptions OVER 2.3,over,0.2
+Bijan Robinson,Rushing Yards,133.9,92.0,150.1,NE,home,dome,2025-09-47,7,ATL,Bijan Robinson Rushing Yards OVER 133.9,over,16.2
+Bijan Robinson,Receptions,4.6,3.5,5.6,NE,home,dome,2025-09-47,7,ATL,Bijan Robinson Receptions OVER 4.6,over,1.0
+CeeDee Lamb,Receptions,3.1,7.0,3.3,CLE,home,dome,2025-09-47,7,DAL,CeeDee Lamb Receptions OVER 3.1,over,0.2
+CeeDee Lamb,Receiving Yards,102.8,95.0,111.9,CLE,home,dome,2025-09-47,7,DAL,CeeDee Lamb Receiving Yards OVER 102.8,over,9.1
+CeeDee Lamb,Rec Targets,8.2,9.5,9.2,CLE,home,dome,2025-09-47,7,DAL,CeeDee Lamb Rec Targets OVER 8.2,over,1.0
+Amon-Ra St. Brown,Receptions,11.4,8.0,12.2,GB,away,cloudy,2025-09-47,7,DET,Amon-Ra St. Brown Receptions OVER 11.4,over,0.8
+Amon-Ra St. Brown,Receiving Yards,76.0,85.0,81.7,GB,away,cloudy,2025-09-47,7,DET,Amon-Ra St. Brown Receiving Yards OVER 76.0,over,5.7
+Amon-Ra St. Brown,Rec Targets,10.0,10.5,11.5,GB,away,cloudy,2025-09-47,7,DET,Amon-Ra St. Brown Rec Targets OVER 10.0,over,1.5
+Amon-Ra St. Brown,Rec TDs,0.5,0.9,1.0,GB,away,cloudy,2025-09-47,7,DET,Amon-Ra St. Brown Rec TDs OVER 0.5,over,0.5
+Ja'Marr Chase,Receptions,3.7,6.5,4.1,CLE,home,clear,2025-09-47,7,CIN,Ja'Marr Chase Receptions OVER 3.7,over,0.4
+Ja'Marr Chase,Receiving Yards,87.0,90.0,94.3,CLE,home,clear,2025-09-47,7,CIN,Ja'Marr Chase Receiving Yards OVER 87.0,over,7.3
+Ja'Marr Chase,Rec Targets,5.4,9.0,5.8,CLE,home,clear,2025-09-47,7,CIN,Ja'Marr Chase Rec Targets OVER 5.4,over,0.4
+Justin Jefferson,Receptions,5.7,6.8,6.1,NE,away,clear,2025-09-47,7,MIN,Justin Jefferson Receptions OVER 5.7,over,0.4
+Justin Jefferson,Receiving Yards,80.9,100.0,91.6,NE,away,clear,2025-09-47,7,MIN,Justin Jefferson Receiving Yards OVER 80.9,over,10.7
+Justin Jefferson,Rec Targets,7.5,9.2,8.0,NE,away,clear,2025-09-47,7,MIN,Justin Jefferson Rec Targets OVER 7.5,over,0.5
+Garrett Wilson,Receptions,4.5,6.5,5.1,DET,home,clear,2025-09-47,7,NYJ,Garrett Wilson Receptions OVER 4.5,over,0.6
+Garrett Wilson,Receiving Yards,58.7,88.0,66.5,DET,home,clear,2025-09-47,7,NYJ,Garrett Wilson Receiving Yards OVER 58.7,over,7.8
+Garrett Wilson,Rec Targets,6.8,9.0,7.5,DET,home,clear,2025-09-47,7,NYJ,Garrett Wilson Rec Targets OVER 6.8,over,0.7
+Garrett Wilson,Rec TDs,0.5,0.6,0.0,DET,home,clear,2025-09-47,7,NYJ,Garrett Wilson Rec TDs UNDER 0.5,under,-0.5
+Puka Nacua,Receptions,10.8,7.2,11.9,MIA,home,dome,2025-09-47,7,LAR,Puka Nacua Receptions OVER 10.8,over,1.1
+Puka Nacua,Receiving Yards,168.5,98.0,179.6,MIA,home,dome,2025-09-47,7,LAR,Puka Nacua Receiving Yards OVER 168.5,over,11.1
+Puka Nacua,Rec Targets,8.1,9.8,9.3,MIA,home,dome,2025-09-47,7,LAR,Puka Nacua Rec Targets OVER 8.1,over,1.2

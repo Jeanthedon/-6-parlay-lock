@@ -9,7 +9,18 @@ import pandas as pd
 
 def load_calibration_results():
     """Load the most recent historical calibration results"""
-    results_path = "data/historical_calibration_results_20251018_212114.json"
+    # Try to find the most recent results file
+    import os
+    import glob
+    
+    results_files = glob.glob("data/historical_calibration_results_*.json")
+    if results_files:
+        # Sort by timestamp (filename ends with YYYYMMDD_HHMMSS.json)
+        results_path = sorted(results_files)[-1]
+        print(f"📂 Using calibration file: {results_path}")
+    else:
+        results_path = "data/historical_calibration_results_20251018_212114.json"
+        print(f"⚠️ Using default file: {results_path}")
     
     with open(results_path, 'r') as f:
         return json.load(f)
