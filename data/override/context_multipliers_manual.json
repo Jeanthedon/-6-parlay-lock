@@ -1,158 +1,351 @@
 {
-  "version": "1.0",
-  "source": "2025 NFL Week 7 Historical Calibration",
-  "last_updated": "2025-10-18T21:10:00",
+  "version": "2.1",
+  "source": "2025 NFL Week 7 System Predictions (Expanded)",
+  "last_updated": "2025-10-18T21:25:24.993660",
+  "overall_accuracy": 52.94117647058824,
+  "sample_size": 68,
   "context_multipliers": {
-    "Passing Yards": {
+    "Receiving Yards": {
       "weather": {
-        "dome": {
-          "multiplier": 1.00,
-          "accuracy": 50.0,
-          "sample": "2/4",
-          "note": "Neutral - 50% accuracy"
-        },
         "clear": {
-          "multiplier": 1.00,
-          "accuracy": 50.0,
-          "sample": "2/4",
-          "note": "Neutral - 50% accuracy"
+          "multiplier": 0.65,
+          "accuracy": 25.0,
+          "correct": 1,
+          "total": 4,
+          "sample_warning": false
         },
-        "rain": {
-          "multiplier": 0.30,
-          "accuracy": 0.0,
-          "sample": "0/1",
-          "note": "DANGER - 0% accuracy in rain"
+        "dome": {
+          "multiplier": 0.85,
+          "accuracy": 40.0,
+          "correct": 2,
+          "total": 5,
+          "sample_warning": false
         }
       },
       "location": {
         "home": {
           "multiplier": 0.85,
           "accuracy": 40.0,
-          "sample": "2/5",
-          "note": "Below average at home"
+          "correct": 2,
+          "total": 5,
+          "sample_warning": false
         },
         "away": {
-          "multiplier": 1.00,
-          "accuracy": 50.0,
-          "sample": "2/4",
-          "note": "Neutral away"
+          "multiplier": 0.65,
+          "accuracy": 25.0,
+          "correct": 1,
+          "total": 4,
+          "sample_warning": false
         }
       }
     },
-    "Receiving Yards": {
+    "Rush TDs": {
       "weather": {
+        "rain": {
+          "multiplier": 1.1,
+          "accuracy": 100.0,
+          "correct": 1,
+          "total": 1,
+          "sample_warning": true
+        },
         "dome": {
-          "multiplier": 1.05,
-          "accuracy": 60.0,
-          "sample": "estimated from clear",
-          "note": "Indoor environment - moderate boost"
+          "multiplier": 1.1,
+          "accuracy": 100.0,
+          "correct": 2,
+          "total": 2,
+          "sample_warning": true
         },
         "clear": {
-          "multiplier": 1.20,
-          "accuracy": 75.0,
-          "sample": "3/4",
-          "note": "Strong performance in clear weather"
-        },
-        "rain": {
-          "multiplier": 0.30,
-          "accuracy": 0.0,
-          "sample": "0/2",
-          "note": "DANGER - 0% accuracy in rain (avoid!)"
+          "multiplier": 1.1,
+          "accuracy": 100.0,
+          "correct": 1,
+          "total": 1,
+          "sample_warning": true
         }
       },
       "location": {
         "home": {
-          "multiplier": 0.30,
+          "multiplier": 1.2,
+          "accuracy": 100.0,
+          "correct": 4,
+          "total": 4,
+          "sample_warning": false
+        }
+      }
+    },
+    "Rushing Yards": {
+      "weather": {
+        "rain": {
+          "multiplier": 1.2,
+          "accuracy": 100.0,
+          "correct": 3,
+          "total": 3,
+          "sample_warning": false
+        },
+        "dome": {
+          "multiplier": 1.1,
+          "accuracy": 100.0,
+          "correct": 1,
+          "total": 1,
+          "sample_warning": true
+        },
+        "clear": {
+          "multiplier": 1.2,
+          "accuracy": 80.0,
+          "correct": 4,
+          "total": 5,
+          "sample_warning": false
+        }
+      },
+      "location": {
+        "home": {
+          "multiplier": 1.2,
+          "accuracy": 88.9,
+          "correct": 8,
+          "total": 9,
+          "sample_warning": false
+        }
+      }
+    },
+    "Rec Targets": {
+      "weather": {
+        "dome": {
+          "multiplier": 1.0,
+          "accuracy": 57.1,
+          "correct": 4,
+          "total": 7,
+          "sample_warning": false
+        },
+        "clear": {
+          "multiplier": 0.85,
           "accuracy": 0.0,
-          "sample": "0/3",
-          "note": "DANGER - 0% accuracy at home"
+          "correct": 0,
+          "total": 1,
+          "sample_warning": true
+        },
+        "rain": {
+          "multiplier": 0.85,
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 1,
+          "sample_warning": true
+        }
+      },
+      "location": {
+        "home": {
+          "multiplier": 1.05,
+          "accuracy": 66.7,
+          "correct": 4,
+          "total": 6,
+          "sample_warning": false
         },
         "away": {
-          "multiplier": 1.20,
-          "accuracy": 100.0,
-          "sample": "3/3",
-          "note": "EXPERT - perfect away performance"
+          "multiplier": 0.3,
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 3,
+          "sample_warning": false
+        }
+      }
+    },
+    "Pass Completions": {
+      "weather": {
+        "clear": {
+          "multiplier": 1.2,
+          "accuracy": 85.7,
+          "correct": 6,
+          "total": 7,
+          "sample_warning": false
+        },
+        "dome": {
+          "multiplier": 1.05,
+          "accuracy": 66.7,
+          "correct": 2,
+          "total": 3,
+          "sample_warning": false
+        },
+        "rain": {
+          "multiplier": 0.85,
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 1,
+          "sample_warning": true
+        }
+      },
+      "location": {
+        "away": {
+          "multiplier": 1.2,
+          "accuracy": 85.7,
+          "correct": 6,
+          "total": 7,
+          "sample_warning": false
+        },
+        "home": {
+          "multiplier": 1.0,
+          "accuracy": 50.0,
+          "correct": 2,
+          "total": 4,
+          "sample_warning": false
         }
       }
     },
     "Receptions": {
       "weather": {
         "dome": {
-          "multiplier": 1.20,
-          "accuracy": 100.0,
-          "sample": "2/2",
-          "note": "EXPERT - perfect in dome"
+          "multiplier": 0.65,
+          "accuracy": 33.3,
+          "correct": 1,
+          "total": 3,
+          "sample_warning": false
         },
         "clear": {
-          "multiplier": 1.20,
-          "accuracy": 100.0,
-          "sample": "5/5",
-          "note": "EXPERT - perfect in clear"
+          "multiplier": 0.85,
+          "accuracy": 40.0,
+          "correct": 2,
+          "total": 5,
+          "sample_warning": false
         },
         "rain": {
-          "multiplier": 1.00,
-          "accuracy": null,
-          "sample": "0/0",
-          "note": "No data - use baseline"
+          "multiplier": 0.3,
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 3,
+          "sample_warning": false
         }
       },
       "location": {
-        "home": {
-          "multiplier": 1.20,
-          "accuracy": 100.0,
-          "sample": "2/2",
-          "note": "EXPERT - perfect at home"
-        },
         "away": {
-          "multiplier": 1.20,
-          "accuracy": 100.0,
-          "sample": "5/5",
-          "note": "EXPERT - perfect away"
+          "multiplier": 1.0,
+          "accuracy": 50.0,
+          "correct": 2,
+          "total": 4,
+          "sample_warning": false
+        },
+        "home": {
+          "multiplier": 0.5,
+          "accuracy": 14.3,
+          "correct": 1,
+          "total": 7,
+          "sample_warning": false
         }
       }
     },
-    "Rushing Yards": {
+    "Rec TDs": {
       "weather": {
-        "dome": {
-          "multiplier": 1.20,
-          "accuracy": 100.0,
-          "sample": "1/1",
-          "note": "Perfect in dome (small sample)"
-        },
         "clear": {
-          "multiplier": 0.30,
+          "multiplier": 1.1,
+          "accuracy": 100.0,
+          "correct": 1,
+          "total": 1,
+          "sample_warning": true
+        },
+        "dome": {
+          "multiplier": 1.1,
+          "accuracy": 100.0,
+          "correct": 2,
+          "total": 2,
+          "sample_warning": true
+        }
+      },
+      "location": {
+        "away": {
+          "multiplier": 1.1,
+          "accuracy": 100.0,
+          "correct": 1,
+          "total": 1,
+          "sample_warning": true
+        },
+        "home": {
+          "multiplier": 1.1,
+          "accuracy": 100.0,
+          "correct": 2,
+          "total": 2,
+          "sample_warning": true
+        }
+      }
+    },
+    "Passing Yards": {
+      "weather": {
+        "clear": {
+          "multiplier": 1.0,
+          "accuracy": 50.0,
+          "correct": 1,
+          "total": 2,
+          "sample_warning": true
+        },
+        "dome": {
+          "multiplier": 1.05,
+          "accuracy": 66.7,
+          "correct": 2,
+          "total": 3,
+          "sample_warning": false
+        }
+      },
+      "location": {
+        "away": {
+          "multiplier": 1.0,
+          "accuracy": 50.0,
+          "correct": 1,
+          "total": 2,
+          "sample_warning": true
+        },
+        "home": {
+          "multiplier": 1.05,
+          "accuracy": 66.7,
+          "correct": 2,
+          "total": 3,
+          "sample_warning": false
+        }
+      }
+    },
+    "Pass TDs": {
+      "weather": {
+        "clear": {
+          "multiplier": 0.3,
           "accuracy": 0.0,
-          "sample": "0/2",
-          "note": "DANGER - 0% in clear (surprising!)"
+          "correct": 0,
+          "total": 4,
+          "sample_warning": false
+        },
+        "dome": {
+          "multiplier": 0.85,
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 2,
+          "sample_warning": true
         },
         "rain": {
-          "multiplier": 1.20,
-          "accuracy": 100.0,
-          "sample": "1/1",
-          "note": "Perfect in rain (small sample)"
+          "multiplier": 0.85,
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 1,
+          "sample_warning": true
         }
       },
       "location": {
         "home": {
-          "multiplier": 1.00,
-          "accuracy": 50.0,
-          "sample": "2/4",
-          "note": "Neutral at home"
+          "multiplier": 0.3,
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 5,
+          "sample_warning": false
         },
         "away": {
-          "multiplier": 1.00,
-          "accuracy": null,
-          "sample": "0/0",
-          "note": "No away data - use baseline"
+          "multiplier": 0.85,
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 2,
+          "sample_warning": true
         }
       }
     }
   },
   "usage_notes": [
+    "Based on SYSTEM PREDICTIONS vs actual results (not just CSV data)",
     "Multipliers below 0.50 = DANGER ZONE (avoid or reduce stake)",
     "Multipliers 0.85-1.05 = Neutral adjustment",
     "Multipliers above 1.15 = Strong boost (prioritize)",
-    "Small samples (<3) should be treated with caution",
+    "sample_warning=true = Less than 3 samples (use caution)",
     "Missing context = use 1.0 (no adjustment)"
   ]
 }
