@@ -1542,7 +1542,7 @@ def main(use_live_data: bool = False, league: str = "NFL") -> None:
 
     # Determine data source based on league
     if league == "NFL":
-        sample_file = "data/nfl_props.csv"
+        sample_file = "data/nfl_props_enhanced.csv"  # Phase 3: Use enhanced data with specialist fields
         print(f"🏈 Loading NFL props from {sample_file}")
     elif league == "MLB":
         sample_file = "deployment_results/sample_input.csv"

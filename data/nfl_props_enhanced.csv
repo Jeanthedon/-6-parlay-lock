@@ -1,0 +1,928 @@
+player,market,line,confidence,team,prediction,game_id,stadium,weather,home_away,opponent,season_avg
+Bijan Robinson + James Cook,rush+rec tds (combo),1.5,70,ATL/BUF,OVER,NFL-20251013,,clear,away,UNK,1.4
+Bijan Robinson + James Cook,rush+rec tds (combo),2.5,70,ATL/BUF,OVER,NFL-20251013,,clear,away,UNK,2.4
+Drake London + Khalil Shakir,rush+rec tds (combo),0.5,70,ATL/BUF,OVER,NFL-20251013,,clear,away,UNK,0.5
+Bijan Robinson + Josh Allen,rush+rec tds (combo),1.5,70,ATL/BUF,OVER,NFL-20251013,,clear,away,UNK,1.4
+Bijan Robinson + Josh Allen,rush+rec tds (combo),2.5,70,ATL/BUF,OVER,NFL-20251013,,clear,away,UNK,2.4
+Kyle Pitts + Dalton Kincaid,rush+rec tds (combo),0.5,70,ATL/BUF,OVER,NFL-20251013,,clear,away,UNK,0.5
+Josh Allen,passing yards in first 10 attempts,74.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,70.8
+Josh Allen,yards on first pass completion,8.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,8.1
+Josh Allen,completions in first 10 pass attempts,7.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,7.1
+Josh Allen,fantasy score,22.0,70,BUF,OVER,NFL-20251013,,dome,away,ATL,20.9
+Bijan Robinson,rush yards in first 5 attempts,21.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,20.4
+Bijan Robinson,yards on first reception,6.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,6.2
+Bijan Robinson,receiving yards in first 2 receptions,12.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,11.9
+Bijan Robinson,fantasy score,19.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,18.5
+Kyle Pitts,receiving yards in first 2 receptions,18.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,17.6
+James Cook,rush yards in first 5 attempts,20.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,19.5
+James Cook,yards on first reception,5.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,5.2
+James Cook,fantasy score,16.0,70,BUF,OVER,NFL-20251013,,dome,away,ATL,15.2
+Khalil Shakir,yards on first reception,8.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,8.1
+Khalil Shakir,receiving yards in first 2 receptions,18.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,17.6
+Khalil Shakir,fantasy score,11.0,70,BUF,OVER,NFL-20251013,,dome,away,ATL,10.4
+Dalton Kincaid,yards on first reception,7.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,7.1
+Dalton Kincaid,receiving yards in first 2 receptions,16.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,15.7
+Dalton Kincaid,fantasy score,9.0,70,BUF,OVER,NFL-20251013,,dome,away,ATL,8.5
+Drake London,yards on first reception,10.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,10.0
+Drake London,receiving yards in first 2 receptions,20.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,19.5
+Drake London,fantasy score,15.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,14.7
+Michael Penix,yards on first pass completion,7.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,7.1
+Michael Penix,passing yards in first 10 attempts,67.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,64.1
+Michael Penix,completions in first 10 pass attempts,6.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,6.2
+Joshua Palmer,yards on first reception,9.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,9.0
+Joshua Palmer,fantasy score,4.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,4.3
+Gregory Rousseau,sacks,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+Gregory Rousseau,sacks,0.25,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.2
+Josh Allen,rush+rec tds,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+Josh Allen,rush+rec tds,1.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,1.4
+Josh Allen,longest completion,35.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,33.7
+Josh Allen,longest rush,14.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,13.8
+Josh Allen,pass tds,1.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,1.4
+Josh Allen,pass yards,228.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,217.1
+Josh Allen,pass+rush yds,269.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,256.0
+Josh Allen,rush yards,34.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,32.8
+Josh Allen,pass tds,2.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,2.4
+Josh Allen,pass yards,199.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,189.5
+Josh Allen,pass yards,274.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,260.8
+Josh Allen,pass yards,249.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,237.0
+Josh Allen,pass yards,299.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,284.5
+Josh Allen,rush yards,24.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,23.3
+Josh Allen,rush yards,49.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,47.0
+Josh Allen,rush yards,39.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,37.5
+Josh Allen,rush yards,64.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,61.3
+Josh Allen,pass yards,269.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,256.0
+Josh Allen,pass yards,189.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,180.0
+Josh Allen,pass yards,209.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,199.0
+Josh Allen,rush attempts,8.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,8.1
+Josh Allen,rush attempts,5.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,5.2
+Josh Allen,rush yards,59.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,56.5
+Josh Allen,rush yards,19.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,18.5
+Josh Allen,rush yards,29.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,28.0
+Josh Allen,pass attempts,30.0,70,BUF,OVER,NFL-20251013,,dome,away,ATL,28.5
+Josh Allen,pass completions,20.0,70,BUF,OVER,NFL-20251013,,dome,away,ATL,19.0
+Josh Allen,rush attempts,7.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,7.1
+Josh Allen,pass+rush yds,224.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,213.3
+Josh Allen,pass+rush yds,249.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,237.0
+Josh Allen,pass+rush yds,299.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,284.5
+Josh Allen,pass+rush yds,324.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,308.3
+Josh Allen,pass+rush yds,349.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,332.0
+Josh Allen,int,1.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,1.4
+Josh Allen,pass attempts,34.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,32.8
+Josh Allen,pass completions,24.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,23.3
+Josh Allen,rush attempts,6.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,6.2
+Josh Allen,pass+rush yds,239.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,227.5
+Josh Allen,pass attempts,27.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,26.1
+Josh Allen,pass completions,17.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,16.6
+Josh Allen,pass attempts,25.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,24.2
+Josh Allen,completion percentage,68.1,70,BUF,OVER,NFL-20251013,,dome,away,ATL,64.7
+Josh Allen,pass completions,19.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,18.5
+Josh Allen,longest completion,29.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,28.0
+Josh Allen,longest completion,44.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,42.3
+Josh Allen,longest completion,39.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,37.5
+Josh Allen,longest rush,19.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,18.5
+Josh Allen,longest rush,24.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,23.3
+Josh Allen,longest rush,9.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,9.0
+Josh Allen,quarters with 5+ rush yards,3.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+Josh Allen,quarters with 25+ pass yards,3.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+Josh Allen,halves with 100+ pass yards,1.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,1.4
+Josh Allen,halves with 25+ rush yards,1.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,1.4
+Josh Allen,quarters with 50+ pass yards,3.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+Josh Allen,halves with 150+ pass yards,1.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,1.4
+Josh Allen,pass tds,1.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,1.4
+Bijan Robinson,rush+rec tds,1.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,1.4
+Bijan Robinson,receiving yards,31.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,29.9
+Bijan Robinson,rush+rec tds,0.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,0.5
+Bijan Robinson,longest reception,14.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,13.8
+Bijan Robinson,longest rush,15.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,14.7
+Bijan Robinson,rush+rec yds,110.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,105.0
+Bijan Robinson,receiving yards,24.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,23.3
+Bijan Robinson,receiving yards,39.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,37.5
+Bijan Robinson,receiving yards,49.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,47.0
+Bijan Robinson,receiving yards,64.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,61.3
+Bijan Robinson,rush yards,64.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,61.3
+Bijan Robinson,rush yards,99.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,94.5
+Bijan Robinson,rush yards,74.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,70.8
+Bijan Robinson,rush yards,109.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,104.0
+Bijan Robinson,rush yards,89.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,85.0
+Bijan Robinson,rush yards,119.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,113.5
+Bijan Robinson,rush yards,59.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,56.5
+Bijan Robinson,rush yards,69.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,66.0
+Bijan Robinson,receptions,4.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,4.3
+Bijan Robinson,receptions,3.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,3.3
+Bijan Robinson,receptions,5.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,5.2
+Bijan Robinson,receiving yards,19.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,18.5
+Bijan Robinson,receiving yards,59.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,56.5
+Bijan Robinson,receptions,2.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,2.4
+Bijan Robinson,receptions,6.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,6.2
+Bijan Robinson,rush+rec yds,99.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,94.5
+Bijan Robinson,rush+rec yds,89.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,85.0
+Bijan Robinson,rush+rec yds,149.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,142.0
+Bijan Robinson,rush+rec yds,124.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,118.3
+Bijan Robinson,rush+rec yds,174.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,165.8
+Bijan Robinson,rush attempts,19.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,18.5
+Bijan Robinson,rush attempts,14.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,13.8
+Bijan Robinson,rush attempts,15.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,14.7
+Bijan Robinson,rush attempts,21.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,20.4
+Bijan Robinson,rush attempts,13.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,12.8
+Bijan Robinson,longest reception,19.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,18.5
+Bijan Robinson,longest reception,24.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,23.3
+Bijan Robinson,longest reception,9.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,9.0
+Bijan Robinson,longest rush,19.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,18.5
+Bijan Robinson,longest rush,24.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,23.3
+Bijan Robinson,longest rush,14.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,13.8
+Bijan Robinson,receptions,4.0,74,ATL,OVER,NFL-20251013,,dome,home,BUF,3.8
+Bijan Robinson,quarters with 5+ rush yards,3.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,3.3
+Bijan Robinson,rec targets,5.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,5.2
+Bijan Robinson,halves with 25+ receiving yards,1.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,1.4
+Bijan Robinson,halves with 25+ rush yards,1.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,1.4
+Bijan Robinson,quarters with 10+ rush yards,3.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,3.3
+Bijan Robinson,quarters with 20+ rush yards,3.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,3.3
+Bijan Robinson,yards on first rush attempt,3.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,3.3
+Ray Davis,rush+rec tds,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+Tyrell Shavers,rush+rec tds,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+Kyle Pitts,rush+rec tds,0.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,0.5
+Kyle Pitts,longest reception,18.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,17.6
+Kyle Pitts,receiving yards,24.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,23.3
+Kyle Pitts,receiving yards,49.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,47.0
+Kyle Pitts,receiving yards,64.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,61.3
+Kyle Pitts,receiving yards,79.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,75.5
+Kyle Pitts,receptions,5.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,5.2
+Kyle Pitts,receptions,3.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,3.3
+Kyle Pitts,receiving yards,74.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,70.8
+Kyle Pitts,longest reception,24.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,23.3
+Kyle Pitts,longest reception,29.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,28.0
+Kyle Pitts,longest reception,14.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,13.8
+Kyle Pitts,receiving yards,40.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,38.5
+Kyle Pitts,fantasy score,9.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,9.0
+Kyle Pitts,rec targets,5.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,5.2
+Kyle Pitts,halves with 25+ receiving yards,1.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,1.4
+Kyle Pitts,receiving yards,29.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,28.0
+Kyle Pitts,receiving yards,19.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,18.5
+Kyle Pitts,receptions,4.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,4.3
+Kyle Pitts,receptions,6.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,6.2
+Kyle Pitts,receptions,2.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,2.4
+Ray-Ray McCloud,rush+rec tds,0.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,0.5
+Ray-Ray McCloud,longest reception,12.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,11.9
+Ray-Ray McCloud,receiving yards,18.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,17.6
+Ray-Ray McCloud,receptions,2.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,2.4
+Ray-Ray McCloud,longest reception,19.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,18.5
+Ray-Ray McCloud,longest reception,14.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,13.8
+Ray-Ray McCloud,longest reception,9.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,9.0
+Ray-Ray McCloud,receiving yards,29.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,28.0
+Ray-Ray McCloud,receiving yards,39.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,37.5
+Ray-Ray McCloud,receiving yards,49.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,47.0
+Ray-Ray McCloud,receiving yards,9.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,9.0
+Ray-Ray McCloud,receiving yards,14.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,13.8
+Ray-Ray McCloud,receiving yards,59.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,56.5
+Ray-Ray McCloud,receptions,3.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,3.3
+Ray-Ray McCloud,receptions,4.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,4.3
+Ray-Ray McCloud,receptions,1.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,1.4
+James Cook,rush+rec tds,1.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,1.4
+James Cook,rush+rec tds,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+James Cook,longest reception,9.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,9.0
+James Cook,longest rush,15.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,14.7
+James Cook,receiving yards,24.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,23.3
+James Cook,receiving yards,39.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,37.5
+James Cook,receiving yards,49.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,47.0
+James Cook,receiving yards,13.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,12.8
+James Cook,rush yards,71.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,67.9
+James Cook,rush+rec yds,90.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,86.0
+James Cook,rush yards,99.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,94.5
+James Cook,rush yards,49.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,47.0
+James Cook,rush yards,64.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,61.3
+James Cook,rush yards,89.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,85.0
+James Cook,rush yards,109.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,104.0
+James Cook,rush yards,59.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,56.5
+James Cook,receptions,1.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,1.4
+James Cook,receptions,3.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+James Cook,rush attempts,20.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,19.5
+James Cook,rush attempts,16.0,70,BUF,OVER,NFL-20251013,,dome,away,ATL,15.2
+James Cook,rush attempts,14.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,13.8
+James Cook,longest reception,14.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,13.8
+James Cook,longest reception,19.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,18.5
+James Cook,receptions,2.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,2.4
+James Cook,rush attempts,17.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,16.6
+James Cook,rush attempts,13.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,12.8
+James Cook,receiving yards,9.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,9.0
+James Cook,receiving yards,4.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,4.3
+James Cook,receptions,4.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,4.3
+James Cook,rush+rec yds,69.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,66.0
+James Cook,rush+rec yds,79.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,75.5
+James Cook,rush+rec yds,109.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,104.0
+James Cook,rush+rec yds,124.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,118.3
+James Cook,rush+rec yds,99.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,94.5
+James Cook,rush+rec yds,74.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,70.8
+James Cook,longest rush,19.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,18.5
+James Cook,longest rush,24.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,23.3
+James Cook,longest rush,14.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,13.8
+James Cook,quarters with 5+ rush yards,3.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+James Cook,rec targets,3.0,70,BUF,OVER,NFL-20251013,,dome,away,ATL,2.8
+James Cook,halves with 25+ rush yards,1.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,1.4
+James Cook,quarters with 10+ rush yards,3.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+James Cook,halves with 50+ rush yards,1.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,1.4
+James Cook,quarters with 20+ rush yards,3.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+James Cook,yards on first rush attempt,3.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+Curtis Samuel,rush+rec tds,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+Khalil Shakir,rush+rec tds,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+Khalil Shakir,longest reception,19.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,18.5
+Khalil Shakir,receiving yards,24.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,23.3
+Khalil Shakir,receiving yards,39.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,37.5
+Khalil Shakir,receiving yards,64.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,61.3
+Khalil Shakir,receiving yards,79.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,75.5
+Khalil Shakir,receiving yards,99.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,94.5
+Khalil Shakir,receiving yards,48.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,46.1
+Khalil Shakir,receptions,5.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,5.2
+Khalil Shakir,receptions,7.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,7.1
+Khalil Shakir,receptions,4.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,4.3
+Khalil Shakir,receptions,3.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+Khalil Shakir,receiving yards,29.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,28.0
+Khalil Shakir,receptions,6.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,6.2
+Khalil Shakir,longest reception,24.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,23.3
+Khalil Shakir,longest reception,29.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,28.0
+Khalil Shakir,longest reception,14.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,13.8
+Khalil Shakir,rec targets,6.0,70,BUF,OVER,NFL-20251013,,dome,away,ATL,5.7
+Khalil Shakir,halves with 25+ receiving yards,1.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,1.4
+Khalil Shakir,quarters with 1+ reception,3.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+Dalton Kincaid,receiving yards,39.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,37.5
+Dalton Kincaid,longest reception,18.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,17.6
+Dalton Kincaid,receiving yards,24.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,23.3
+Dalton Kincaid,receiving yards,49.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,47.0
+Dalton Kincaid,rush+rec tds,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+Dalton Kincaid,receiving yards,79.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,75.5
+Dalton Kincaid,receptions,5.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,5.2
+Dalton Kincaid,receptions,3.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+Dalton Kincaid,receiving yards,19.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,18.5
+Dalton Kincaid,receiving yards,29.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,28.0
+Dalton Kincaid,receptions,2.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,2.4
+Dalton Kincaid,receptions,4.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,4.3
+Dalton Kincaid,receptions,6.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,6.2
+Dalton Kincaid,longest reception,24.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,23.3
+Dalton Kincaid,longest reception,29.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,28.0
+Dalton Kincaid,longest reception,14.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,13.8
+Dalton Kincaid,rec targets,5.0,70,BUF,OVER,NFL-20251013,,dome,away,ATL,4.8
+Dalton Kincaid,halves with 25+ receiving yards,1.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,1.4
+Tyler Allgeier,rush+rec tds,0.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,0.5
+Tyler Allgeier,rush yards,39.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,37.5
+Tyler Allgeier,rush yards,49.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,47.0
+Tyler Allgeier,rush yards,64.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,61.3
+Tyler Allgeier,rush yards,30.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,29.0
+Tyler Allgeier,rush yards,24.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,23.3
+Tyler Allgeier,longest rush,10.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,10.0
+Tyler Allgeier,rush yards,19.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,18.5
+Tyler Allgeier,rush yards,59.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,56.5
+Tyler Allgeier,rush attempts,11.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,10.9
+Tyler Allgeier,rush attempts,7.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,7.1
+Tyler Allgeier,rush attempts,5.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,5.2
+Tyler Allgeier,longest rush,14.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,13.8
+Tyler Allgeier,longest rush,19.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,18.5
+Tyler Allgeier,fantasy score,5.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,5.2
+Tyler Allgeier,rush attempts,6.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,6.2
+Tyler Allgeier,rush attempts,9.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,9.0
+Tyler Allgeier,halves with 25+ rush yards,1.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,1.4
+Tyler Allgeier,receptions,0.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,0.5
+Tyler Allgeier,receiving yards,24.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,23.3
+Tyler Allgeier,receptions,1.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,1.4
+Drake London,rush+rec tds,0.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,0.5
+Drake London,receiving yards,72.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,68.9
+Drake London,longest reception,23.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,22.3
+Drake London,receiving yards,49.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,47.0
+Drake London,receiving yards,99.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,94.5
+Drake London,receiving yards,79.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,75.5
+Drake London,receiving yards,89.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,85.0
+Drake London,receiving yards,109.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,104.0
+Drake London,receiving yards,39.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,37.5
+Drake London,receiving yards,59.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,56.5
+Drake London,receptions,7.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,7.1
+Drake London,receptions,4.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,4.3
+Drake London,receptions,6.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,6.2
+Drake London,receptions,8.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,8.1
+Drake London,longest reception,29.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,28.0
+Drake London,longest reception,24.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,23.3
+Drake London,longest reception,19.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,18.5
+Drake London,rec targets,9.0,70,ATL,OVER,NFL-20251013,,dome,home,BUF,8.5
+Drake London,halves with 25+ receiving yards,1.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,1.4
+Drake London,quarters with 1+ reception,3.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,3.3
+Drake London,receptions,5.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,5.2
+Drake London,quarters with 2+ receptions,3.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,3.3
+Drake London,receptions,6.0,74,ATL,OVER,NFL-20251013,,dome,home,BUF,5.7
+Dawson Knox,rush+rec tds,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+Dawson Knox,receiving yards,24.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,23.3
+Dawson Knox,receiving yards,49.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,47.0
+Keon Coleman,rush+rec tds,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+Keon Coleman,longest reception,19.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,18.5
+Keon Coleman,receiving yards,24.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,23.3
+Keon Coleman,receiving yards,49.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,47.0
+Keon Coleman,receiving yards,64.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,61.3
+Keon Coleman,receiving yards,79.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,75.5
+Keon Coleman,receiving yards,39.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,37.5
+Keon Coleman,receptions,3.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+Keon Coleman,receptions,5.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,5.2
+Keon Coleman,longest reception,24.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,23.3
+Keon Coleman,longest reception,29.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,28.0
+Keon Coleman,longest reception,14.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,13.8
+Keon Coleman,receiving yards,59.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,56.5
+Keon Coleman,receiving yards,19.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,18.5
+Keon Coleman,receiving yards,29.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,28.0
+Keon Coleman,receptions,2.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,2.4
+Keon Coleman,receptions,4.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,4.3
+Keon Coleman,fantasy score,9.0,70,BUF,OVER,NFL-20251013,,dome,away,ATL,8.5
+Keon Coleman,rec targets,5.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,5.2
+Keon Coleman,quarters with 1+ reception,3.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+Ty Johnson,rush+rec tds,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+Charlie Woerner,rush+rec tds,0.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,0.5
+Bradley Pinion,punts,3.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,3.3
+Casey Washington,rush+rec tds,0.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,0.5
+Casey Washington,longest reception,15.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,14.7
+Casey Washington,receiving yards,26.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,25.2
+Casey Washington,receiving yards,39.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,37.5
+Casey Washington,receiving yards,49.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,47.0
+Casey Washington,receiving yards,64.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,61.3
+Casey Washington,receptions,1.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,1.4
+Casey Washington,receptions,3.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,3.3
+Casey Washington,receptions,2.5,74,ATL,OVER,NFL-20251013,,dome,home,BUF,2.4
+Casey Washington,receiving yards,74.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,70.8
+Casey Washington,longest reception,24.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,23.3
+Casey Washington,longest reception,29.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,28.0
+Casey Washington,longest reception,9.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,9.0
+Michael Penix,pass yards,225.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,214.2
+Michael Penix,rush yards,8.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,8.1
+Michael Penix,pass tds,1.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,1.4
+Michael Penix,pass tds,2.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,2.4
+Michael Penix,pass tds,0.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,0.5
+Michael Penix,rush+rec tds,0.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,0.5
+Michael Penix,int,0.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,0.5
+Michael Penix,longest rush,6.0,70,ATL,OVER,NFL-20251013,,dome,home,BUF,5.7
+Michael Penix,longest completion,33.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,31.8
+Michael Penix,pass+rush yds,235.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,223.7
+Michael Penix,pass yards,199.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,189.5
+Michael Penix,pass yards,174.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,165.8
+Michael Penix,pass yards,249.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,237.0
+Michael Penix,pass yards,274.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,260.8
+Michael Penix,pass yards,299.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,284.5
+Michael Penix,rush yards,24.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,23.3
+Michael Penix,pass yards,189.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,180.0
+Michael Penix,pass yards,179.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,170.5
+Michael Penix,longest completion,39.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,37.5
+Michael Penix,longest completion,44.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,42.3
+Michael Penix,longest completion,29.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,28.0
+Michael Penix,pass attempts,31.0,70,ATL,OVER,NFL-20251013,,dome,home,BUF,29.4
+Michael Penix,pass completions,20.0,70,ATL,OVER,NFL-20251013,,dome,home,BUF,19.0
+Michael Penix,rush yards,19.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,18.5
+Michael Penix,pass+rush yds,199.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,189.5
+Michael Penix,pass+rush yds,224.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,213.3
+Michael Penix,pass+rush yds,274.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,260.8
+Michael Penix,pass+rush yds,249.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,237.0
+Michael Penix,pass+rush yds,299.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,284.5
+Michael Penix,rush yards,4.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,4.3
+Michael Penix,rush yards,14.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,13.8
+Michael Penix,pass attempts,35.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,33.7
+Michael Penix,pass attempts,27.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,26.1
+Michael Penix,pass attempts,29.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,28.0
+Michael Penix,pass completions,21.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,20.4
+Michael Penix,pass completions,17.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,16.6
+Michael Penix,int,1.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,1.4
+Michael Penix,pass+rush yds,209.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,199.0
+Michael Penix,completion percentage,64.2,70,ATL,OVER,NFL-20251013,,dome,home,BUF,61.0
+Michael Penix,longest rush,9.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,9.0
+Michael Penix,longest rush,14.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,13.8
+Michael Penix,fantasy score,15.0,70,ATL,OVER,NFL-20251013,,dome,home,BUF,14.2
+Michael Penix,rush attempts,2.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,2.4
+Michael Penix,rush attempts,5.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,5.2
+Michael Penix,quarters with 25+ pass yards,3.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,3.3
+Michael Penix,halves with 100+ pass yards,1.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,1.4
+Michael Penix,quarters with 50+ pass yards,3.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,3.3
+Michael Penix,halves with 150+ pass yards,1.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,1.4
+Elijah Moore,rush+rec tds,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+Joshua Palmer,rush+rec tds,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+Joshua Palmer,longest reception,14.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,13.8
+Joshua Palmer,receiving yards,39.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,37.5
+Joshua Palmer,receiving yards,24.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,23.3
+Joshua Palmer,receiving yards,49.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,47.0
+Joshua Palmer,receiving yards,64.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,61.3
+Joshua Palmer,receiving yards,18.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,17.6
+Joshua Palmer,receptions,3.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+Joshua Palmer,longest reception,19.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,18.5
+Joshua Palmer,longest reception,24.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,23.3
+Joshua Palmer,longest reception,9.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,9.0
+Joshua Palmer,receptions,1.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,1.4
+Joshua Palmer,receiving yards,9.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,9.0
+Joshua Palmer,receiving yards,14.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,13.8
+Joshua Palmer,receptions,2.5,74,BUF,OVER,NFL-20251013,,dome,away,ATL,2.4
+Joshua Palmer,receiving yards,4.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,4.3
+Jackson Hawes,rush+rec tds,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+Leonard Floyd,sacks,0.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,0.5
+Leonard Floyd,sacks,0.25,70,ATL,OVER,NFL-20251013,,dome,home,BUF,0.2
+Joey Bosa,sacks,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+Kaden Elliss,sacks,0.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,0.5
+Kaden Elliss,sacks,0.25,70,ATL,OVER,NFL-20251013,,dome,home,BUF,0.2
+Matt Prater,fg made,1.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,1.4
+Matt Prater,pat made,2.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,2.4
+Matt Prater,fg made,0.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,0.5
+Matt Prater,fg made,2.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,2.4
+Matt Prater,pat made,3.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+Matt Prater,kicking points,7.0,70,BUF,OVER,NFL-20251013,,dome,away,ATL,6.6
+Matt Prater,fantasy score,8.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,8.1
+Taylor Rapp,tackles+ast,5.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,5.2
+Jessie Bates,tackles+ast,6.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,6.2
+Christian Benford,tackles+ast,4.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,4.3
+Divine Deablo,tackles+ast,5.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,5.2
+Parker Romo,kicking points,6.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,6.2
+Parker Romo,fg made,1.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,1.4
+Parker Romo,fantasy score,7.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,7.1
+Cole Bishop,tackles+ast,5.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,5.2
+Xavier Watts,tackles+ast,6.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,6.2
+Mitch Wishnowsky,punts,3.5,70,BUF,OVER,NFL-20251013,,dome,away,ATL,3.3
+Parker Romo + Matt Prater,fg made (combo),3.5,70,ATL/BUF,OVER,NFL-20251013,,clear,away,UNK,3.3
+Parker Romo + Matt Prater,longest fg made yds (combo),52.5,70,ATL/BUF,OVER,NFL-20251013,,clear,away,UNK,49.9
+Parker Romo + Matt Prater,shortest fg made yds (combo),27.5,70,ATL/BUF,OVER,NFL-20251013,,clear,away,UNK,26.1
+Parker Romo + Matt Prater,field goal yards (combo),130.5,70,ATL/BUF,OVER,NFL-20251013,,clear,away,UNK,124.0
+Michael Penix + Josh Allen,pass yards (combo),450.5,70,ATL/BUF,OVER,NFL-20251013,,clear,away,UNK,428.0
+Bijan Robinson + James Cook,rush yards (combo),145.5,70,ATL/BUF,OVER,NFL-20251013,,clear,away,UNK,138.2
+Drake London + Khalil Shakir,receiving yards (combo),121.5,70,ATL/BUF,OVER,NFL-20251013,,clear,away,UNK,115.4
+Bijan Robinson + Josh Allen,rush+rec yds (combo),147.5,70,ATL/BUF,OVER,NFL-20251013,,clear,away,UNK,140.1
+Kyle Pitts + Dalton Kincaid,receiving yards (combo),81.5,70,ATL/BUF,OVER,NFL-20251013,,clear,away,UNK,77.4
+Mike Hughes,tackles+ast,4.5,70,ATL,OVER,NFL-20251013,,dome,home,BUF,4.3
+Jayden Daniels + Caleb Williams,rush+rec tds (combo),0.5,70,WAS/CHI,OVER,NFL-20251013,,clear,away,UNK,0.5
+Jacory Croskey-Merritt + D'Andre Swift,rush+rec tds (combo),0.5,70,WAS/CHI,OVER,NFL-20251013,,clear,away,UNK,0.5
+Jacory Croskey-Merritt + D'Andre Swift,rush+rec tds (combo),1.5,70,WAS/CHI,OVER,NFL-20251013,,clear,away,UNK,1.4
+Caleb Williams,yards on first pass completion,8.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,8.1
+Caleb Williams,completions in first 10 pass attempts,6.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,6.2
+Caleb Williams,passing yards in first 10 attempts,67.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,64.1
+D'Andre Swift,rush yards in first 5 attempts,18.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,17.6
+D'Andre Swift,receiving yards in first 2 receptions,10.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,10.0
+Jayden Daniels,yards on first pass completion,7.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,7.1
+Jayden Daniels,completions in first 10 pass attempts,7.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,7.1
+Jayden Daniels,passing yards in first 10 attempts,70.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,67.0
+Jayden Daniels,rush yards in first 5 attempts,26.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,25.2
+Zach Ertz,fantasy score,8.0,70,WAS,OVER,NFL-20251013,,clear,home,CHI,7.6
+Zach Ertz,receiving yards in first 2 receptions,16.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,15.7
+D.J. Moore,yards on first reception,8.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,8.1
+D.J. Moore,fantasy score,10.0,70,CHI,OVER,NFL-20251013,,clear,away,WAS,9.5
+D.J. Moore,receiving yards in first 2 receptions,19.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,18.5
+Rome Odunze,yards on first reception,10.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,10.0
+Rome Odunze,fantasy score,14.0,70,CHI,OVER,NFL-20251013,,clear,away,WAS,13.3
+Rome Odunze,receiving yards in first 2 receptions,23.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,22.3
+Olamide Zaccheaus,yards on first reception,8.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,8.1
+Olamide Zaccheaus,fantasy score,6.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,6.2
+Olamide Zaccheaus,receiving yards in first 2 receptions,16.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,15.7
+Deebo Samuel,fantasy score,14.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,13.8
+Deebo Samuel,receiving yards in first 2 receptions,19.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,18.5
+Jacory Croskey-Merritt,rush yards in first 5 attempts,20.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,19.5
+Roschon Johnson,rush+rec tds,0.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.5
+Caleb Williams,pass yards,234.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,222.8
+Caleb Williams,pass tds,2.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,2.4
+Caleb Williams,rush+rec tds,0.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.5
+Caleb Williams,longest completion,35.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,33.7
+Caleb Williams,longest rush,10.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,10.0
+Caleb Williams,pass attempts,35.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,33.7
+Caleb Williams,pass attempts,32.0,70,CHI,OVER,NFL-20251013,,clear,away,WAS,30.4
+Caleb Williams,pass attempts,29.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,28.0
+Caleb Williams,pass attempts,27.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,26.1
+Caleb Williams,pass completions,21.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,20.4
+Caleb Williams,pass completions,20.0,70,CHI,OVER,NFL-20251013,,clear,away,WAS,19.0
+Caleb Williams,pass completions,17.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,16.6
+Caleb Williams,pass yards,279.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,265.5
+Caleb Williams,pass yards,274.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,260.8
+Caleb Williams,pass yards,269.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,256.0
+Caleb Williams,pass yards,289.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,275.0
+Caleb Williams,pass yards,199.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,189.5
+Caleb Williams,pass yards,209.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,199.0
+Caleb Williams,pass yards,189.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,180.0
+Caleb Williams,pass yards,219.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,208.5
+Caleb Williams,pass+rush yds,262.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,249.4
+Caleb Williams,rush yards,39.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,37.5
+Caleb Williams,rush yards,49.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,47.0
+Caleb Williams,longest completion,44.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,42.3
+Caleb Williams,longest completion,39.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,37.5
+Caleb Williams,longest completion,29.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,28.0
+Caleb Williams,int,1.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,1.4
+Caleb Williams,rush yards,24.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,23.3
+Caleb Williams,completion percentage,62.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,59.4
+Caleb Williams,rush yards,29.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,28.0
+Caleb Williams,rush yards,9.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,9.0
+Caleb Williams,rush yards,19.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,18.5
+Caleb Williams,rush yards,14.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,13.8
+Caleb Williams,pass+rush yds,299.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,284.5
+Caleb Williams,pass+rush yds,309.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,294.0
+Caleb Williams,pass+rush yds,319.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,303.5
+Caleb Williams,pass+rush yds,229.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,218.0
+Caleb Williams,pass+rush yds,239.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,227.5
+Caleb Williams,pass+rush yds,219.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,208.5
+Caleb Williams,fantasy score,19.0,70,CHI,OVER,NFL-20251013,,clear,away,WAS,18.1
+Caleb Williams,longest rush,14.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,13.8
+Caleb Williams,longest rush,19.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,18.5
+Caleb Williams,longest rush,9.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,9.0
+Caleb Williams,longest completion,34.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,32.8
+Caleb Williams,int,0.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.5
+Caleb Williams,rush attempts,4.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,4.3
+Caleb Williams,rush attempts,6.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,6.2
+Caleb Williams,rush attempts,9.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,9.0
+Caleb Williams,rush attempts,5.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,5.2
+Caleb Williams,rush attempts,3.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,3.3
+Caleb Williams,halves with 25+ rush yards,1.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,1.4
+Caleb Williams,quarters with 5+ rush yards,3.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,3.3
+Caleb Williams,halves with 50+ rush yards,1.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,1.4
+Caleb Williams,pass tds,1.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,1.4
+Cole Kmet,rush+rec tds,0.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.5
+Cole Kmet,longest reception,12.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,11.9
+Cole Kmet,receiving yards,18.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,17.6
+Cole Kmet,receptions,1.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,1.4
+Cole Kmet,receiving yards,39.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,37.5
+Cole Kmet,receiving yards,24.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,23.3
+Cole Kmet,receiving yards,49.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,47.0
+Cole Kmet,receiving yards,64.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,61.3
+Cole Kmet,receptions,3.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,3.3
+Cole Kmet,longest reception,9.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,9.0
+Cole Kmet,longest reception,19.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,18.5
+Cole Kmet,longest reception,14.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,13.8
+Cole Kmet,rec targets,3.0,70,CHI,OVER,NFL-20251013,,clear,away,WAS,2.8
+D'Andre Swift,rush+rec tds,1.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,1.4
+D'Andre Swift,rush yards,48.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,46.1
+D'Andre Swift,yards on first rush attempt,3.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,3.3
+D'Andre Swift,rush+rec tds,0.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.5
+D'Andre Swift,rush yards,69.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,66.0
+D'Andre Swift,rush yards,59.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,56.5
+D'Andre Swift,rush yards,79.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,75.5
+D'Andre Swift,rush yards,89.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,85.0
+D'Andre Swift,rush yards,39.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,37.5
+D'Andre Swift,rush yards,29.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,28.0
+D'Andre Swift,longest rush,12.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,11.9
+D'Andre Swift,receiving yards,24.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,23.3
+D'Andre Swift,receiving yards,39.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,37.5
+D'Andre Swift,receiving yards,49.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,47.0
+D'Andre Swift,receiving yards,64.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,61.3
+D'Andre Swift,receptions,3.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,3.3
+D'Andre Swift,receptions,5.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,5.2
+D'Andre Swift,receptions,2.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,2.4
+D'Andre Swift,rush+rec yds,71.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,67.9
+D'Andre Swift,longest reception,10.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,10.0
+D'Andre Swift,receiving yards,18.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,17.6
+D'Andre Swift,longest reception,14.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,13.8
+D'Andre Swift,longest reception,19.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,18.5
+D'Andre Swift,longest reception,9.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,9.0
+D'Andre Swift,longest rush,14.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,13.8
+D'Andre Swift,longest rush,19.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,18.5
+D'Andre Swift,longest rush,9.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,9.0
+D'Andre Swift,rush yards,34.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,32.8
+D'Andre Swift,rush+rec yds,124.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,118.3
+D'Andre Swift,rush+rec yds,99.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,94.5
+D'Andre Swift,fantasy score,12.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,11.9
+D'Andre Swift,rush+rec tds,0.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.5
+D'Andre Swift,rush attempts,14.0,70,CHI,OVER,NFL-20251013,,clear,away,WAS,13.3
+D'Andre Swift,receiving yards,9.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,9.0
+D'Andre Swift,receiving yards,14.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,13.8
+D'Andre Swift,receptions,4.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,4.3
+D'Andre Swift,rush+rec yds,89.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,85.0
+D'Andre Swift,rush+rec yds,59.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,56.5
+D'Andre Swift,rush+rec yds,49.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,47.0
+D'Andre Swift,rec targets,4.0,70,CHI,OVER,NFL-20251013,,clear,away,WAS,3.8
+D'Andre Swift,receptions,1.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,1.4
+D'Andre Swift,quarters with 5+ rush yards,3.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,3.3
+D'Andre Swift,rush attempts,11.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,10.9
+D'Andre Swift,rush attempts,16.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,15.7
+D'Andre Swift,rush attempts,19.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,18.5
+D'Andre Swift,halves with 25+ rush yards,1.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,1.4
+D'Andre Swift,receptions,3.0,74,CHI,OVER,NFL-20251013,,clear,away,WAS,2.8
+Jayden Daniels,rush yards,46.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,44.2
+Jayden Daniels,pass tds,2.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,2.4
+Jayden Daniels,rush+rec tds,0.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,0.5
+Jayden Daniels,pass tds,1.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+Jayden Daniels,longest completion,35.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,33.7
+Jayden Daniels,longest rush,15.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,14.7
+Jayden Daniels,int,0.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,0.5
+Jayden Daniels,pass yards,249.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,237.0
+Jayden Daniels,pass yards,274.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,260.8
+Jayden Daniels,pass yards,299.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,284.5
+Jayden Daniels,pass yards,199.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,189.5
+Jayden Daniels,pass yards,174.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,165.8
+Jayden Daniels,rush yards,64.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,61.3
+Jayden Daniels,rush yards,79.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,75.5
+Jayden Daniels,rush yards,24.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,23.3
+Jayden Daniels,pass+rush yds,272.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,258.9
+Jayden Daniels,pass yards,221.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,210.4
+Jayden Daniels,pass yards,259.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,246.5
+Jayden Daniels,pass yards,209.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,199.0
+Jayden Daniels,pass attempts,29.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,28.0
+Jayden Daniels,pass tds,0.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,0.5
+Jayden Daniels,pass completions,20.0,70,WAS,OVER,NFL-20251013,,clear,home,CHI,19.0
+Jayden Daniels,pass attempts,31.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,29.9
+Jayden Daniels,pass attempts,25.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,24.2
+Jayden Daniels,pass attempts,23.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,22.3
+Jayden Daniels,pass completions,21.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,20.4
+Jayden Daniels,pass completions,17.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,16.6
+Jayden Daniels,pass yards,189.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,180.0
+Jayden Daniels,int,1.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+Jayden Daniels,longest completion,44.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,42.3
+Jayden Daniels,longest completion,39.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,37.5
+Jayden Daniels,longest completion,29.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,28.0
+Jayden Daniels,completion percentage,69.3,70,WAS,OVER,NFL-20251013,,clear,home,CHI,65.8
+Jayden Daniels,rush yards,59.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,56.5
+Jayden Daniels,rush yards,29.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,28.0
+Jayden Daniels,pass+rush yds,299.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,284.5
+Jayden Daniels,pass+rush yds,309.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,294.0
+Jayden Daniels,pass+rush yds,289.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,275.0
+Jayden Daniels,pass+rush yds,229.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,218.0
+Jayden Daniels,pass+rush yds,239.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,227.5
+Jayden Daniels,pass+rush yds,219.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,208.5
+Jayden Daniels,fantasy score,21.0,70,WAS,OVER,NFL-20251013,,clear,home,CHI,19.9
+Jayden Daniels,rush attempts,8.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,8.1
+Jayden Daniels,longest rush,19.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,18.5
+Jayden Daniels,longest rush,24.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,23.3
+Jayden Daniels,rush attempts,9.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,9.0
+Jayden Daniels,rush attempts,5.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,5.2
+Jayden Daniels,longest rush,14.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,13.8
+Jayden Daniels,quarters with 5+ rush yards,3.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Jayden Daniels,rush attempts,11.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,10.9
+Jayden Daniels,halves with 25+ rush yards,1.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+Zach Ertz,rush+rec tds,0.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,0.5
+Zach Ertz,longest reception,13.0,70,WAS,OVER,NFL-20251013,,clear,home,CHI,12.3
+Zach Ertz,receiving yards,39.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,37.5
+Zach Ertz,receiving yards,49.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,47.0
+Zach Ertz,receiving yards,64.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,61.3
+Zach Ertz,receiving yards,28.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,27.1
+Zach Ertz,receiving yards,24.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,23.3
+Zach Ertz,receptions,3.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Zach Ertz,receptions,5.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,5.2
+Zach Ertz,longest reception,19.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,18.5
+Zach Ertz,receiving yards,59.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,56.5
+Zach Ertz,receiving yards,19.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,18.5
+Zach Ertz,receiving yards,14.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,13.8
+Zach Ertz,receptions,4.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,4.3
+Zach Ertz,receptions,2.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,2.4
+Zach Ertz,longest reception,9.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,9.0
+Zach Ertz,rec targets,5.0,70,WAS,OVER,NFL-20251013,,clear,home,CHI,4.8
+Cairo Santos,kicking points,6.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,6.2
+Cairo Santos,pat made,2.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,2.4
+Cairo Santos,fg made,2.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,2.4
+Cairo Santos,fg made,0.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.5
+Cairo Santos,pat made,1.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,1.4
+Cairo Santos,fg made,1.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,1.4
+Cairo Santos,fg made,3.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,3.3
+Cairo Santos,fantasy score,7.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,7.1
+D.J. Moore,rush+rec tds,0.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.5
+D.J. Moore,longest reception,17.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,16.6
+D.J. Moore,receiving yards,64.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,61.3
+D.J. Moore,receiving yards,49.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,47.0
+D.J. Moore,receiving yards,79.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,75.5
+D.J. Moore,receiving yards,24.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,23.3
+D.J. Moore,receptions,5.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,5.2
+D.J. Moore,receiving yards,39.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,37.5
+D.J. Moore,receiving yards,74.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,70.8
+D.J. Moore,receiving yards,29.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,28.0
+D.J. Moore,receiving yards,19.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,18.5
+D.J. Moore,receptions,4.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,4.3
+D.J. Moore,receptions,6.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,6.2
+D.J. Moore,receptions,2.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,2.4
+D.J. Moore,rush yards,6.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,6.2
+D.J. Moore,longest reception,24.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,23.3
+D.J. Moore,longest reception,19.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,18.5
+D.J. Moore,longest reception,14.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,13.8
+D.J. Moore,rec targets,5.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,5.2
+D.J. Moore,rush yards,19.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,18.5
+D.J. Moore,rush yards,24.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,23.3
+D.J. Moore,rush yards,14.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,13.8
+D.J. Moore,rush+rec yds,39.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,37.5
+D.J. Moore,rush+rec yds,69.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,66.0
+D.J. Moore,rush+rec yds,79.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,75.5
+D.J. Moore,rush+rec yds,59.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,56.5
+D.J. Moore,rush+rec yds,49.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,47.0
+D.J. Moore,halves with 25+ receiving yards,1.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,1.4
+D.J. Moore,rush+rec yds,24.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,23.3
+D.J. Moore,rush yards,9.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,9.0
+Rome Odunze,rush+rec tds,0.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.5
+Rome Odunze,longest reception,24.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,23.3
+Rome Odunze,receiving yards,99.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,94.5
+Rome Odunze,receiving yards,79.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,75.5
+Rome Odunze,receiving yards,67.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,64.1
+Rome Odunze,receiving yards,49.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,47.0
+Rome Odunze,receiving yards,39.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,37.5
+Rome Odunze,receptions,5.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,5.2
+Rome Odunze,receptions,7.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,7.1
+Rome Odunze,receptions,3.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,3.3
+Rome Odunze,longest reception,29.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,28.0
+Rome Odunze,longest reception,34.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,32.8
+Rome Odunze,longest reception,19.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,18.5
+Rome Odunze,receiving yards,74.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,70.8
+Rome Odunze,receiving yards,124.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,118.3
+Rome Odunze,receiving yards,59.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,56.5
+Rome Odunze,receptions,6.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,6.2
+Rome Odunze,rush+rec tds,1.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,1.4
+Rome Odunze,rec targets,7.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,7.1
+Rome Odunze,receptions,4.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,4.3
+Rome Odunze,quarters with 1+ reception,3.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,3.3
+Rome Odunze,quarters with 5+ receiving yards,3.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,3.3
+Rome Odunze,halves with 50+ receiving yards,1.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,1.4
+Montez Sweat,sacks,0.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.5
+Jayden Daniels + Caleb Williams,pass yards (combo),454.5,70,WAS/CHI,OVER,NFL-20251013,,clear,away,UNK,431.8
+Luke McCaffrey,rush+rec tds,0.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,0.5
+Luke McCaffrey,longest reception,16.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,15.7
+Luke McCaffrey,receiving yards,14.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,13.8
+Luke McCaffrey,receiving yards,28.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,27.1
+Luke McCaffrey,receiving yards,9.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,9.0
+Luke McCaffrey,receiving yards,49.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,47.0
+Luke McCaffrey,receiving yards,59.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,56.5
+Luke McCaffrey,receiving yards,69.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,66.0
+Luke McCaffrey,receptions,2.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,2.4
+Luke McCaffrey,receptions,3.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Luke McCaffrey,receptions,1.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+Luke McCaffrey,receptions,4.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,4.3
+Luke McCaffrey,longest reception,19.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,18.5
+Luke McCaffrey,longest reception,24.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,23.3
+Luke McCaffrey,longest reception,9.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,9.0
+Luke McCaffrey,longest reception,14.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,13.8
+Tory Taylor,punts,3.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,3.3
+Tress Way,punts,3.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Matt Gay + Cairo Santos,fg made (combo),3.5,70,WAS/CHI,OVER,NFL-20251013,,clear,away,UNK,3.3
+Matt Gay + Cairo Santos,longest fg made yds (combo),50.5,70,WAS/CHI,OVER,NFL-20251013,,clear,away,UNK,48.0
+Matt Gay + Cairo Santos,shortest fg made yds (combo),26.5,70,WAS/CHI,OVER,NFL-20251013,,clear,away,UNK,25.2
+Matt Gay + Cairo Santos,field goal yards (combo),135.5,70,WAS/CHI,OVER,NFL-20251013,,clear,away,UNK,128.7
+John Bates,longest reception,2.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,2.4
+John Bates,receiving yards,2.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,2.4
+John Bates,receiving yards,24.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,23.3
+John Bates,receiving yards,39.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,37.5
+John Bates,receptions,1.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+John Bates,receptions,0.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,0.5
+Jeremy McNichols,rush+rec tds,0.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,0.5
+Jeremy McNichols,receiving yards,11.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,10.9
+Jeremy McNichols,receptions,1.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+Jeremy McNichols,receiving yards,24.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,23.3
+Jeremy McNichols,receiving yards,39.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,37.5
+Jeremy McNichols,receiving yards,49.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,47.0
+Jeremy McNichols,receptions,3.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Colston Loveland,rush+rec tds,0.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.5
+Kyle Monangai,rush+rec tds,0.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.5
+Luther Burden,rush+rec tds,0.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.5
+Luther Burden,longest reception,13.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,12.8
+Luther Burden,receiving yards,18.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,17.6
+Luther Burden,receiving yards,29.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,28.0
+Luther Burden,receiving yards,24.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,23.3
+Luther Burden,receiving yards,39.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,37.5
+Luther Burden,receiving yards,49.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,47.0
+Luther Burden,receiving yards,9.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,9.0
+Luther Burden,receiving yards,4.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,4.3
+Luther Burden,receiving yards,14.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,13.8
+Luther Burden,receptions,2.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,2.4
+Luther Burden,receptions,3.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,3.3
+Luther Burden,rush+rec yds,19.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,18.5
+Olamide Zaccheaus,rush+rec tds,0.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.5
+Olamide Zaccheaus,longest reception,14.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,13.8
+Olamide Zaccheaus,receiving yards,39.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,37.5
+Olamide Zaccheaus,receiving yards,49.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,47.0
+Olamide Zaccheaus,receiving yards,64.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,61.3
+Olamide Zaccheaus,receiving yards,24.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,23.3
+Olamide Zaccheaus,receiving yards,26.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,25.2
+Olamide Zaccheaus,receptions,3.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,3.3
+Olamide Zaccheaus,receptions,1.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,1.4
+Olamide Zaccheaus,receiving yards,59.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,56.5
+Olamide Zaccheaus,receiving yards,14.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,13.8
+Olamide Zaccheaus,receiving yards,9.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,9.0
+Olamide Zaccheaus,receptions,4.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,4.3
+Olamide Zaccheaus,longest reception,19.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,18.5
+Olamide Zaccheaus,longest reception,24.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,23.3
+Olamide Zaccheaus,longest reception,9.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,9.0
+Olamide Zaccheaus,rec targets,4.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,4.3
+Olamide Zaccheaus,receptions,5.5,74,CHI,OVER,NFL-20251013,,clear,away,WAS,5.2
+Chris Rodriguez,rush+rec tds,0.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,0.5
+Deebo Samuel,rush+rec tds,0.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,0.5
+Deebo Samuel,rush+rec tds,1.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+Deebo Samuel,longest reception,21.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,20.4
+Deebo Samuel,receiving yards,79.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,75.5
+Deebo Samuel,receiving yards,99.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,94.5
+Deebo Samuel,receiving yards,58.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,55.6
+Deebo Samuel,receiving yards,39.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,37.5
+Deebo Samuel,receiving yards,49.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,47.0
+Deebo Samuel,receptions,7.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,7.1
+Deebo Samuel,receptions,3.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Deebo Samuel,longest reception,29.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,28.0
+Deebo Samuel,longest reception,34.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,32.8
+Deebo Samuel,longest reception,14.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,13.8
+Deebo Samuel,receiving yards,74.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,70.8
+Deebo Samuel,receptions,6.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,6.2
+Deebo Samuel,receptions,4.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,4.3
+Deebo Samuel,rush yards,7.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,7.1
+Deebo Samuel,rush yards,19.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,18.5
+Deebo Samuel,rush yards,14.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,13.8
+Deebo Samuel,rush yards,24.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,23.3
+Deebo Samuel,rush+rec yds,49.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,47.0
+Deebo Samuel,rush+rec yds,59.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,56.5
+Deebo Samuel,rush+rec yds,89.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,85.0
+Deebo Samuel,rush+rec yds,99.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,94.5
+Deebo Samuel,rush+rec yds,109.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,104.0
+Deebo Samuel,rush+rec yds,70.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,67.0
+Deebo Samuel,receptions,5.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,5.2
+Deebo Samuel,halves with 25+ receiving yards,1.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+Deebo Samuel,quarters with 1+ reception,3.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Deebo Samuel,quarters with 5+ receiving yards,3.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Deebo Samuel,rush attempts,1.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+Deebo Samuel,rec targets,8.0,70,WAS,OVER,NFL-20251013,,clear,home,CHI,7.6
+Jaylin Lane,rush+rec tds,0.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,0.5
+Jaylin Lane,receiving yards,39.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,37.5
+Jaylin Lane,receiving yards,24.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,23.3
+Jaylin Lane,receiving yards,49.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,47.0
+Jaylin Lane,receiving yards,64.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,61.3
+Jaylin Lane,receptions,3.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Jaylin Lane,receptions,1.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+Jaylin Lane,longest reception,13.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,12.8
+Jaylin Lane,receiving yards,18.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,17.6
+Jaylin Lane,longest reception,9.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,9.0
+Jaylin Lane,longest reception,19.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,18.5
+Jaylin Lane,longest reception,24.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,23.3
+Chris Moore,rush+rec tds,0.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,0.5
+Chris Moore,longest reception,14.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,13.8
+Chris Moore,receiving yards,20.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,19.5
+Chris Moore,receiving yards,39.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,37.5
+Chris Moore,receiving yards,49.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,47.0
+Chris Moore,receiving yards,64.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,61.3
+Chris Moore,receptions,3.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Chris Moore,receptions,1.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+Chris Moore,longest reception,9.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,9.0
+Chris Moore,longest reception,19.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,18.5
+Chris Moore,longest reception,24.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,23.3
+Jacory Croskey-Merritt,rush+rec tds,1.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+Jacory Croskey-Merritt,rush+rec tds,0.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,0.5
+Jacory Croskey-Merritt,longest reception,7.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,7.1
+Jacory Croskey-Merritt,longest rush,16.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,15.7
+Jacory Croskey-Merritt,receiving yards,24.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,23.3
+Jacory Croskey-Merritt,receiving yards,39.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,37.5
+Jacory Croskey-Merritt,receiving yards,49.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,47.0
+Jacory Croskey-Merritt,receiving yards,8.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,8.1
+Jacory Croskey-Merritt,receptions,3.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Jacory Croskey-Merritt,rush yards,79.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,75.5
+Jacory Croskey-Merritt,rush yards,89.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,85.0
+Jacory Croskey-Merritt,rush yards,99.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,94.5
+Jacory Croskey-Merritt,rush yards,68.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,65.1
+Jacory Croskey-Merritt,rush yards,49.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,47.0
+Jacory Croskey-Merritt,rush yards,39.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,37.5
+Jacory Croskey-Merritt,rush+rec yds,82.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,78.4
+Jacory Croskey-Merritt,longest reception,14.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,13.8
+Jacory Croskey-Merritt,longest reception,9.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,9.0
+Jacory Croskey-Merritt,longest rush,19.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,18.5
+Jacory Croskey-Merritt,longest rush,24.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,23.3
+Jacory Croskey-Merritt,longest rush,9.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,9.0
+Jacory Croskey-Merritt,rush yards,44.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,42.3
+Jacory Croskey-Merritt,fantasy score,13.0,70,WAS,OVER,NFL-20251013,,clear,home,CHI,12.3
+Jacory Croskey-Merritt,rush attempts,14.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,13.8
+Jacory Croskey-Merritt,receiving yards,19.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,18.5
+Jacory Croskey-Merritt,receiving yards,4.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,4.3
+Jacory Croskey-Merritt,receptions,2.5,74,WAS,OVER,NFL-20251013,,clear,home,CHI,2.4
+Jacory Croskey-Merritt,rush+rec yds,99.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,94.5
+Jacory Croskey-Merritt,rush+rec yds,89.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,85.0
+Jacory Croskey-Merritt,rush+rec yds,109.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,104.0
+Jacory Croskey-Merritt,rush+rec yds,59.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,56.5
+Jacory Croskey-Merritt,rush+rec yds,49.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,47.0
+Jacory Croskey-Merritt,rush+rec yds,69.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,66.0
+Jacory Croskey-Merritt,rush attempts,16.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,15.7
+Jacory Croskey-Merritt,rush attempts,11.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,10.9
+Jacory Croskey-Merritt,quarters with 5+ rush yards,3.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Jacory Croskey-Merritt,halves with 25+ rush yards,1.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+Jacory Croskey-Merritt,rush attempts,13.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,12.8
+Jacory Croskey-Merritt,longest rush,14.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,13.8
+Jacory Croskey-Merritt,quarters with 10+ rush yards,3.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Jacory Croskey-Merritt,halves with 50+ rush yards,1.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+Jacory Croskey-Merritt,quarters with 20+ rush yards,3.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Jacory Croskey-Merritt,yards on first rush attempt,3.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Matt Gay,fg made,1.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+Matt Gay,pat made,2.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,2.4
+Matt Gay,fg made,2.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,2.4
+Matt Gay,fg made,3.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Matt Gay,pat made,3.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Matt Gay,pat made,1.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,1.4
+Matt Gay,kicking points,8.0,70,WAS,OVER,NFL-20251013,,clear,home,CHI,7.6
+Matt Gay,fantasy score,9.0,70,WAS,OVER,NFL-20251013,,clear,home,CHI,8.5
+Frankie Luvu,assists,2.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,2.4
+Frankie Luvu,sacks,0.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,0.5
+Frankie Luvu,tackles+ast,6.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,6.2
+Frankie Luvu,sacks,0.25,70,WAS,OVER,NFL-20251013,,clear,home,CHI,0.2
+Bobby Wagner,sacks,0.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,0.5
+Bobby Wagner,tackles+ast,9.0,70,WAS,OVER,NFL-20251013,,clear,home,CHI,8.5
+Bobby Wagner,assists,3.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,3.3
+Bobby Wagner,sacks,0.25,70,WAS,OVER,NFL-20251013,,clear,home,CHI,0.2
+Dayo Odeyingbo,sacks,0.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.5
+Dayo Odeyingbo,sacks,0.25,70,CHI,OVER,NFL-20251013,,clear,away,WAS,0.2
+Tremaine Edmunds,tackles+ast,7.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,7.1
+Quan Martin,tackles+ast,5.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,5.2
+Tyrique Stevenson,assists,1.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,1.4
+Tyrique Stevenson,tackles+ast,4.5,70,CHI,OVER,NFL-20251013,,clear,away,WAS,4.3
+Jeremy Reaves,tackles+ast,5.5,70,WAS,OVER,NFL-20251013,,clear,home,CHI,5.2
+Jacory Croskey-Merritt + D'Andre Swift,rush yards (combo),115.5,70,WAS/CHI,OVER,NFL-20251013,,clear,away,UNK,109.7
+Deebo Samuel + Rome Odunze,receiving yards (combo),129.5,70,WAS/CHI,OVER,NFL-20251013,,clear,away,UNK,123.0
+Jacory Croskey-Merritt + Rome Odunze,rush+rec yds (combo),142.5,70,WAS/CHI,OVER,NFL-20251013,,clear,away,UNK,135.4
+Jayden Daniels + Rome Odunze,rush+rec yds (combo),112.5,70,WAS/CHI,OVER,NFL-20251013,,clear,away,UNK,106.9
+Ja'Marr Chase,rush+rec tds,0.5,70,CIN,OVER,NFL-20251013,,clear,home,PIT,0.5
+Tee Higgins,rush+rec tds,0.5,70,CIN,OVER,NFL-20251013,,clear,home,PIT,0.5
+Andrei Iosivas,rush+rec tds,0.5,70,CIN,OVER,NFL-20251013,,clear,home,PIT,0.5
+Darnell Washington,rush+rec tds,0.5,70,PIT,OVER,NFL-20251013,,clear,away,CIN,0.5
+Pat Freiermuth,rush+rec tds,0.5,70,PIT,OVER,NFL-20251013,,clear,away,CIN,0.5
+Chase Brown,rush+rec tds,0.5,70,CIN,OVER,NFL-20251013,,clear,home,PIT,0.5
+Jaylen Warren,rush+rec tds,0.5,70,PIT,OVER,NFL-20251013,,clear,away,CIN,0.5
+Jaylen Warren,rush+rec tds,1.5,70,PIT,OVER,NFL-20251013,,clear,away,CIN,1.4
+Mike Gesicki,rush+rec tds,0.5,70,CIN,OVER,NFL-20251013,,clear,home,PIT,0.5
+Calvin Austin,rush+rec tds,0.5,70,PIT,OVER,NFL-20251013,,clear,away,CIN,0.5
+Roman Wilson,rush+rec tds,0.5,70,PIT,OVER,NFL-20251013,,clear,away,CIN,0.5
+Tanner Hudson,rush+rec tds,0.5,70,CIN,OVER,NFL-20251013,,clear,home,PIT,0.5
+DK Metcalf,rush+rec tds,0.5,70,PIT,OVER,NFL-20251013,,clear,away,CIN,0.5
+Jonnu Smith,rush+rec tds,0.5,70,PIT,OVER,NFL-20251013,,clear,away,CIN,0.5
+Kaleb Johnson,rush+rec tds,0.5,70,PIT,OVER,NFL-20251013,,clear,away,CIN,0.5
+Samaje Perine,rush+rec tds,0.5,70,CIN,OVER,NFL-20251013,,clear,home,PIT,0.5
+Kenneth Gainwell,rush+rec tds,0.5,70,PIT,OVER,NFL-20251013,,clear,away,CIN,0.5
+Noah Fant,rush+rec tds,0.5,70,CIN,OVER,NFL-20251013,,clear,home,PIT,0.5
