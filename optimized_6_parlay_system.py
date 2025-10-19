@@ -23,6 +23,16 @@ import csv
 # Import override engine
 from confidence_override_engine import ConfidenceOverrideEngine
 
+# Phase 3 Integration: Import specialist models and enhanced features
+try:
+    from specialist_model_system import SpecialistModelSystem
+    from enhanced_feature_engineering import EnhancedFeatureEngineer
+    SPECIALISTS_AVAILABLE = True
+    print("✅ Phase 3: Specialist models loaded")
+except ImportError as e:
+    SPECIALISTS_AVAILABLE = False
+    print(f"⚠️  Specialist models not available: {e}")
+
 # Helper to parse confidence values safely for pandas apply
 def _to_float_conf(x: Any) -> float:
     """
@@ -649,6 +659,23 @@ class OptimizedSixParlaySystem:
         # Calibration knobs (lightweight, can be moved to JSON later)
         self.confidence_floor = 50.0  # New: lower bound after adjustments
         self.confidence_cap = 90.0    # New: cap optimistic scores until calibrated
+        
+        # Phase 3: Initialize specialist models if available
+        if SPECIALISTS_AVAILABLE:
+            try:
+                self.specialist_system = SpecialistModelSystem()
+                self.feature_engineer = EnhancedFeatureEngineer()
+                self.use_specialists = True
+                print("✅ Phase 3: Specialist system initialized (Enhanced features + 3 specialist models)")
+            except Exception as e:
+                print(f"⚠️  Failed to initialize specialists: {e}")
+                self.specialist_system = None
+                self.feature_engineer = None
+                self.use_specialists = False
+        else:
+            self.specialist_system = None
+            self.feature_engineer = None
+            self.use_specialists = False
 
     def _load_override_engine(self):
         """Load override engine with data from files if available"""
@@ -1012,6 +1039,52 @@ class OptimizedSixParlaySystem:
             # Convert row to plain dict and add override tag
             play_dict: Dict[str, Any] = dict(play)  # type: ignore[arg-type]
             play_dict['override'] = override_result
+            
+            # ===================================================================
+            # PHASE 3 INTEGRATION: Apply Specialist Models
+            # ===================================================================
+            if self.use_specialists and self.specialist_system and self.feature_engineer:
+                try:
+                    # Step 1: Apply enhanced feature engineering
+                    play_dict = self.feature_engineer.engineer_all_features(play_dict)
+                    
+                    # Step 2: Get specialist prediction
+                    specialist_result = self.specialist_system.ensemble_predict(play_dict)
+                    
+                    # Step 3: Check recommendation
+                    if specialist_result['recommendation'] == 'SKIP':
+                        # Danger scenario detected - auto-skip
+                        override_notes.append(
+                            f"🚨 SPECIALIST SKIP {play['player']} {play['market']}: "
+                            f"{specialist_result['confidence']:.1f}% ({specialist_result['specialist_model']}) "
+                            f"- {', '.join(specialist_result.get('adjustments', []))}"
+                        )
+                        continue  # Skip this pick
+                    
+                    # Step 4: Use specialist confidence if higher than base
+                    specialist_conf = specialist_result['confidence']
+                    base_conf_before_specialist = float(play['confidence'])
+                    
+                    if specialist_conf > base_conf_before_specialist:
+                        # Specialist found boost scenario - use their confidence
+                        play_dict['confidence'] = specialist_conf
+                        play_dict['specialist_model'] = specialist_result['specialist_model']
+                        play_dict['specialist_boost'] = specialist_conf - base_conf_before_specialist
+                        override_notes.append(
+                            f"✅ SPECIALIST BOOST {play['player']} {play['market']}: "
+                            f"+{specialist_conf - base_conf_before_specialist:.1f}% ({specialist_result['specialist_model']})"
+                        )
+                    elif specialist_result['recommendation'] == 'MONITOR':
+                        # Moderate confidence - use specialist insights
+                        play_dict['specialist_model'] = specialist_result['specialist_model']
+                        play_dict['specialist_note'] = 'MONITOR'
+                        
+                except Exception as e:
+                    # If specialist fails, continue with normal processing
+                    print(f"   ⚠️  Specialist error for {play['player']}: {e}")
+            # ===================================================================
+            # END PHASE 3 INTEGRATION
+            # ===================================================================
 
             # Baseline confidence
             base_conf = float(play['confidence'])

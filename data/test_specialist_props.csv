@@ -1,0 +1,11 @@
+player,market,line,confidence,team,prediction,game_id,stadium,weather,home_away,opponent,season_avg
+Patrick Mahomes,Passing Yards,290.5,70,KC,OVER,NFL-20251020,Arrowhead,rain,away,NE,285.0
+Tyreek Hill,Receptions,5.5,55,MIA,OVER,NFL-20251020,Hard Rock,rain,away,BUF,6.2
+Josh Allen,Passing Yards,280.5,70,BUF,OVER,NFL-20251020,Highmark,clear,home,MIA,275.0
+James Cook,Rushing Yards,65.5,70,BUF,OVER,NFL-20251020,Highmark,clear,home,MIA,72.0
+Stefon Diggs,Receptions,4.5,70,HOU,OVER,NFL-20251020,NRG Stadium,clear,home,DAL,5.1
+CeeDee Lamb,Receiving Yards,75.5,70,DAL,OVER,NFL-20251020,NRG Stadium,clear,away,HOU,82.0
+Saquon Barkley,Rushing Yards,85.5,70,PHI,OVER,NFL-20251020,Lincoln Financial,clear,home,NYG,90.0
+Brock Purdy,Pass TDs,1.5,70,SF,OVER,NFL-20251020,Levi Stadium,clear,home,SEA,2.1
+Christian McCaffrey,Rushing Yards,95.5,70,SF,OVER,NFL-20251020,Levi Stadium,clear,home,SEA,105.0
+DK Metcalf,Receptions,4.5,70,SEA,OVER,NFL-20251020,Levi Stadium,rain,away,SF,5.0
