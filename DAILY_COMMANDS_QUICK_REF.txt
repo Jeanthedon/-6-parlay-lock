@@ -1,0 +1,94 @@
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ⏰ DAILY COMMANDS - QUICK REFERENCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📅 EVERY DAY (Before Betting)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Health Check (30 seconds)
+   python3 system_health_check.py
+
+2. Generate Parlays (2-3 minutes)
+   python3 optimized_6_parlay_system.py
+
+3. Review Output
+   cat deployment_results/summary_report_*.txt | tail -50
+
+4. View Betting Sheet
+   cat deployment_results/real_names_betting_sheet.csv
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏈 GAME DAY (Optional)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Conversational Interface:
+   python3 talk_to_system.py
+
+Commands:
+   • what's hittin          - Generate parlays
+   • build nfl parlays      - Build EV parlays
+   • bankroll               - Check balance
+   • log win LOCK1          - Record win
+   • log loss LOCK2         - Record loss
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 WEEKLY (Sunday Night)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Log Results (5 minutes)
+   python3 talk_to_system.py
+   # Then: log win LOCK1, log loss LOCK2, etc.
+
+2. Check Performance
+   cat data/bankroll.json
+
+3. Pressure Test (optional, 30-40 min)
+   python3 nfl_props_pressure_tester.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 QUICK FIXES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+System Not Working?
+   git pull origin main
+   pip install -r requirements.txt
+   python3 system_health_check.py
+
+View Latest Results:
+   ls -lh deployment_results/ | tail -5
+
+Clean Temp Files:
+   rm -f data/pressure_test_batch_*.csv
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 SHELL ALIASES (Add to ~/.zshrc)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+alias parlays='cd "/Volumes/Million Plug/6 parlay lock " && python3 optimized_6_parlay_system.py'
+alias health='cd "/Volumes/Million Plug/6 parlay lock " && python3 system_health_check.py'
+alias talk='cd "/Volumes/Million Plug/6 parlay lock " && python3 talk_to_system.py'
+alias results='cat "/Volumes/Million Plug/6 parlay lock /deployment_results/summary_report_"*.txt | tail -50'
+
+Then: source ~/.zshrc
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 OUTPUT FILES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+deployment_results/
+  • real_names_betting_sheet.csv  - For betting
+  • parlay_locks_TIMESTAMP.json   - Full data
+  • summary_report_TIMESTAMP.txt  - Human readable
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+See PERIODIC_COMMANDS.md for complete guide
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+

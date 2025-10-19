@@ -1,0 +1,13 @@
+player,market,line,confidence,team,game_id,prediction
+# INSTRUCTIONS: 
+# 1. Go to your sportsbook (DraftKings, FanDuel, PrizePicks)
+# 2. Find Week 7 NFL props for Oct 19-20 games
+# 3. Replace these examples with REAL lines from your book
+# 4. Set confidence to 70 (system will adjust)
+# 5. Save this file
+#
+# EXAMPLE FORMAT (delete this and add real props):
+# Travis Kelce,receptions,4.5,70,KC,NFL-20251020,OVER
+# Christian McCaffrey,rush yards,85.5,70,SF,NFL-20251020,OVER
+#
+# START YOUR REAL PROPS BELOW:

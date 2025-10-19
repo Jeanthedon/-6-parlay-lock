@@ -169,6 +169,109 @@ class ConfidenceOverrideEngine:
         
         return round(calibrated, 1)
     
+    def apply_context_adjustment(self, 
+                                  base_confidence: float, 
+                                  market: str, 
+                                  weather: Optional[str] = None,
+                                  location: Optional[str] = None) -> tuple:
+        """
+        Apply weather and location context adjustments to confidence
+        
+        Args:
+            base_confidence: Confidence score after normal calibration
+            market: Market type (e.g., 'Passing Yards')
+            weather: Weather condition ('dome', 'clear', 'rain', 'snow', etc.)
+            location: Player location ('home', 'away')
+        
+        Returns:
+            tuple: (adjusted_confidence, context_notes)
+        """
+        # Load context multipliers if not already loaded
+        if not hasattr(self, 'context_multipliers'):
+            self._load_context_multipliers()
+        
+        if not self.context_multipliers:
+            return base_confidence, []
+        
+        adjusted = base_confidence
+        notes = []
+        
+        # Get market data (case-insensitive)
+        market_data = None
+        for m, data in self.context_multipliers.items():
+            if m.lower() == market.lower():
+                market_data = data
+                break
+        
+        if not market_data:
+            return base_confidence, ["No context data for market"]
+        
+        # Apply weather multiplier
+        if weather:
+            weather_data = market_data.get('weather', {})
+            # Normalize weather (dome/indoor → dome, rain/wet → rain, etc.)
+            weather_normalized = self._normalize_weather(weather)
+            
+            if weather_normalized in weather_data:
+                w_info = weather_data[weather_normalized]
+                mult = w_info.get('multiplier', 1.0)
+                adjusted *= mult
+                
+                if mult < 0.5:
+                    notes.append(f"⚠️ DANGER: {market} in {weather_normalized} ({w_info.get('accuracy', 0):.0f}% accuracy)")
+                elif mult > 1.15:
+                    notes.append(f"✅ BOOST: {market} in {weather_normalized} ({w_info.get('accuracy', 0):.0f}% accuracy)")
+                else:
+                    notes.append(f"Weather: {weather_normalized} ({mult:.2f}x)")
+        
+        # Apply location multiplier
+        if location:
+            location_data = market_data.get('location', {})
+            if location in location_data:
+                l_info = location_data[location]
+                mult = l_info.get('multiplier', 1.0)
+                adjusted *= mult
+                
+                if mult < 0.5:
+                    notes.append(f"⚠️ DANGER: {market} at {location} ({l_info.get('accuracy', 0):.0f}% accuracy)")
+                elif mult > 1.15:
+                    notes.append(f"✅ BOOST: {market} at {location} ({l_info.get('accuracy', 0):.0f}% accuracy)")
+                else:
+                    notes.append(f"Location: {location} ({mult:.2f}x)")
+        
+        # Clamp adjusted confidence
+        adjusted = max(30.0, min(95.0, adjusted))
+        
+        return round(adjusted, 1), notes
+    
+    def _normalize_weather(self, weather: str) -> str:
+        """Normalize weather string to standard categories"""
+        weather_lower = weather.lower()
+        if 'dome' in weather_lower or 'indoor' in weather_lower or 'retractable' in weather_lower:
+            return 'dome'
+        elif 'rain' in weather_lower or 'wet' in weather_lower or 'shower' in weather_lower:
+            return 'rain'
+        elif 'snow' in weather_lower or 'sleet' in weather_lower:
+            return 'snow'
+        else:
+            return 'clear'  # Default to clear for outdoor, sunny, cloudy, etc.
+    
+    def _load_context_multipliers(self):
+        """Load context multipliers from file"""
+        context_path = "data/override/context_multipliers_manual.json"
+        self.context_multipliers = {}
+        
+        if os.path.exists(context_path):
+            try:
+                with open(context_path, 'r') as f:
+                    data = json.load(f)
+                    self.context_multipliers = data.get('context_multipliers', {})
+                print("✅ Loaded context multipliers (weather + location)")
+            except Exception as e:
+                print(f"⚠️ Could not load context multipliers: {e}")
+        else:
+            print("ℹ️ No context multipliers found (generate via historical_calibrator.py)")
+    
     def evaluate(self, 
                  player: Dict[str, Any],
                  prop_type: str,

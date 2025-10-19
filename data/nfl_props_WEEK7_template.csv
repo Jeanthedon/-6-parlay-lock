@@ -1,0 +1,26 @@
+player,market,line,confidence,team,game_id,prediction
+Patrick Mahomes,pass yards,285.5,75,KC,NFL-20251020,OVER
+Travis Kelce,receptions,4.5,78,KC,NFL-20251020,OVER
+Christian McCaffrey,rush yards,75.5,80,SF,NFL-20251020,OVER
+Deebo Samuel,receiving yards,55.5,72,SF,NFL-20251020,OVER
+CeeDee Lamb,receptions,6.5,77,DAL,NFL-20251020,OVER
+Dak Prescott,pass yards,275.5,73,DAL,NFL-20251020,OVER
+Amon-Ra St. Brown,receptions,7.5,82,DET,NFL-20251020,OVER
+Jared Goff,pass tds,1.5,70,DET,NFL-20251020,OVER
+Lamar Jackson,pass+rush yds,280.5,78,BAL,NFL-20251020,OVER
+Mike Evans,receiving yards,65.5,74,TB,NFL-20251020,OVER
+Joe Burrow,pass yards,265.5,71,CIN,NFL-20251020,OVER
+Ja'Marr Chase,receptions,5.5,76,CIN,NFL-20251020,OVER
+Tyreek Hill,receiving yards,75.5,79,MIA,NFL-20251020,OVER
+De'Von Achane,rush+rec yds,85.5,73,MIA,NFL-20251020,OVER
+Justin Jefferson,receptions,6.5,81,MIN,NFL-20251020,OVER
+Sam Darnold,pass yards,245.5,68,MIN,NFL-20251020,OVER
+Kyler Murray,pass+rush yds,265.5,72,ARI,NFL-20251020,OVER
+Marvin Harrison Jr,receiving yards,60.5,74,ARI,NFL-20251020,OVER
+Bijan Robinson,rush yards,70.5,76,ATL,NFL-20251020,OVER
+DK Metcalf,receptions,5.5,73,SEA,NFL-20251020,OVER
+Josh Allen,pass tds,2.5,77,BUF,NFL-20251021,OVER
+James Cook,rush yards,65.5,74,BUF,NFL-20251021,OVER
+Stefon Diggs,receptions,5.5,75,BUF,NFL-20251021,OVER
+Russell Wilson,pass yards,245.5,69,PIT,NFL-20251021,OVER
+George Pickens,receiving yards,55.5,71,PIT,NFL-20251021,OVER

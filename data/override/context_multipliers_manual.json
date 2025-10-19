@@ -1,0 +1,158 @@
+{
+  "version": "1.0",
+  "source": "2025 NFL Week 7 Historical Calibration",
+  "last_updated": "2025-10-18T21:10:00",
+  "context_multipliers": {
+    "Passing Yards": {
+      "weather": {
+        "dome": {
+          "multiplier": 1.00,
+          "accuracy": 50.0,
+          "sample": "2/4",
+          "note": "Neutral - 50% accuracy"
+        },
+        "clear": {
+          "multiplier": 1.00,
+          "accuracy": 50.0,
+          "sample": "2/4",
+          "note": "Neutral - 50% accuracy"
+        },
+        "rain": {
+          "multiplier": 0.30,
+          "accuracy": 0.0,
+          "sample": "0/1",
+          "note": "DANGER - 0% accuracy in rain"
+        }
+      },
+      "location": {
+        "home": {
+          "multiplier": 0.85,
+          "accuracy": 40.0,
+          "sample": "2/5",
+          "note": "Below average at home"
+        },
+        "away": {
+          "multiplier": 1.00,
+          "accuracy": 50.0,
+          "sample": "2/4",
+          "note": "Neutral away"
+        }
+      }
+    },
+    "Receiving Yards": {
+      "weather": {
+        "dome": {
+          "multiplier": 1.05,
+          "accuracy": 60.0,
+          "sample": "estimated from clear",
+          "note": "Indoor environment - moderate boost"
+        },
+        "clear": {
+          "multiplier": 1.20,
+          "accuracy": 75.0,
+          "sample": "3/4",
+          "note": "Strong performance in clear weather"
+        },
+        "rain": {
+          "multiplier": 0.30,
+          "accuracy": 0.0,
+          "sample": "0/2",
+          "note": "DANGER - 0% accuracy in rain (avoid!)"
+        }
+      },
+      "location": {
+        "home": {
+          "multiplier": 0.30,
+          "accuracy": 0.0,
+          "sample": "0/3",
+          "note": "DANGER - 0% accuracy at home"
+        },
+        "away": {
+          "multiplier": 1.20,
+          "accuracy": 100.0,
+          "sample": "3/3",
+          "note": "EXPERT - perfect away performance"
+        }
+      }
+    },
+    "Receptions": {
+      "weather": {
+        "dome": {
+          "multiplier": 1.20,
+          "accuracy": 100.0,
+          "sample": "2/2",
+          "note": "EXPERT - perfect in dome"
+        },
+        "clear": {
+          "multiplier": 1.20,
+          "accuracy": 100.0,
+          "sample": "5/5",
+          "note": "EXPERT - perfect in clear"
+        },
+        "rain": {
+          "multiplier": 1.00,
+          "accuracy": null,
+          "sample": "0/0",
+          "note": "No data - use baseline"
+        }
+      },
+      "location": {
+        "home": {
+          "multiplier": 1.20,
+          "accuracy": 100.0,
+          "sample": "2/2",
+          "note": "EXPERT - perfect at home"
+        },
+        "away": {
+          "multiplier": 1.20,
+          "accuracy": 100.0,
+          "sample": "5/5",
+          "note": "EXPERT - perfect away"
+        }
+      }
+    },
+    "Rushing Yards": {
+      "weather": {
+        "dome": {
+          "multiplier": 1.20,
+          "accuracy": 100.0,
+          "sample": "1/1",
+          "note": "Perfect in dome (small sample)"
+        },
+        "clear": {
+          "multiplier": 0.30,
+          "accuracy": 0.0,
+          "sample": "0/2",
+          "note": "DANGER - 0% in clear (surprising!)"
+        },
+        "rain": {
+          "multiplier": 1.20,
+          "accuracy": 100.0,
+          "sample": "1/1",
+          "note": "Perfect in rain (small sample)"
+        }
+      },
+      "location": {
+        "home": {
+          "multiplier": 1.00,
+          "accuracy": 50.0,
+          "sample": "2/4",
+          "note": "Neutral at home"
+        },
+        "away": {
+          "multiplier": 1.00,
+          "accuracy": null,
+          "sample": "0/0",
+          "note": "No away data - use baseline"
+        }
+      }
+    }
+  },
+  "usage_notes": [
+    "Multipliers below 0.50 = DANGER ZONE (avoid or reduce stake)",
+    "Multipliers 0.85-1.05 = Neutral adjustment",
+    "Multipliers above 1.15 = Strong boost (prioritize)",
+    "Small samples (<3) should be treated with caution",
+    "Missing context = use 1.0 (no adjustment)"
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "PlayerID": 23235,
+    "ScoreID": 19167,
+    "Name": "Jayden Daniels",
+    "Opponent": "DAL",
+    "Team": "WAS",
+    "DateTime": "2025-10-19T16:25:00",
+    "Description": "Fantasy Points",
+    "OverUnder": 30.0,
+    "OverPayout": -146,
+    "UnderPayout": -162,
+    "BetResult": "Scrambled",
+    "StatResult": null
+  },
+  {
+    "PlayerID": 23235,
+    "ScoreID": 19167,
+    "Name": "Jayden Daniels",
+    "Opponent": "DAL",
+    "Team": "WAS",
+    "DateTime": "2025-10-19T16:25:00",
+    "Description": "Fantasy Points PPR",
+    "OverUnder": 30.0,
+    "OverPayout": -146,
+    "UnderPayout": -162,
+    "BetResult": "Scrambled",
+    "StatResult": null
+  },
+  {
+    "PlayerID": 23235,
+    "ScoreID": 19167,
+    "Name": "Jayden Daniels",
+    "Opponent": "DAL",
+    "Team": "WAS",
+    "DateTime": "2025-10-19T16:25:00",
+    "Description": "Passing Attempts",
+    "OverUnder": 40.7,
+    "OverPayout": -154,
+    "UnderPayout": -154,
+    "BetResult": "Scrambled",
+    "StatResult": null
+  }
+]

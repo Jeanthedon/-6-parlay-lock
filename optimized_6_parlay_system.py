@@ -840,22 +840,34 @@ class OptimizedSixParlaySystem:
         except Exception:
             return 0.0
 
-    def apply_confidence_calibration(self, base_conf: float, market: str, variance_tag: str) -> float:
+    def apply_confidence_calibration(self, base_conf: float, market: str, variance_tag: str, 
+                                      weather: Optional[str] = None, location: Optional[str] = None) -> float:
         """
-        Apply results-based calibration to confidence scores
+        Apply results-based calibration AND context awareness to confidence scores
 
-        Now uses real betting results to adjust confidence:
+        Now uses real betting results + weather/location context:
         - Loads calibration config from data/override/calibration_config.json
         - Applies global multiplier (reduces overall overconfidence)
         - Applies confidence bucket adjustments
         - Applies market-specific multipliers
         - Applies variance penalties
+        - **NEW**: Applies weather and location context multipliers
 
         Falls back to simple variance-based adjustment if no calibration available.
         """
         # Try to use results-based calibration from override engine
         if hasattr(self, 'override_engine') and self.override_engine:
             calibrated = self.override_engine.apply_calibration(base_conf, market)
+            
+            # **NEW**: Apply context awareness (weather + location)
+            if hasattr(self.override_engine, 'apply_context_adjustment'):
+                calibrated, context_notes = self.override_engine.apply_context_adjustment(
+                    calibrated, market, weather, location
+                )
+                # Log context adjustments if significant
+                if context_notes and any('DANGER' in n or 'BOOST' in n for n in context_notes):
+                    print(f"   🌤️ Context: {', '.join(context_notes)}")
+            
             # Still apply variance adjustment on top if needed
             v = (variance_tag or '').lower()
             if v == 'high':
@@ -1078,8 +1090,36 @@ class OptimizedSixParlaySystem:
             # Apply game script
             base_conf += g_adj
 
-            # Apply variance calibration and clamp
-            calibrated = self.apply_confidence_calibration(base_conf, str(play.get('market', '')), variance_tag)
+            # Extract weather and location context (if available)
+            weather = None
+            location = None
+            
+            # Try to get weather from play data
+            if 'weather' in play:
+                weather = str(play['weather'])
+            elif 'stadium' in play:
+                # Infer weather from stadium (dome vs outdoor)
+                stadium = str(play.get('stadium', '')).lower()
+                if 'dome' in stadium or 'indoor' in stadium or 'retractable' in stadium:
+                    weather = 'dome'
+                else:
+                    weather = 'clear'  # Default outdoor to clear
+            
+            # Try to get location from play data
+            if 'home_away' in play:
+                location = str(play['home_away'])
+            elif 'location' in play:
+                location = str(play['location'])
+            # If not available, leave as None (no context adjustment)
+
+            # Apply variance calibration with context awareness
+            calibrated = self.apply_confidence_calibration(
+                base_conf, 
+                str(play.get('market', '')), 
+                variance_tag,
+                weather=weather,
+                location=location
+            )
             play_dict['adjusted_confidence'] = calibrated
             if g_reasons:
                 override_notes.extend([f"🧮 Script {play['player']} {play['market']}: {r}" for r in g_reasons])

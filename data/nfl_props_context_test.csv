@@ -1,0 +1,9 @@
+player,market,line,confidence,team,prediction,game_id,stadium,weather,home_away
+Jared Goff,Passing Yards,245.5,70,DET,OVER,NFL-20251013,Ford Field,dome,home
+DK Metcalf,Receiving Yards,75.5,70,SEA,OVER,NFL-20251013,Lumen Field,rain,home
+Ja'Marr Chase,Receiving Yards,95.5,70,CIN,OVER,NFL-20251013,FirstEnergy Stadium,clear,away
+Amon-Ra St. Brown,Receptions,6.5,70,DET,OVER,NFL-20251013,Ford Field,dome,home
+Nick Chubb,Rushing Yards,85.5,70,CLE,OVER,NFL-20251013,FirstEnergy Stadium,clear,home
+Bijan Robinson,Rushing Yards,75.5,70,ATL,OVER,NFL-20251013,Mercedes-Benz Stadium,dome,home
+Geno Smith,Passing Yards,245.5,70,SEA,UNDER,NFL-20251013,Lumen Field,rain,home
+Travis Kelce,Receptions,5.5,70,KC,OVER,NFL-20251013,Levi's Stadium,clear,away

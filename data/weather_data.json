@@ -1,0 +1,14 @@
+{
+    "games": [
+        {
+            "game_id": "ARI@GB",
+            "stadium_type": "outdoor",
+            "forecast": "Clear, 10 mph wind"
+        },
+        {
+            "game_id": "BUF@MIA",
+            "stadium_type": "outdoor",
+            "forecast": "Rain, 5 mph wind"
+        }
+    ]
+}

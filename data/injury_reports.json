@@ -1,0 +1,19 @@
+{
+    "players": [
+        {
+            "player_name": "Chris Olave",
+            "status": "Questionable",
+            "report_date": "2025-10-12"
+        },
+        {
+            "player_name": "Davante Adams",
+            "status": "Out",
+            "report_date": "2025-10-11"
+        },
+        {
+            "player_name": "Josh Allen",
+            "status": "Active",
+            "report_date": "2025-10-12"
+        }
+    ]
+}

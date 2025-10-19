@@ -1,0 +1,26 @@
+player,game_date,stat,season_avg_before,line,actual,prediction,opponent,home_away,weather
+Patrick Mahomes,2024-09-08,Passing Yards,285.0,275.5,291,OVER,OPP,Away,Light Rain
+Patrick Mahomes,2024-09-15,Passing Yards,288.0,280.5,245,UNDER,OPP,Home,Clear
+Patrick Mahomes,2024-09-22,Passing Yards,268.0,270.5,305,OVER,OPP,Home,Light Rain
+Josh Allen,2024-09-08,Passing Yards,265.0,265.5,232,UNDER,OPP,Home,Dome
+Josh Allen,2024-09-15,Passing Yards,248.5,255.5,280,OVER,OPP,Home,Dome
+Josh Allen,2024-09-22,Passing Yards,257.3,260.5,263,OVER,OPP,Home,Light Rain
+Lamar Jackson,2024-09-08,Rushing Yards,65.0,55.5,87,OVER,OPP,Away,Dome
+Lamar Jackson,2024-09-15,Rushing Yards,76.0,60.5,54,UNDER,OPP,Home,Clear
+Lamar Jackson,2024-09-22,Rushing Yards,70.3,58.5,72,OVER,OPP,Away,Clear
+Christian McCaffrey,2024-09-08,Rushing Yards,95.0,85.5,112,OVER,OPP,Away,Dome
+Christian McCaffrey,2024-09-15,Rushing Yards,103.5,90.5,88,UNDER,OPP,Away,Dome
+Christian McCaffrey,2024-09-22,Rushing Yards,99.3,88.5,105,OVER,OPP,Home,Dome
+Derrick Henry,2024-09-08,Rushing Yards,85.0,75.5,92,OVER,OPP,Home,Dome
+Derrick Henry,2024-09-15,Rushing Yards,88.5,78.5,71,UNDER,OPP,Away,Dome
+Tyreek Hill,2024-09-08,Receiving Yards,90.0,85.5,103,OVER,OPP,Away,Clear
+Tyreek Hill,2024-09-15,Receiving Yards,96.5,88.5,81,UNDER,OPP,Home,Dome
+Tyreek Hill,2024-09-22,Receiving Yards,91.3,87.5,95,OVER,OPP,Away,Clear
+CeeDee Lamb,2024-09-08,Receiving Yards,85.0,80.5,72,UNDER,OPP,Home,Dome
+CeeDee Lamb,2024-09-15,Receiving Yards,78.5,78.5,88,OVER,OPP,Home,Clear
+Justin Jefferson,2024-09-08,Receiving Yards,88.0,82.5,95,OVER,OPP,Away,Dome
+Justin Jefferson,2024-09-15,Receiving Yards,91.5,85.5,83,UNDER,OPP,Away,Light Rain
+Amon-Ra St. Brown,2024-09-08,Receptions,7.5,6.5,8,OVER,OPP,Home,Dome
+Amon-Ra St. Brown,2024-09-15,Receptions,7.8,7.5,6,UNDER,OPP,Away,Clear
+Travis Kelce,2024-09-08,Receptions,6.0,5.5,7,OVER,OPP,Away,Dome
+Travis Kelce,2024-09-15,Receptions,6.5,6.5,5,UNDER,OPP,Home,Clear

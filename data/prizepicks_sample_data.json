@@ -1,0 +1,6 @@
+[
+    {"player": "Patrick Mahomes", "market": "Passing Yards", "line": 280.5},
+    {"player": "Christian McCaffrey", "market": "Rushing Yards", "line": 85.5},
+    {"player": "Ja'Marr Chase", "market": "Receiving Yards", "line": 88.5},
+    {"player": "Josh Allen", "market": "Passing TDs", "line": 1.5}
+]

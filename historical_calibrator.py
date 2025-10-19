@@ -271,11 +271,11 @@ class HistoricalCalibrationQuiz:
         for pred in predictions:
             stat = pred['stat']
             difficulty = pred.get('difficulty', 'UNKNOWN')
-            
+
             if stat not in stats:
                 stats[stat] = {
-                    'correct': 0, 
-                    'total': 0, 
+                    'correct': 0,
+                    'total': 0,
                     'predictions': [],
                     'by_difficulty': {
                         'EASY': {'correct': 0, 'total': 0},
@@ -300,12 +300,12 @@ class HistoricalCalibrationQuiz:
             if pred['is_correct']:
                 stats[stat]['correct'] += 1
             stats[stat]['predictions'].append(pred)
-            
+
             # Track by difficulty
             stats[stat]['by_difficulty'][difficulty]['total'] += 1
             if pred['is_correct']:
                 stats[stat]['by_difficulty'][difficulty]['correct'] += 1
-            
+
             # Track by weather context
             weather = pred.get('weather', 'Unknown').lower()
             if 'dome' in weather or 'indoor' in weather:
@@ -316,12 +316,12 @@ class HistoricalCalibrationQuiz:
                 weather_key = 'snow'
             else:
                 weather_key = 'clear'
-            
+
             if weather_key in stats[stat]['by_context']['weather']:
                 stats[stat]['by_context']['weather'][weather_key]['total'] += 1
                 if pred['is_correct']:
                     stats[stat]['by_context']['weather'][weather_key]['correct'] += 1
-            
+
             # Track by home/away context
             location = pred.get('home_away', 'Unknown').lower()
             if 'home' in location:
@@ -337,7 +337,7 @@ class HistoricalCalibrationQuiz:
         for stat, data in stats.items():
             accuracy = (data['correct'] / data['total'] * 100) if data['total'] > 0 else 0
             data['accuracy'] = accuracy
-            
+
             # Calculate accuracy by difficulty
             for difficulty in ['EASY', 'MODERATE', 'HARD']:
                 diff_data = data['by_difficulty'][difficulty]
@@ -347,7 +347,7 @@ class HistoricalCalibrationQuiz:
                     diff_data['accuracy'] = diff_accuracy
                 else:
                     diff_data['accuracy'] = 0.0
-            
+
             # Calculate accuracy by weather
             for weather_type in ['dome', 'clear', 'rain', 'snow']:
                 weather_data = data['by_context']['weather'][weather_type]
@@ -355,7 +355,7 @@ class HistoricalCalibrationQuiz:
                     weather_data['accuracy'] = (weather_data['correct'] / weather_data['total'] * 100)
                 else:
                     weather_data['accuracy'] = 0.0
-            
+
             # Calculate accuracy by location
             for location in ['home', 'away']:
                 loc_data = data['by_context']['location'][location]
@@ -465,12 +465,12 @@ class HistoricalCalibrationQuiz:
         for stat, data in sorted(accuracy_by_stat.items()):
             multipliers = self.generate_calibration_multipliers(accuracy_by_stat)
             mult_data = multipliers[stat]
-            
+
             # Get difficulty breakdown
             easy = data['by_difficulty']['EASY']
             moderate = data['by_difficulty']['MODERATE']
             hard = data['by_difficulty']['HARD']
-            
+
             easy_str = f"{easy['accuracy']:.0f}% ({easy['correct']}/{easy['total']})" if easy['total'] > 0 else "N/A"
             mod_str = f"{moderate['accuracy']:.0f}% ({moderate['correct']}/{moderate['total']})" if moderate['total'] > 0 else "N/A"
             hard_str = f"{hard['accuracy']:.0f}% ({hard['correct']}/{hard['total']})" if hard['total'] > 0 else "N/A"
@@ -482,19 +482,19 @@ class HistoricalCalibrationQuiz:
         print("\n" + "="*90)
         print(f"🎯 Overall System Accuracy: {correct_total}/{len(predictions)} ({overall_accuracy:.1f}%)")
         print("="*90)
-        
+
         # Show difficulty insights
         print("\n💡 Difficulty Tier Insights:")
         print("   EASY   = Season avg >15% from line (should be 80%+ accurate)")
         print("   MODERATE = Season avg 5-15% from line (target 65-75% accurate)")
         print("   HARD   = Season avg <5% from line (coin flip, ~50% expected)")
-        
+
         # Show context insights
         print("\n🌦️  Context Performance Breakdown:")
         print("="*90)
         for stat, data in sorted(accuracy_by_stat.items()):
             print(f"\n{stat}:")
-            
+
             # Weather context
             weather_ctx = data['by_context']['weather']
             weather_parts = []
@@ -504,10 +504,10 @@ class HistoricalCalibrationQuiz:
                 weather_parts.append(f"Clear: {weather_ctx['clear']['accuracy']:.0f}% ({weather_ctx['clear']['correct']}/{weather_ctx['clear']['total']})")
             if weather_ctx['rain']['total'] > 0:
                 weather_parts.append(f"Rain: {weather_ctx['rain']['accuracy']:.0f}% ({weather_ctx['rain']['correct']}/{weather_ctx['rain']['total']})")
-            
+
             if weather_parts:
                 print(f"  Weather: {' | '.join(weather_parts)}")
-            
+
             # Location context
             loc_ctx = data['by_context']['location']
             loc_parts = []
@@ -515,10 +515,10 @@ class HistoricalCalibrationQuiz:
                 loc_parts.append(f"Home: {loc_ctx['home']['accuracy']:.0f}% ({loc_ctx['home']['correct']}/{loc_ctx['home']['total']})")
             if loc_ctx['away']['total'] > 0:
                 loc_parts.append(f"Away: {loc_ctx['away']['accuracy']:.0f}% ({loc_ctx['away']['correct']}/{loc_ctx['away']['total']})")
-            
+
             if loc_parts:
                 print(f"  Location: {' | '.join(loc_parts)}")
-        
+
         print("="*90)
         print()
 
@@ -558,9 +558,9 @@ def main():
     parser = argparse.ArgumentParser(description='NFL Historical Calibration System')
     parser.add_argument('--data', type=str, default="data/nfl_historical_games.csv",
                         help='Path to historical games CSV file')
-    
+
     args = parser.parse_args()
-    
+
     calibrator = HistoricalCalibrationQuiz(historical_data_file=args.data)
 
     print("\n🏈 NFL Historical Game Data Calibration")

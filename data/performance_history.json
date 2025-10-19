@@ -1,0 +1,183 @@
+{
+  "created": "2025-10-17T07:16:14.629219",
+  "last_updated": "2025-10-17T07:16:14.657237",
+  "parlays": [
+    {
+      "date": "2025-10-17T07:16:14.629237",
+      "name": "THE FORTRESS",
+      "tier": "high-confidence",
+      "stake": 5.0,
+      "odds": 6.5,
+      "won": true,
+      "payout": 32.5,
+      "profit": 27.5,
+      "legs": [
+        {
+          "player": "Tez Johnson",
+          "market": "Rushing Yards",
+          "confidence": 60.5,
+          "hit": true
+        },
+        {
+          "player": "Geno Smith",
+          "market": "Passing Interceptions",
+          "confidence": 65.0,
+          "hit": true
+        },
+        {
+          "player": "Troy Franklin",
+          "market": "Rushing Yards",
+          "confidence": 60.5,
+          "hit": true
+        },
+        {
+          "player": "Joe Flacco",
+          "market": "Passing Interceptions",
+          "confidence": 65.0,
+          "hit": true
+        }
+      ],
+      "legs_hit": 4,
+      "legs_total": 4,
+      "leg_hit_rate": 100.0
+    },
+    {
+      "date": "2025-10-17T07:16:14.644395",
+      "name": "MIXED EXCELLENCE",
+      "tier": "high-confidence",
+      "stake": 3.5,
+      "odds": 8.1,
+      "won": false,
+      "payout": 0.0,
+      "profit": -3.5,
+      "legs": [
+        {
+          "player": "Deebo Samuel",
+          "market": "Fantasy Points",
+          "confidence": 59.8,
+          "hit": true
+        },
+        {
+          "player": "Jakobi Meyers",
+          "market": "Rushing Yards",
+          "confidence": 60.5,
+          "hit": false
+        },
+        {
+          "player": "Kendre Miller",
+          "market": "Rushing Attempts",
+          "confidence": 58.5,
+          "hit": true
+        },
+        {
+          "player": "Jeremy McNichols",
+          "market": "Rushing Attempts",
+          "confidence": 58.5,
+          "hit": false
+        }
+      ],
+      "legs_hit": 2,
+      "legs_total": 4,
+      "leg_hit_rate": 50.0
+    },
+    {
+      "date": "2025-10-17T07:16:14.649967",
+      "name": "FLEX ELITE",
+      "tier": "FLEX-7",
+      "stake": 1.35,
+      "odds": 6.8,
+      "won": true,
+      "payout": 9.18,
+      "profit": 7.83,
+      "legs": [
+        {
+          "player": "Van Jefferson",
+          "market": "Total Yards",
+          "confidence": 62.0,
+          "hit": true
+        },
+        {
+          "player": "Kyren Williams",
+          "market": "Fantasy Points",
+          "confidence": 62.0,
+          "hit": true
+        },
+        {
+          "player": "Bam Knight",
+          "market": "Receiving Yards",
+          "confidence": 62.0,
+          "hit": true
+        },
+        {
+          "player": "Cameron Ward",
+          "market": "Rushing Yards",
+          "confidence": 62.0,
+          "hit": true
+        }
+      ],
+      "legs_hit": 4,
+      "legs_total": 4,
+      "leg_hit_rate": 100.0
+    },
+    {
+      "date": "2025-10-17T07:16:14.657223",
+      "name": "FLEX MOONSHOT",
+      "tier": "FLEX-9",
+      "stake": 1.0,
+      "odds": 19.6,
+      "won": false,
+      "payout": 0.0,
+      "profit": -1.0,
+      "legs": [
+        {
+          "player": "Rachaad White",
+          "market": "Total Yards",
+          "confidence": 60.9,
+          "hit": false
+        },
+        {
+          "player": "C.J. Stroud",
+          "market": "Rushing Yards",
+          "confidence": 60.9,
+          "hit": true
+        },
+        {
+          "player": "Courtland Sutton",
+          "market": "Total Yards",
+          "confidence": 60.9,
+          "hit": true
+        },
+        {
+          "player": "Tua Tagovailoa",
+          "market": "Passing Completions",
+          "confidence": 60.9,
+          "hit": true
+        },
+        {
+          "player": "Kyle Pitts",
+          "market": "Receiving Yards",
+          "confidence": 60.9,
+          "hit": false
+        },
+        {
+          "player": "Keenan Allen",
+          "market": "Fantasy Points",
+          "confidence": 60.9,
+          "hit": true
+        }
+      ],
+      "legs_hit": 4,
+      "legs_total": 6,
+      "leg_hit_rate": 66.66666666666666
+    }
+  ],
+  "summary": {
+    "total_wagered": 10.85,
+    "total_won": 41.68,
+    "net_profit": 30.83,
+    "roi_percentage": 284.147465437788,
+    "parlays_won": 2,
+    "parlays_lost": 2,
+    "win_rate": 50.0
+  }
+}
