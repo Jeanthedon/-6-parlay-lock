@@ -1,0 +1,37 @@
+{
+  "timestamp": "2025-10-18T20:08:25.228965",
+  "source": "historical_game_data",
+  "overall_accuracy": 60.0,
+  "total_questions": 25,
+  "stat_multipliers": {
+    "Receiving Yards": {
+      "multiplier": 0.9,
+      "accuracy": 42.857142857142854,
+      "level": "\u274c VERY WEAK",
+      "correct": 3,
+      "total": 7
+    },
+    "Rushing Yards": {
+      "multiplier": 0.9,
+      "accuracy": 45.45454545454545,
+      "level": "\u274c VERY WEAK",
+      "correct": 5,
+      "total": 11
+    },
+    "Passing Yards": {
+      "multiplier": 1.1,
+      "accuracy": 100.0,
+      "level": "\ud83c\udf1f EXPERT",
+      "correct": 5,
+      "total": 5
+    },
+    "Receptions": {
+      "multiplier": 1.1,
+      "accuracy": 100.0,
+      "level": "\ud83c\udf1f EXPERT",
+      "correct": 2,
+      "total": 2
+    }
+  },
+  "note": "Calibration based on system predictions vs actual historical results"
+}
