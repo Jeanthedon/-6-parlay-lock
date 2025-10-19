@@ -15,15 +15,18 @@ from typing import List, Dict, Any, Optional
 # Import existing system components
 from data.multi_platform_fetcher import MultiPlatformFetcher
 from live_projection_engine import LiveProjectionEngine
+from live_data_collector import LiveDataCollector
 
 # Attempt to import intelligence layers (graceful fallback if not available)
 INTELLIGENCE_AVAILABLE = True
+PropInput = None  # Initialize to None for type checking
 try:
     sys.path.append('core/intelligence')
     sys.path.append('core/strategy')
 
     from core.intelligence.prop_intelligence_engine import analyze_prop
     from core.strategy.parlay_safeguards import ParlaySafeguards
+    from core.data.amazon_sensor_integrator import PropInput
 except ImportError as e:
     print(f"⚠️ Intelligence layers not available: {e}")
     INTELLIGENCE_AVAILABLE = False
@@ -84,7 +87,7 @@ class EnhancedNFLBettingSystem:
         else:
             return 5  # Default to mid-season
 
-    def run_enhanced_analysis(self, sport='NFL'):
+    def run_enhanced_analysis(self, sport: str = 'NFL') -> Optional[Dict[str, Any]]:
         """Run enhanced analysis with intelligence layers"""
         print("=" * 60)
         print("🚀 ENHANCED NFL BETTING SYSTEM")
@@ -325,7 +328,7 @@ class EnhancedNFLBettingSystem:
 
         return ','.join(flags) if flags else 'STANDARD'
 
-    def _analyze_prop_with_intelligence(self, prop: Dict) -> Dict[str, Any]:
+    def _analyze_prop_with_intelligence(self, prop: Dict) -> Optional[Dict[str, Any]]:
         """Analyze single prop with all intelligence layers"""
         # Start with basic analysis
         base_analysis = self.engine.analyze_single_prop(prop)
@@ -391,7 +394,7 @@ class EnhancedNFLBettingSystem:
 
         return enhanced_analysis
 
-    def _convert_to_prop_input(self, prop: Dict, base_analysis: Dict) -> 'PropInput':
+    def _convert_to_prop_input(self, prop: Dict, base_analysis: Dict) -> Optional['PropInput']:
         """Convert prop dict to PropInput object"""
         if not INTELLIGENCE_AVAILABLE:
             return None
@@ -511,7 +514,7 @@ class EnhancedNFLBettingSystem:
 
         return summary
 
-    def display_enhanced_recommendations(self, actionable_plays: List[Dict]):
+    def display_enhanced_recommendations(self, actionable_plays: List[Dict]) -> None:
         """Display enhanced betting recommendations"""
         if not actionable_plays:
             print("❌ No actionable plays found")
@@ -540,7 +543,7 @@ class EnhancedNFLBettingSystem:
         print("🧠 INTELLIGENCE FLAGS: SEN=Sensor, RUL=Rules, NAR=Narrative, INC=Incentive")
         print("🔥 ALL PLAYS ENHANCED WITH NFL 2025 INTELLIGENCE")
 
-    def display_enhanced_summary(self, props: List[Dict], results: Dict[str, Any]):
+    def display_enhanced_summary(self, props: List[Dict], results: Dict[str, Any]) -> None:
         """Display enhanced system summary"""
         actionable_plays = results.get('actionable_plays', [])
         intelligence_summary = results.get('intelligence_summary', {})
@@ -872,7 +875,7 @@ class EnhancedNFLBettingSystem:
             'description': ' + '.join([f"{p['player']} {p['prop_type']}" for p in plays])
         }
 
-    def display_parlay_recommendations(self, parlays: List[Dict]):
+    def display_parlay_recommendations(self, parlays: List[Dict]) -> None:
         """Display top parlay recommendations with full details"""
         if not parlays:
             print("\n⚠️ No optimal parlays found with current criteria")
