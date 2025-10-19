@@ -636,6 +636,16 @@ class OptimizedSixParlaySystem:
         # Initialize override engine with empty data (load from files if available)
         self.override_engine = self._load_override_engine()
         self.game_script = GameScriptAnalyzer()
+        
+        # Initialize quiz calibrator for confidence adjustments
+        try:
+            from quiz_calibrator import QuizCalibrator
+            self.quiz_calibrator = QuizCalibrator()
+            print("🎯 Quiz calibrator initialized")
+        except ImportError:
+            self.quiz_calibrator = None
+            print("⚠️  Quiz calibrator not available")
+        
         # Calibration knobs (lightweight, can be moved to JSON later)
         self.confidence_floor = 50.0  # New: lower bound after adjustments
         self.confidence_cap = 90.0    # New: cap optimistic scores until calibrated
@@ -750,6 +760,13 @@ class OptimizedSixParlaySystem:
             df, filter_notes = filter_bad_props(df)
             for note in filter_notes:
                 print(f"   {note}")
+            
+            # Apply quiz-based calibration if available
+            if hasattr(self, 'quiz_calibrator') and self.quiz_calibrator:
+                try:
+                    df = self.quiz_calibrator.apply_calibration_to_props(df)
+                except Exception as e:
+                    print(f"⚠️  Quiz calibration skipped: {e}")
 
             return df
         except Exception as e:
