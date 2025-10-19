@@ -30,6 +30,8 @@ import os
 import sys
 from datetime import datetime
 from typing import Dict, List, Optional
+import requests
+import time
 
 # 2025 NFL Season - Week 1-7 dates
 NFL_2025_WEEKS = {
@@ -65,11 +67,14 @@ class NFLDataFetcher2025:
         Initialize fetcher.
         
         Args:
-            api_key: SportsDataIO API key (if available)
+            api_key: The Odds API key (ODDS_API_KEY env var)
         """
-        self.api_key = api_key or os.getenv("SPORTSDATAIO_API_KEY")
+        # Check for ODDS_API_KEY first (what user has)
+        self.odds_api_key = os.getenv("ODDS_API_KEY")
+        self.sportsdataio_key = api_key or os.getenv("SPORTSDATAIO_API_KEY")
         self.games_data = []
         self.props_data = []
+        self.base_url = "https://api.the-odds-api.com/v4"
         
     def fetch_week_games(self, week: int) -> List[Dict]:
         """
@@ -83,7 +88,9 @@ class NFLDataFetcher2025:
         """
         print(f"📅 Fetching Week {week} games ({NFL_2025_WEEKS[week]['start']} to {NFL_2025_WEEKS[week]['end']})...")
         
-        if self.api_key:
+        if self.odds_api_key:
+            return self._fetch_from_odds_api(week)
+        elif self.sportsdataio_key:
             return self._fetch_from_sportsdataio(week)
         else:
             return self._fetch_from_espn(week)
@@ -103,19 +110,140 @@ class NFLDataFetcher2025:
         print("   ⚠️  SportsDataIO implementation pending - falling back to ESPN")
         return []
     
+    def _fetch_from_odds_api(self, week: int) -> List[Dict]:
+        """
+        Fetch from The Odds API (user's current API key).
+        Note: The Odds API provides lines/odds but not game results.
+        This will fetch completed games and use ESPN for actual stats.
+        
+        Args:
+            week: NFL week number
+            
+        Returns:
+            List of game data dictionaries
+        """
+        print(f"   Using The Odds API (API Key: ...{self.odds_api_key[-8:]})")
+        
+        games_data = []
+        
+        try:
+            # Fetch completed NFL games for this week
+            url = f"{self.base_url}/sports/americanfootball_nfl/scores"
+            params = {
+                'apiKey': self.odds_api_key,
+                'daysFrom': 3  # Look back 3 days for completed games
+            }
+            
+            print(f"   📡 Fetching from: {url}")
+            response = requests.get(url, params=params, timeout=15)
+            response.raise_for_status()
+            
+            data = response.json()
+            print(f"   ✅ Found {len(data)} completed games")
+            
+            # NOTE: The Odds API doesn't provide player stats
+            # Need to use ESPN API for actual player performance
+            print("   ℹ️  The Odds API provides lines but not player stats")
+            print("   ℹ️  Falling back to ESPN API for player stats...")
+            
+            # Fall back to ESPN for actual stats
+            return self._fetch_from_espn(week)
+            
+        except requests.exceptions.RequestException as e:
+            print(f"   ❌ API Error: {e}")
+            print("   ⚠️  Falling back to ESPN API...")
+            return self._fetch_from_espn(week)
+    
     def _fetch_from_espn(self, week: int) -> List[Dict]:
         """
         Fetch from ESPN API (free, good coverage).
         
         ESPN API Endpoints:
-        - http://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20250904-20250908
+        - http://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard
         - http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2025/types/2/weeks/{week}/events
         """
         print("   Using ESPN API (free tier)...")
         
-        # TODO: Implement actual API call
-        print("   ⚠️  ESPN API implementation pending")
-        return []
+        games_data = []
+        week_dates = NFL_2025_WEEKS.get(week)
+        
+        if not week_dates:
+            print(f"   ❌ Invalid week: {week}")
+            return []
+        
+        try:
+            # ESPN Scoreboard API - gets completed games
+            url = "http://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard"
+            params = {
+                'limit': 100,
+                'dates': f"{week_dates['start'].replace('-', '')}-{week_dates['end'].replace('-', '')}"
+            }
+            
+            print(f"   📡 Fetching Week {week}: {week_dates['start']} to {week_dates['end']}")
+            response = requests.get(url, params=params, timeout=15)
+            response.raise_for_status()
+            
+            data = response.json()
+            events = data.get('events', [])
+            print(f"   ✅ Found {len(events)} games")
+            
+            # Parse each game for player stats
+            for event in events:
+                game_id = event.get('id')
+                game_date = event.get('date', '')[:10]  # YYYY-MM-DD
+                
+                # Get detailed box score for player stats
+                box_score_url = f"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/{game_id}/competitions/{game_id}/competitors"
+                
+                try:
+                    box_response = requests.get(box_score_url, timeout=10)
+                    box_response.raise_for_status()
+                    competitors = box_response.json()
+                    
+                    # Parse home/away teams
+                    for competitor in competitors.get('items', []):
+                        team_data = requests.get(competitor.get('$ref'), timeout=10).json()
+                        is_home = team_data.get('homeAway') == 'home'
+                        team_abbr = team_data.get('team', {}).get('abbreviation')
+                        
+                        # Get roster and stats
+                        roster_url = team_data.get('roster', {}).get('$ref')
+                        if roster_url:
+                            roster_response = requests.get(roster_url, timeout=10)
+                            roster_data = roster_response.json()
+                            
+                            # Parse player stats
+                            for athlete_data in roster_data.get('entries', []):
+                                athlete = athlete_data.get('athlete', {})
+                                player_name = athlete.get('displayName')
+                                
+                                # Get stats reference
+                                stats_url = athlete_data.get('statistics', {}).get('$ref')
+                                if stats_url:
+                                    stats_response = requests.get(stats_url, timeout=10)
+                                    stats = stats_response.json()
+                                    
+                                    # Extract relevant stats
+                                    game_stats = self._parse_espn_stats(
+                                        player_name, stats, team_abbr, 
+                                        is_home, game_date, week
+                                    )
+                                    games_data.extend(game_stats)
+                    
+                    # Rate limit: Small delay between games
+                    time.sleep(0.5)
+                    
+                except requests.exceptions.RequestException as box_err:
+                    print(f"   ⚠️  Failed to fetch box score for game {game_id}: {box_err}")
+                    continue
+            
+            print(f"   ✅ Parsed {len(games_data)} player stats")
+            return games_data
+            
+        except requests.exceptions.RequestException as e:
+            print(f"   ❌ ESPN API Error: {e}")
+            print("   ⚠️  ESPN API implementation needs refinement")
+            return []
     
     def _scrape_nfl_com(self, week: int) -> List[Dict]:
         """
@@ -129,6 +257,52 @@ class NFLDataFetcher2025:
         # TODO: Implement scraping logic
         print("   ⚠️  NFL.com scraping implementation pending")
         return []
+    
+    def _parse_espn_stats(self, player: str, stats: Dict, team: str, 
+                          is_home: bool, game_date: str, week: int) -> List[Dict]:
+        """
+        Parse ESPN stats JSON into our format.
+        
+        Args:
+            player: Player name
+            stats: Stats dictionary from ESPN API
+            team: Team abbreviation
+            is_home: Whether home or away
+            game_date: Game date (YYYY-MM-DD)
+            week: Week number
+            
+        Returns:
+            List of stat dictionaries
+        """
+        parsed_stats = []
+        
+        # ESPN stat categories mapping
+        stat_map = {
+            'passing_yards': ['passingYards', 'passYds'],
+            'rushing_yards': ['rushingYards', 'rushYds'],
+            'receiving_yards': ['receivingYards', 'recYds'],
+            'receptions': ['receptions', 'rec']
+        }
+        
+        for stat_type, espn_keys in stat_map.items():
+            for key in espn_keys:
+                value = stats.get(key)
+                if value is not None:
+                    parsed_stats.append({
+                        'player': player,
+                        'stat_type': stat_type,
+                        'actual': float(value),
+                        'team': team,
+                        'home_away': 'home' if is_home else 'away',
+                        'game_date': game_date,
+                        'week': week,
+                        'opponent': None,  # Will be filled later
+                        'season_avg_before': 0.0,  # Will be calculated later
+                        'weather': self.determine_weather(team, game_date)
+                    })
+                    break  # Found the stat, don't check other keys
+        
+        return parsed_stats
     
     def calculate_season_avg_before_game(self, player: str, stat_type: str, 
                                           week: int, games_data: List[Dict]) -> float:

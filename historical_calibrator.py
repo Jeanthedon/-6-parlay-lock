@@ -8,6 +8,8 @@ import pandas as pd
 import numpy as np
 import json
 import os
+import sys
+import argparse
 from datetime import datetime
 from typing import Dict, List, Tuple, Optional
 import random
@@ -179,15 +181,18 @@ class HistoricalCalibrationQuiz:
             line = float(row['line'])
             correct_answer = "OVER" if actual > line else "UNDER"
 
+            # Handle both 'stat' and 'stat_type' column names
+            stat_value = row.get('stat_type', row.get('stat', 'Unknown'))
+
             question = {
                 'player': row['player'],
-                'stat': row['stat'],
+                'stat': stat_value,
                 'line': line,
-                'season_avg': row['season_avg_before'],
+                'season_avg': row.get('season_avg', row.get('season_avg_before', 0)),
                 'opponent': row.get('opponent', 'OPP'),
                 'home_away': row.get('home_away', 'Unknown'),
                 'weather': row.get('weather', 'Unknown'),
-                'game_date': row['game_date'],
+                'game_date': row.get('game_date', 'Unknown'),
                 'actual_result': actual,
                 'correct': correct_answer.lower(),
                 'system_prediction': row.get('prediction', 'OVER').upper()
@@ -249,7 +254,9 @@ class HistoricalCalibrationQuiz:
                 'system_prediction': system_pred.lower(),
                 'confidence': confidence,
                 'correct_answer': q['correct'],
-                'is_correct': (system_pred.lower() == q['correct'])
+                'is_correct': (system_pred.lower() == q['correct']),
+                'weather': q.get('weather', 'Unknown'),
+                'home_away': q.get('home_away', 'Unknown')
             }
 
             predictions.append(prediction)
@@ -548,7 +555,13 @@ class HistoricalCalibrationQuiz:
 
 def main():
     """Run historical calibration"""
-    calibrator = HistoricalCalibrationQuiz()
+    parser = argparse.ArgumentParser(description='NFL Historical Calibration System')
+    parser.add_argument('--data', type=str, default="data/nfl_historical_games.csv",
+                        help='Path to historical games CSV file')
+    
+    args = parser.parse_args()
+    
+    calibrator = HistoricalCalibrationQuiz(historical_data_file=args.data)
 
     print("\n🏈 NFL Historical Game Data Calibration")
     print("   Testing system against actual past game results\n")

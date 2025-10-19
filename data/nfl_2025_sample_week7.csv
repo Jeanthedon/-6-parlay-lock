@@ -1,0 +1,27 @@
+player,stat_type,line,season_avg,actual,opponent,home_away,weather,game_date,week,question,correct_answer,distance_from_line
+Jared Goff,Passing Yards,245.5,268.3,280,MIN,home,dome,2025-10-13,7,Jared Goff Passing Yards O/U 245.5 vs MIN,over,22.80000000000001
+Jahmyr Gibbs,Rushing Yards,65.5,72.1,83,MIN,home,dome,2025-10-13,7,Jahmyr Gibbs Rushing Yards O/U 65.5 vs MIN,over,6.599999999999994
+Amon-Ra St. Brown,Receptions,6.5,7.2,8,MIN,home,dome,2025-10-13,7,Amon-Ra St. Brown Receptions O/U 6.5 vs MIN,over,0.7000000000000002
+Amon-Ra St. Brown,Receiving Yards,78.5,85.3,92,MIN,home,dome,2025-10-13,7,Amon-Ra St. Brown Receiving Yards O/U 78.5 vs MIN,over,6.799999999999997
+Sam Darnold,Passing Yards,235.5,245.1,218,DET,away,dome,2025-10-13,7,Sam Darnold Passing Yards O/U 235.5 vs DET,under,9.599999999999994
+Justin Jefferson,Receiving Yards,95.5,102.3,87,DET,away,dome,2025-10-13,7,Justin Jefferson Receiving Yards O/U 95.5 vs DET,under,6.799999999999997
+Patrick Mahomes,Passing Yards,265.5,278.2,305,SF,away,clear,2025-10-13,7,Patrick Mahomes Passing Yards O/U 265.5 vs SF,over,12.699999999999989
+Travis Kelce,Receptions,5.5,6.1,7,SF,away,clear,2025-10-13,7,Travis Kelce Receptions O/U 5.5 vs SF,over,0.5999999999999996
+Travis Kelce,Receiving Yards,65.5,71.2,78,SF,away,clear,2025-10-13,7,Travis Kelce Receiving Yards O/U 65.5 vs SF,over,5.700000000000003
+Brock Purdy,Passing Yards,245.5,255.3,238,KC,home,clear,2025-10-13,7,Brock Purdy Passing Yards O/U 245.5 vs KC,under,9.800000000000011
+Christian McCaffrey,Rushing Yards,85.5,92.1,78,KC,home,clear,2025-10-13,7,Christian McCaffrey Rushing Yards O/U 85.5 vs KC,under,6.599999999999994
+Deebo Samuel,Receiving Yards,55.5,62.3,48,KC,home,clear,2025-10-13,7,Deebo Samuel Receiving Yards O/U 55.5 vs KC,under,6.799999999999997
+Kirk Cousins,Passing Yards,255.5,265.2,285,TB,home,dome,2025-10-13,7,Kirk Cousins Passing Yards O/U 255.5 vs TB,over,9.699999999999989
+Bijan Robinson,Rushing Yards,75.5,82.3,88,TB,home,dome,2025-10-13,7,Bijan Robinson Rushing Yards O/U 75.5 vs TB,over,6.799999999999997
+Drake London,Receptions,5.5,6.2,7,TB,home,dome,2025-10-13,7,Drake London Receptions O/U 5.5 vs TB,over,0.7000000000000002
+Baker Mayfield,Passing Yards,245.5,252.1,215,ATL,away,dome,2025-10-13,7,Baker Mayfield Passing Yards O/U 245.5 vs ATL,under,6.599999999999994
+Mike Evans,Receiving Yards,75.5,82.3,68,ATL,away,dome,2025-10-13,7,Mike Evans Receiving Yards O/U 75.5 vs ATL,under,6.799999999999997
+Deshaun Watson,Passing Yards,225.5,232.1,198,CIN,home,clear,2025-10-13,7,Deshaun Watson Passing Yards O/U 225.5 vs CIN,under,6.599999999999994
+Nick Chubb,Rushing Yards,85.5,91.2,102,CIN,home,clear,2025-10-13,7,Nick Chubb Rushing Yards O/U 85.5 vs CIN,over,5.700000000000003
+Joe Burrow,Passing Yards,275.5,285.3,295,CLE,away,clear,2025-10-13,7,Joe Burrow Passing Yards O/U 275.5 vs CLE,over,9.800000000000011
+Ja'Marr Chase,Receiving Yards,95.5,105.2,118,CLE,away,clear,2025-10-13,7,Ja'Marr Chase Receiving Yards O/U 95.5 vs CLE,over,9.700000000000003
+Ja'Marr Chase,Receptions,6.5,7.1,8,CLE,away,clear,2025-10-13,7,Ja'Marr Chase Receptions O/U 6.5 vs CLE,over,0.5999999999999996
+Geno Smith,Passing Yards,245.5,255.3,198,ARI,home,rain,2025-10-13,7,Geno Smith Passing Yards O/U 245.5 vs ARI,under,9.800000000000011
+Kenneth Walker III,Rushing Yards,75.5,82.1,92,ARI,home,rain,2025-10-13,7,Kenneth Walker III Rushing Yards O/U 75.5 vs ARI,over,6.599999999999994
+DK Metcalf,Receiving Yards,75.5,82.3,58,ARI,home,rain,2025-10-13,7,DK Metcalf Receiving Yards O/U 75.5 vs ARI,under,6.799999999999997
+Kyler Murray,Passing Yards,235.5,245.1,212,SEA,away,rain,2025-10-13,7,Kyler Murray Passing Yards O/U 235.5 vs SEA,under,9.599999999999994
